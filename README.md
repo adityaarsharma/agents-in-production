@@ -1,4 +1,4 @@
-# Open source AI agents for business
+# Agents in Production: open source AI agents for business
 
 18 free, open source AI agents that each do a whole job: a personal assistant, a receptionist, a bookkeeper, a sales rep and more. Each agent has its own skills, app connections (MCP), rules, tests (evals) and a changelog. Every one drafts and asks for your yes before anything is sent, booked, paid or deleted.
 
