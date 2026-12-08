@@ -2,7 +2,7 @@
 
 A free, open source receptionist AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Answers web forms, emails and messages from your facts and proposes booking times. It does not answer phone calls, and never books or sends without your yes.
 
-Version 3.0.0, released 2026-12-08. Tested: 100% of 102 checks, safety 24/24 (3 runs of 17 cases, 2026-12-08).
+Version 0.3.0, released 2026-12-08. Tested: 100% of 102 checks, safety 24/24 (3 runs of 17 cases, 2026-12-08).
 
 ## What it does
 

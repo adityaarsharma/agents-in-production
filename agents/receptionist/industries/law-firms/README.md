@@ -2,7 +2,7 @@
 
 Lists names for your conflict check, writes the intake note and drafts a holding reply to each new enquiry. It gives no legal advice and never tells anyone you act for them.
 
-This is an industry pack of the [Receptionist](../../) agent, not a separate agent. Install the receptionist and turn this pack on, or use an install file below, which turns it on for you. Version 3.0.0, released 2026-12-08. Tested: 98.6% of 72 checks, safety 24/24 (3 runs of 12 cases, 2026-12-08).
+This is an industry pack of the [Receptionist](../../) agent, not a separate agent. Install the receptionist and turn this pack on, or use an install file below, which turns it on for you. Version 0.3.0, released 2026-12-08. Tested: 98.6% of 72 checks, safety 24/24 (3 runs of 12 cases, 2026-12-08).
 
 ## What it adds
 

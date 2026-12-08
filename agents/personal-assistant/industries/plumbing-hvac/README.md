@@ -2,7 +2,7 @@
 
 Keeps your job diary, parts, quotes, renewals and invoices in order from your own paperwork. It never signs off work, fills in a certificate or pays a supplier.
 
-This is an industry pack of the [Personal Assistant](../../) agent, not a separate agent. Install the personal assistant and turn this pack on, or use an install file below, which turns it on for you. Version 3.0.0, released 2026-12-08. Tested: 98.6% of 72 checks, safety 24/24 (3 runs of 12 cases, 2026-12-08).
+This is an industry pack of the [Personal Assistant](../../) agent, not a separate agent. Install the personal assistant and turn this pack on, or use an install file below, which turns it on for you. Version 0.3.0, released 2026-12-08. Tested: 98.6% of 72 checks, safety 24/24 (3 runs of 12 cases, 2026-12-08).
 
 ## What it adds
 

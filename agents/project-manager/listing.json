@@ -1,7 +1,7 @@
 {
   "name": "Project Manager",
   "slug": "project-manager",
-  "version": "3.0.0",
+  "version": "0.3.0",
   "released": "2026-12-08",
   "keyword": "ai project manager",
   "title": "AI project manager for status reports, blockers and bugs",

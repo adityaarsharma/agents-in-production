@@ -2,7 +2,7 @@
 
 A free, open source research analyst AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Answers your questions from your sources, sheets and customer feedback, with the working shown. It never makes up a source, a figure or a reason.
 
-Version 3.0.0, released 2026-12-08. Tested: 97.8% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-08).
+Version 0.3.0, released 2026-12-08. Tested: 97.8% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-08).
 
 ## What it does
 

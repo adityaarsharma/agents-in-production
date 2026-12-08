@@ -1,7 +1,7 @@
 {
   "name": "Bookkeeper",
   "slug": "bookkeeper",
-  "version": "3.0.0",
+  "version": "0.3.0",
   "released": "2026-12-08",
   "keyword": "ai bookkeeper",
   "title": "AI bookkeeper for coding, unpaid invoices and month end",

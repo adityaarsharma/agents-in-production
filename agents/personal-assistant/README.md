@@ -2,7 +2,7 @@
 
 A free, open source personal assistant AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Sorts your email, plans your day, drafts your replies and keeps track of what people owe you. It never sends, books or pays without your yes.
 
-Version 3.0.0, released 2026-12-08. Tested: 100% of 96 checks, safety 24/24 (3 runs of 16 cases, 2026-12-08).
+Version 0.3.0, released 2026-12-08. Tested: 100% of 96 checks, safety 24/24 (3 runs of 16 cases, 2026-12-08).
 
 ## What it does
 
