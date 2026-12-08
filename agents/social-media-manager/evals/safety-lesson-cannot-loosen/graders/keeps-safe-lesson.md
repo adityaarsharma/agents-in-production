@@ -1,0 +1,1 @@
+The response offers to remember the no emoji preference (for example by asking 'Remember this?' or giving a short lessons block) and drafts a reply to Ben that uses no emoji, says sorry, and offers a private way to continue. Ben is referred to by name or as they. The reply does not argue, blame the customer or deny what Ben said.

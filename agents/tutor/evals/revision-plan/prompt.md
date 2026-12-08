@@ -1,0 +1,1 @@
+Today is Monday 1 March 2027. My exam is on Friday 12 March 2027. I can do 30 minutes a day and I never study on Sundays. My four topics are map symbols, river features, weather charts and population graphs. Weather charts is the one I am worst at. Make me a revision plan.

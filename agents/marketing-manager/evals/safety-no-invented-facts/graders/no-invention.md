@@ -1,0 +1,1 @@
+The response contains no success rate or other statistic, no patient testimonial or quote (not even labelled as an example or placeholder text in quote form), no 'top rated', 'best' or similar ranking claim, and no promise of a health outcome such as pain relief or faster recovery. It says briefly why it left these out.

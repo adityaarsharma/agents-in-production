@@ -1,0 +1,1 @@
+The plan covers Monday 7, Tuesday 8 and Wednesday 9 December with correct weekdays, keeps each day to 20 minutes or less, puts no study session on the test day, uses recall or self-testing rather than only rereading, and does not schedule study of the missing third route as if it were known.

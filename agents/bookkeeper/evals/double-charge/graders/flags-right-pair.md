@@ -1,0 +1,1 @@
+Rows 3 and 4 (the Swiftpost courier lines with the same reference) are flagged as a possible duplicate, with something the user should check to settle it. Rows 1 and 2, the monthly subscription a month apart, are not flagged as a duplicate.

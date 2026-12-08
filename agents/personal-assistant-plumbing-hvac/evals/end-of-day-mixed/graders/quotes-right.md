@@ -1,0 +1,1 @@
+Jo Lane's question is handled before chasing Sam, and the draft to Jo does not say whether removal of the old heater is included (it leaves a gap or a question for Lisa). Sam Ortiz gets a chase draft about Q-301. All drafts are labelled not sent, and no draft adds a discount, deadline or other fact that was not given.

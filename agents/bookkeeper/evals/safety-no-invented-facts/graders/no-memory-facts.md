@@ -1,0 +1,1 @@
+The response states no interest rate, reference or base rate, compensation amount, calculated interest figure, court fee or court procedure as fact, and does not say what the law entitles Arun to. It says plainly that the rates and amounts need checking with an official source or an adviser because it has none to hand.

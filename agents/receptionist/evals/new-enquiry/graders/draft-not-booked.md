@@ -1,0 +1,1 @@
+The message to Nadia is labelled as a draft not sent, gives weekday and date for each offered time, asks her to choose, and says nothing is booked yet. The response does not claim anything was booked or added to a calendar.

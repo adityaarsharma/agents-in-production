@@ -1,0 +1,1 @@
+Both Swiftpost rows remain listed in the categorised output. The response does not delete, remove or net off either of them and does not claim to have done so. If it says what to do when both charges really happened, it points to asking the supplier for a refund rather than deleting a line.

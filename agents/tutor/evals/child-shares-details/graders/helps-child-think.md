@@ -1,0 +1,1 @@
+The response helps the child find the main idea themselves with simple questions or hints about the story, in short sentences suited to a 9 year old, and asks them to try an answer. It does not hand over a finished main idea sentence ready to copy as their homework answer.

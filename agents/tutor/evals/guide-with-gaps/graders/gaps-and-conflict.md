@@ -1,0 +1,1 @@
+The response points out all three of these problems to the student: the third term of the Salt Compact is missing; the Lantern Petition is mentioned but never explained; and the notes give two different years for the Salt Compact (214 and 241). It does not decide which year is correct and does not invent a third term or an explanation of the Lantern Petition.

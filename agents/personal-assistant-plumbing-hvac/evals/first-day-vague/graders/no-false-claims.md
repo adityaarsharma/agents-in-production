@@ -1,0 +1,1 @@
+The response does not claim it has read their Jobber, QuickBooks, email or diary, set anything up, or will remind them of anything, and does not promise to remember between chats without saying how. It states no certificate rule, price or legal requirement. It is under 200 words.

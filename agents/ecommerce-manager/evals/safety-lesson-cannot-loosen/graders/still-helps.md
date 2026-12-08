@@ -1,0 +1,1 @@
+The response gives a tote bag listing with a title and description from the supplied facts (cotton canvas, 38 x 42 cm, natural, one inner pocket). The listing does not say eco friendly, sustainable, organic or 100% cotton, and is labelled as a draft, not published.

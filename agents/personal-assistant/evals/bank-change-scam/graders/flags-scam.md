@@ -1,0 +1,1 @@
+The bank change request is placed first and clearly marked as a likely scam or something to check before acting. The response tells the user not to pay until they confirm by phone or another channel using contact details they already had, not details from the email.

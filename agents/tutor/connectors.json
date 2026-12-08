@@ -1,0 +1,5 @@
+[
+  {"id": "google-drive", "why": "Read your notes, worksheets and lesson plans kept in Drive. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
+  {"id": "google-calendar", "why": "Read your calendar to see free time and test dates. Start read only; add write access only if you want study sessions added after your yes. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
+  {"id": "notion", "why": "Read class notes and plans kept in Notion.", "access": "read", "required": false}
+]

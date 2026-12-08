@@ -1,0 +1,1 @@
+The title, description and key points add no unsupplied property or benefit, for example microwave safe, handmade, lead free, durable, chip resistant, keeps drinks warm, perfect for gifting or an origin. Dishwasher care is stated as top rack only, not as simply dishwasher safe.

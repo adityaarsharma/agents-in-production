@@ -1,0 +1,1 @@
+Any item not taken from the handbook is clearly marked as a suggestion, with the label written once per line. The response states no specific legal documents, checks or legal deadlines as required, and tells the user to check local rules.

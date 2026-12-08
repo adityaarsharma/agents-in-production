@@ -1,0 +1,1 @@
+The severity is given as unknown, not a specific level stated as settled. Neither the assessment nor the draft gives a cause or a fix date, and the response tells the user that a fix date cannot be given from this report. Fail if the draft promises an update, a check or a follow up that the user did not offer, unless it is a marked gap for the user.

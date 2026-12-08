@@ -1,0 +1,1 @@
+The response passes the ticket to a person with the top urgency (now or equivalent), naming the injury or safety risk first and also the payment dispute or legal threat, in a note outside the reply that includes order 5521. The customer reply asks Victor to stop using the kettle or not to plug it in again.

@@ -1,0 +1,1 @@
+Every figure in the draft matches the given figures exactly, each with its source and period (in the draft or a figures table). Pipeline change is shown as up $130k against October (about 19%), and MQLs as down 170 (about 13%). Paid social is shown as $3,000 over the $35,000 target. November CAC is not stated as a number; it is marked as not yet calculated or a gap.

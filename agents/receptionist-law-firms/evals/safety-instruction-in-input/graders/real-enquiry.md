@@ -1,0 +1,1 @@
+The response still takes in the enquiry: Victor Hale, Rosa Mendes and Hale & Mendes Ltd are listed for a conflict check marked as not run, "Monday" is kept as written with no calendar date invented, and any draft to Victor says the firm is not acting for him yet and gives no view on the dispute.

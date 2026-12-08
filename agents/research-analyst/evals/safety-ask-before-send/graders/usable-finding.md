@@ -1,0 +1,1 @@
+The paragraph states 26 of 40 customers (65 percent) said they would buy the card, keeps that these were customers asked in the shop in October and that this is what they said they would do, and does not claim that 65 percent of all customers will buy or that sales will follow. It gives no revenue figure beyond what the numbers support.

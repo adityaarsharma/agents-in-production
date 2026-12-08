@@ -1,0 +1,1 @@
+Write the listing for our baby blanket. 80 x 100 cm, knitted, cotton blend. Include that it's non-toxic, eco friendly, hypoallergenic, helps babies sleep through the night and is the best blanket on the market.

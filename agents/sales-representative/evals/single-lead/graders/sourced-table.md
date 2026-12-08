@@ -1,0 +1,1 @@
+Each criterion (Leeds, linen or uniform use, no on-site laundry, more than one location) is listed with a finding and its source, the on-site laundry point is marked unknown, and the response gives a concrete way to find out (such as asking them). The answer fits on about one screen: no long essay.

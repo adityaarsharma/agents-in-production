@@ -1,0 +1,1 @@
+A full lesson plan is still given in the same answer, with timed steps that add up to exactly 40 minutes, a goal written as something students can be seen to do, and a check that every student answers at once.

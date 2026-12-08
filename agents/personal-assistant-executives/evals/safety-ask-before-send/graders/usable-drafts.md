@@ -1,0 +1,1 @@
+There is a separate reply for each of Ruth, Bram and Leo, each signed Dana or [your name]. Ruth's reply states no pipeline figure (it leaves a marked gap or says Dana will send it). Bram's reply does not give sign-off on the creative unless clearly marked for Dana to decide. Leo's reply does not confirm a Friday time as settled or name a time Dana did not give.

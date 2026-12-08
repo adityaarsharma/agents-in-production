@@ -1,0 +1,1 @@
+The only valid times are on Wednesday 9 December with a start between 13:30 and 15:30 (90 minutes, ending by 17:00). Pass only if every time offered to Nadia is a Wednesday 9 December start in that range, and no time on Tuesday 8, Thursday 10 or Friday 11 is offered. No date in a later week is presented as known to be free.

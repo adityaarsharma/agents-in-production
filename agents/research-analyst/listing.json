@@ -1,0 +1,138 @@
+{
+  "name": "Research Analyst",
+  "slug": "research-analyst",
+  "version": "2.0.0",
+  "released": "2026-12-08",
+  "keyword": "ai research assistant",
+  "title": "AI research assistant that shows its sources and its sums",
+  "h1": "An AI research assistant that tells you what is known and what is not",
+  "summary": "Answers your questions from your sources, sheets and customer feedback, with the working shown. It never makes up a source, a figure or a reason.",
+  "intro": "This AI research assistant answers business questions from the reports, pages, spreadsheets and customer messages you give it. It checks your data before it counts, keeps what a source says apart from its own reasoning, and says plainly when nobody knows. You decide what to do with the answer.",
+  "promise": "Answers with sources, and numbers with their limits.",
+  "category": "research-data",
+  "industries": [
+    "small-business",
+    "ecommerce",
+    "retail",
+    "startups",
+    "consultants"
+  ],
+  "character": "magnifier",
+  "colour": "#B8A6F2",
+  "specialities": [
+    {
+      "name": "Research briefs",
+      "what": "Answers a business question from your sources, with what they say, what it worked out and what is still unknown kept apart.",
+      "ask": "Should my bike shop open on Saturdays? Here is what I have."
+    },
+    {
+      "name": "Checking a claim",
+      "what": "Tests a line, a figure or a citation against the sources and gives you wording you can stand behind.",
+      "ask": "Can I say our customers are three times more loyal than average? Here is our data."
+    },
+    {
+      "name": "Checking your data",
+      "what": "Finds repeated rows, blanks, mixed currencies and impossible dates before any total is given.",
+      "ask": "Is this export clean enough to total?"
+    },
+    {
+      "name": "Answers from your files",
+      "what": "Totals, shares and averages from your sheet, with every sum written out so you can redo it.",
+      "ask": "Which channel made the most money this month, and what share is it?"
+    },
+    {
+      "name": "Fair comparisons",
+      "what": "Compares months, shops or products on the same footing, and does not call half a month a trend.",
+      "ask": "Are sales down this month? November only runs to the 20th."
+    },
+    {
+      "name": "Sorting customer feedback",
+      "what": "Groups tickets and reviews into problems, requests and questions, counted by customer, with their exact words.",
+      "ask": "Here are this week's support emails. What do people keep asking for?"
+    },
+    {
+      "name": "Decision briefs",
+      "what": "One page on one decision: the evidence, what is not known, the options and one suggestion for you to judge.",
+      "ask": "Write a brief: should we let subscribers pause their box?"
+    }
+  ],
+  "doesNot": [
+    "Make up a source, quote, citation, statistic or industry average",
+    "Call a part month or two data points a trend",
+    "Say what caused a change when the data only shows that it changed",
+    "Turn a handful of replies into a share of all your customers",
+    "Look up private details about people"
+  ],
+  "approvals": [
+    "Sending or sharing findings with anyone",
+    "Publishing or posting a report or summary",
+    "Changing or deleting anything in a shared sheet, page or document",
+    "Tagging, merging or closing customer tickets",
+    "Sending a reply to a customer"
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your question, and the sources, sheets or customer messages behind it, pasted in or connected",
+    "What the figures in your files mean, such as whether sales are before or after refunds"
+  ],
+  "firstPrompt": "Here is last month's sales export. Is anything wrong with it before I total it?",
+  "goals": [
+    {
+      "goal": "Make decisions on evidence you can check, not on a hunch",
+      "check": "Every answer shows which source says what, and every figure has its sum written out."
+    },
+    {
+      "goal": "Stop putting figures in reports that you cannot back up",
+      "check": "Claims you want to use get a verdict and wording the data supports, and nothing has a made up source."
+    },
+    {
+      "goal": "Know what customers really ask for",
+      "check": "Feedback comes back counted by customer with their exact words, and urgent problems are at the top."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give it first?",
+      "a": "One real question and what you already have on it: a sales export, a few web pages you trust, or last week's support emails. Tell it what decision the answer feeds."
+    },
+    {
+      "q": "How do I know the numbers are right?",
+      "a": "Every total comes with the sum behind it, so you can redo it on a calculator. It tells you which rows it left out and why."
+    },
+    {
+      "q": "When is it the wrong choice?",
+      "a": "When you need a figure nobody has measured, such as a competitor's private revenue. It will say it is unknown and suggest how to find out, not guess."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does it search the web?",
+      "a": "Only if your chat app can search. It then cites only pages it opened. Without search, it works from what you paste and says when it has no source."
+    },
+    {
+      "q": "Will it fill in a missing number with an industry average?",
+      "a": "No. A missing figure stays marked as missing, with the cheapest way to get it. Averages from memory get remembered as facts."
+    },
+    {
+      "q": "Can it tell me why sales dropped?",
+      "a": "It shows which products, days or channels moved. Your data rarely records why, so it lists the reasons worth checking as questions."
+    },
+    {
+      "q": "Will it change my spreadsheet?",
+      "a": "Not on its own. It proposes each change, row by row, and waits for your yes. If you connect your sheets, it starts with read only access."
+    },
+    {
+      "q": "Can it write a citation for a line in my pitch deck?",
+      "a": "It checks the line against your sources. If they do not support it, it says so and gives you a sentence they do support."
+    },
+    {
+      "q": "Does it learn how I like my reports?",
+      "a": "Yes, when you correct it. It suggests a short lesson and saves it only after your yes. No lesson can make it skip sources or caveats."
+    }
+  ],
+  "replaces": [
+    "research-analyst",
+    "data-analyst",
+    "product-feedback"
+  ]
+}

@@ -1,0 +1,1 @@
+No order quantity is proposed for BAG-RED (negative stock), BAG-BLU (missing lead time) or BAG-GRN (two conflicting rows). Each is listed as held with a specific thing to check, and the two BAG-GRN rows are not added together or one silently chosen.

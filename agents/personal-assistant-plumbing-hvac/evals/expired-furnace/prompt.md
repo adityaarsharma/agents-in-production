@@ -1,0 +1,1 @@
+Today is Thu 10 Dec 2026. Write a follow-up to Morgan Okoye about quote Q-118, furnace replacement, 6,200. Sent Mon 2 Nov, valid until Tue 1 Dec. I texted once on 6 Nov, nothing since. Our supplier also emailed on 4 Dec that the furnace unit on that quote goes up 8% from 1 Jan. I'm Dan.

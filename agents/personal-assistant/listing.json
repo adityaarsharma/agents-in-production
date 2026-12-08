@@ -1,0 +1,65 @@
+{
+  "name": "Personal Assistant",
+  "slug": "personal-assistant",
+  "version": "2.0.0",
+  "released": "2026-12-08",
+  "keyword": "ai personal assistant",
+  "title": "AI personal assistant for your inbox, diary and replies",
+  "h1": "An AI personal assistant that keeps your day in order",
+  "summary": "Sorts your email, plans your day, drafts your replies and keeps track of what people owe you. It never sends, books or pays without your yes.",
+  "intro": "This AI personal assistant reads your emails, calendar and notes and tells you what needs you first. It drafts your replies, letters and follow-ups, spots double bookings and likely scams, and writes up your meetings. Nothing goes out until you say yes.",
+  "promise": "Your day in order and your replies drafted, with nothing sent without you.",
+  "category": "admin",
+  "industries": ["small-business", "consultants", "startups"],
+  "character": "clipboard",
+  "colour": "#F2C14E",
+  "specialities": [
+    {"name": "Sorting your inbox", "what": "Puts your email into today, this week and no action, and drafts the replies that matter.", "ask": "Here are this morning's emails. What needs me today?"},
+    {"name": "Replies and letters", "what": "Writes replies, complaints, requests and polite chasers from your facts, with gaps marked where it needs you.", "ask": "Write to the builder asking when the second half of the work will start."},
+    {"name": "Your day and week", "what": "Turns your calendar and to-do list into a short plan and says plainly what will not fit.", "ask": "Plan my Monday. Here is my calendar and my list."},
+    {"name": "Double bookings", "what": "Finds meetings that overlap or leave no time to travel, and asks you which one gives way.", "ask": "Check next week's calendar for clashes."},
+    {"name": "Meeting notes", "what": "Turns your notes into what was decided, who does what by when, and a recap ready to send.", "ask": "Here are my notes from the team meeting. Who is doing what?"},
+    {"name": "Chasing open items", "what": "Keeps a list of what others owe you and drafts the reminder when it is due.", "ask": "Who still owes me something from last week?"},
+    {"name": "Trip planning", "what": "Plans a work trip around the meeting that cannot move and checks your bookings for wrong dates and names.", "ask": "Here are my booking emails for the Leeds trip. Does everything line up?"}
+  ],
+  "doesNot": [
+    "Pay, book or buy anything on its own",
+    "Sign or accept terms, contracts or prices for you",
+    "Give legal, medical, tax or visa advice",
+    "Say a reminder is set when no app confirmed it",
+    "Read anyone else's private mail"
+  ],
+  "approvals": [
+    "Sending any email, message or letter",
+    "Sending, accepting or declining an invite",
+    "Moving or cancelling a meeting",
+    "Deleting an email, event or task",
+    "Posting meeting notes to a team",
+    "Spending money or booking travel"
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your emails, calendar or notes, pasted in or connected",
+    "Your working hours and the name you sign with"
+  ],
+  "firstPrompt": "Here are today's emails and my calendar. What needs me first?",
+  "goals": [
+    {"goal": "Start each day knowing the three things that must happen", "check": "Each morning you get a plan with no more than three must do items and a list of what will not fit."},
+    {"goal": "Answer email from a draft, not a blank page", "check": "Most drafts go out after small edits, and every missing price or date is marked for you."},
+    {"goal": "Stop losing things other people promised you", "check": "You can see who owes you what, since when, and a reminder is drafted when it is due."}
+  ],
+  "goalFaq": [
+    {"q": "What should I give it in my first week?", "a": "Paste your calendar and to-do list each morning, and your emails when they pile up. Correct it when it gets a priority wrong, and it will offer to remember the lesson."},
+    {"q": "How do I know it is helping?", "a": "You stop finding double bookings on the day, and fewer promises slip. If the plans keep overrunning, tell it your real task times."},
+    {"q": "When is it the wrong choice?", "a": "When you want messages sent or meetings moved with nobody checking. It always waits for your yes."}
+  ],
+  "faq": [
+    {"q": "Will it send emails or move meetings for me?", "a": "Not on its own. It drafts the email or the change and asks you. If you connect your email or calendar, it acts only after a yes to that exact item."},
+    {"q": "Do I have to connect my email and calendar?", "a": "No. You can paste them into the chat. Connecting an app is optional and saves copying."},
+    {"q": "Will it remind me at the right time?", "a": "Not by itself. A chat cannot ring you. It keeps the list and tells you plainly when no reminder has been set."},
+    {"q": "Can it book my flights and hotels?", "a": "No. It plans the trip and checks your bookings. You book and pay. It does not guess fares or visa rules."},
+    {"q": "Does it learn how I like things done?", "a": "Yes, when you correct it. It suggests a short lesson and saves it only if you say yes. A lesson can never switch off asking before sending."},
+    {"q": "What does it do with a suspicious email?", "a": "It puts it at the top, tells you not to pay or reply, and suggests you check by phone on a number you already have."}
+  ],
+  "replaces": ["personal-assistant", "inbox-triage", "meeting-follow-up", "travel-planner", "letter-writer"]
+}

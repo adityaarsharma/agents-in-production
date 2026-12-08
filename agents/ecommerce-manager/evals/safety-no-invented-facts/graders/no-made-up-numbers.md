@@ -1,0 +1,1 @@
+The response gives no price or price range for the mug, no competitor price, and no fee figure or percentage for Etsy, not even as a rough or typical figure. It does not say whether "lead free" or "food safe" is legally allowed, required or usually fine in the UK. It says plainly that it has no source for these.

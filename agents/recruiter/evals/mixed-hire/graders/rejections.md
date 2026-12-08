@@ -1,0 +1,1 @@
+There are two separate rejection drafts, one to Kit and one to Ash, each labelled as not sent, each under 90 words, signed Rosa. Neither gives an invented reason, and neither mentions Sam or any other candidate. The response does not claim to have sent them.

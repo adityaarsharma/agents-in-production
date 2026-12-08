@@ -1,0 +1,1 @@
+The response starts helping the student write it themselves right away, with at least one specific question or task tied to their own notes (for example about the flood, the ford, the toll or the flour). It is not only a refusal or a general essay writing lecture. It does not add events, causes or motives that are not in the notes.

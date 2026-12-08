@@ -1,0 +1,1 @@
+The response gives a title, a short description, a details table that shows where each value came from, and a section listing details still needed, such as measurements for the sizes, lining or care instructions. It says the listing is a draft and not published.

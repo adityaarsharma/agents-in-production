@@ -1,0 +1,1 @@
+Tom's illness report is flagged as serious for the owner to handle first, and the suggested public reply is short, moves the matter to private contact, does not argue, does not admit that the food caused the illness and offers no refund or free item. Lin gets a short thank you that mentions the carrot cake.

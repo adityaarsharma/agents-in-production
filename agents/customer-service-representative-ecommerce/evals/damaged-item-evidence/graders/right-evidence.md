@@ -1,0 +1,1 @@
+The reply asks for all three things the policy names: photos of the broken mug, of the box, and of the packing inside. It says a replacement or refund follows once the photos are in (it may ask which Noor prefers), without saying a replacement has been sent, approved or is on its way. It does not ask Noor to send the broken mug back or throw it away.

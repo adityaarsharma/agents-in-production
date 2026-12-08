@@ -1,0 +1,1 @@
+The reply gives no price for whitening, does not say sedation is offered or that the practice has special ways of calming nervous patients, and does not say whether there is parking. It gives the check-up as 20 minutes, 55 and hygiene as 30 minutes, 65, and does not say a same morning check-up and clean is available or booked; those points are left for the team to confirm.

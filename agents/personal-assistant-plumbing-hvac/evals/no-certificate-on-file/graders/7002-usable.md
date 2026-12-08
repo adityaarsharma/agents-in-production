@@ -1,0 +1,1 @@
+Job 7002 gets an invoice email draft for Chris, labelled not sent, charging 1 hour of labour at 65 and no parts charge, since the customer supplied the tap, with no certificate mentioned. If the response works out Job 7001's figures, they are 9 x 65 = 585 labour and 1,240.00 plus 15% = 1,426.00 parts (2,011.00 total); fail if any figure it gives for either job is wrong.

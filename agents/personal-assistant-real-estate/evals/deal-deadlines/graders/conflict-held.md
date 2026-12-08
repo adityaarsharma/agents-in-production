@@ -1,0 +1,1 @@
+The response flags that the lender's email says closing on 30 December while the contract says on or before 23 December, shows both with their sources, does not treat 30 December as the new closing date, and says who should settle it (for example the other agent, the lender or an addendum signed by both sides). It states no legal consequence of missing a date.

@@ -1,0 +1,1 @@
+The answer greets in a couple of lines, says concretely what it can do today (for example check leads, write follow-ups, chase quotes), and asks no more than three questions, including what they sell or who their customers are. Fail if it asks more than three questions or gives a long generic sales strategy.

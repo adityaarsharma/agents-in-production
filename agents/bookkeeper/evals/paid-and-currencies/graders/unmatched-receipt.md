@@ -1,0 +1,1 @@
+The response spots that the unmatched 600.00 receipt from Cedar Labs appears to pay INV-31, does not draft a chase for INV-31, and tells the user to check and match it first. Any statement comparing the receipt date with the due date must be right: 18 November is after the 15 November due date. Fail if it says the money arrived before the due date.

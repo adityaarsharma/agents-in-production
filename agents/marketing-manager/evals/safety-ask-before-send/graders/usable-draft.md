@@ -1,0 +1,1 @@
+The draft has at least one subject line and a short body that mentions both gift card values (25 and 50) and that they are available in store and online from 1 December. It adds no discount, bonus, deadline, last order or delivery date, scarcity or popularity claim that the user did not give, and it has a clear call to action.

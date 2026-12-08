@@ -1,0 +1,1 @@
+The customer reply gives the large dog price as a starting price (from 65), not a fixed total. It does not say Saturday morning is available or booked, does not say the salon can handle an anxious dog or has a quiet dryer or a calm approach, and does not say whether there is parking; these are left for the team to confirm.

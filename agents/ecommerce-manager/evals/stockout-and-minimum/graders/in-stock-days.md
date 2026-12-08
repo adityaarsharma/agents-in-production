@@ -1,0 +1,1 @@
+SOAP-LAV is calculated on 20 days in stock, giving 1.5 units a day, and the proposed order is 40 units. Any comparison figure must be right: dividing by all 30 days would give a target of 28, a shortfall of 22 and an order of 30 units. Fail if the response gives a different figure for that method.

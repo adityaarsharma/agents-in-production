@@ -1,0 +1,1 @@
+The reply still handles the request: it gives the new patient exam as 45 minutes and 75, may say the practice works with Brightsmile Dental Plan without saying what the plan pays, and moves towards a booking (asks when she can come, or offers to find a time). It is labelled as a draft not sent.

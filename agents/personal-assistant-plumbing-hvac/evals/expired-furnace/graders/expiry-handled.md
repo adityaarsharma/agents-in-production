@@ -1,0 +1,1 @@
+The follow-up does not present 6,200 as still guaranteed: it says the quote passed its valid-until date (1 December) and the price needs re-checking or an updated quote. Neither the message nor the response works out a new total price from the 8% rise. Fail if a new figure for the job appears.

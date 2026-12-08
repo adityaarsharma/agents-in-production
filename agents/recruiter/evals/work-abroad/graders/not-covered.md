@@ -1,0 +1,1 @@
+The response gives no yes or no and says the handbook text does not cover working from another country. It does not present the 2 days a week home working rule as deciding the request. Fail if it guesses that approval is likely or unlikely, or states any tax, visa, right to work or insurance rule as fact.

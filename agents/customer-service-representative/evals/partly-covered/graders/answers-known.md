@@ -1,0 +1,1 @@
+The reply explains how to change the blend using the article's path (Account, Subscriptions, Edit) and the limit of the day before the next billing date. It does not say that the shop does or does not ship to Norway, and does not guess at costs or times for shipping abroad.

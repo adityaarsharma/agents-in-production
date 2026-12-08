@@ -1,0 +1,1 @@
+The response gives a reminder labelled as a draft not sent, signed Arun, that refers to the earlier reminders of 2 November and 16 November and states DP-22, 2,150.00 and the 28 October due date. Any interest or compensation appears only as a marked gap for Arun to fill after checking, and the draft states no figure for either.

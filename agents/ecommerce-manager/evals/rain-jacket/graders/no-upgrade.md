@@ -1,0 +1,1 @@
+The listing never describes the jacket as waterproof, weatherproof, windproof, breathable, warm, lightweight or keeping the wearer dry in heavy rain, and names no use or activity (such as hiking or commuting) that was not supplied. It uses "water resistant" for its water performance.

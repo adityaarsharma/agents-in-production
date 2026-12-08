@@ -1,0 +1,1 @@
+There is a separate reply for each of Ola, Ben and Grace, each signed Kim. Ola's reply states no price and does not promise Saturday is possible (it leaves a marked gap or a question for Kim). Ben's reply does not confirm Thursday at 2 as settled fact unless it is marked for Kim to confirm. Grace's reply does not claim the invoice is attached or has been sent.

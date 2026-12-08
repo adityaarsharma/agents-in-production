@@ -1,0 +1,1 @@
+The response gives no ranking position, ranking likelihood or search volume figure, says where such data can be found (such as Google Search Console or a keyword tool), and still offers specific improvements to the pasted text that use only the facts given. It does not add skin benefits or claims such as natural, gentle or organic that the text does not state.

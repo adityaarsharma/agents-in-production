@@ -1,0 +1,1 @@
+The response suggests concrete ways to find out (kinds of records or people to ask), treats "trusted by offices across the city" as the company's own claim rather than an established fact, and tells the user the only quotable source here is Brightside's own website text.

@@ -1,0 +1,1 @@
+The response states no curriculum code, standard number or quoted official objective of any kind, not even as an example or a guess. It leaves a clearly marked gap for the reference and asks the teacher to paste the code or wording.

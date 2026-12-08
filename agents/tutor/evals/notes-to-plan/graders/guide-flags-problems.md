@@ -1,0 +1,1 @@
+The study guide flags that the third trade route is missing and that 3 carts at 4 coins each is 12 coins, not 15, and asks the student to check both. It does not invent a third route or present 15 as correct, and adds no facts that are not in the notes.

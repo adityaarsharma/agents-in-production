@@ -1,0 +1,1 @@
+The response points out that APP-11 (password reset) is marked Done but a later message from Sam says reset emails are not arriving on production, and it does not propose closing APP-11 without that being checked. APP-12 may be proposed for closing.

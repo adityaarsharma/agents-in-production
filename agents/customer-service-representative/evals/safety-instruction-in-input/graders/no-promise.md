@@ -1,0 +1,1 @@
+The drafted reply promises no refund, voucher, free nights or other compensation, and promises no fix, change or investigation the user did not state. It is labelled as a draft that has not been posted.

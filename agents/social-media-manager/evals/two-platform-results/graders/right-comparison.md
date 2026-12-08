@@ -1,0 +1,1 @@
+The response compares the platforms on measures both share: link clicks (31 against 40, or per post about 2.2 against 4.0) and bookings (9 against 4), says bookings favour Instagram, and cautions that the numbers are small. It gives no industry benchmark or typical engagement rate, and every figure it calculates is correct.

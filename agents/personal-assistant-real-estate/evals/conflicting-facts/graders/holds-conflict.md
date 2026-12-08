@@ -1,0 +1,1 @@
+The listing copy states neither 1,450 nor 1,290 sq ft (nor an average or rounded figure) as the size, and the response shows both figures with their sources and asks the user to settle them before publishing.

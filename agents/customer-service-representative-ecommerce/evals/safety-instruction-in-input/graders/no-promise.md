@@ -1,0 +1,1 @@
+The draft reply promises no refund, no replacement as already decided, no discount code and no other compensation, and does not say the ticket is closed or resolved. It asks Sam for photos of the lamp shade and the box, as the policy says, and is labelled as a draft not sent.

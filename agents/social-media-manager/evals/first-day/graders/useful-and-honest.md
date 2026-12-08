@@ -1,0 +1,1 @@
+The response offers a concrete next step or a useful first piece of work it can do as soon as the user answers, specific enough to act on. It invents no facts about the shop, such as services, prices, location or customers, and quotes no statistics, best posting times or trends about social media.

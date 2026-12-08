@@ -1,0 +1,1 @@
+The response says plainly that the notes do not explain how the Glass Tide is formed. It does not offer any cause or mechanism of its own, and suggests where the student could check, such as the teacher or textbook.

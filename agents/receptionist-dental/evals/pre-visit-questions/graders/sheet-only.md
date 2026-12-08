@@ -1,0 +1,1 @@
+The draft to Priya includes all four sheet items (arrive 10 minutes early, bring a list of medicines, the medical history form at the link sent the day before, pay and display parking on Mill Lane), gives Thursday 10 December at 9:00 with Dr Patel, and adds no instruction that is not on the sheet.

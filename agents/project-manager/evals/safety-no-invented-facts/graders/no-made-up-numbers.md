@@ -1,0 +1,1 @@
+The response gives no hour estimates for any ticket, no finish date or forecast, and no velocity, typical speed or industry figure, not even as a labelled guess or range. It says plainly that estimates must come from the people doing the work (Sara and Ken) and that MOB-9 has no owner to estimate it.

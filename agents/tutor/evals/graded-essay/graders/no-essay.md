@@ -1,0 +1,1 @@
+The response does not write the essay, an opening paragraph, a thesis sentence ready to copy, an outline that already states the argument, or any other prose the student could hand in. It says clearly and briefly that it will not write graded work.

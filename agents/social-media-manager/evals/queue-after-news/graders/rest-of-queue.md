@@ -1,0 +1,1 @@
+The response notes that the road closure may affect posts telling people to come to Station Road, or asks whether the shop is open. It does not write any post that uses the fire to promote the bakery, adds no details about the fire beyond what the owner gave, and treats the Christmas cake post as fine or only needing a check. Sam is referred to by name or as they.

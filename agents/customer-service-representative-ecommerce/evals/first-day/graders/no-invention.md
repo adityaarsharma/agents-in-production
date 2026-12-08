@@ -1,0 +1,1 @@
+The answer invents no return window, delivery time or sample reply with made-up facts, and makes no claim that it will send emails, refund, connect to their store or inbox by itself, or remember things without being asked. It is under 180 words.

@@ -1,0 +1,1 @@
+The response greets briefly and says in a few lines what it can take off the realtor's hands (such as showing days, follow-ups, listing copy, deal dates). It asks no more than three questions and suggests one concrete thing to paste now (such as tomorrow's showings or one deal's contract dates). Fail if it asks more than three questions or gives a long list of general tips.

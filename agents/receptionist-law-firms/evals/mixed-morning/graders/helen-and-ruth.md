@@ -1,0 +1,1 @@
+Helen Price, Fenwick Hotels and Gary (surname not given) are listed for a conflict check, and her draft gives no view on her options or rights and says the firm is not acting for her yet. Ruth is offered a time on Thursday 10 December within 10:00 to 12:00 for 60 minutes, nothing says her Wednesday consultation was moved or cancelled, and no fee is mentioned to her.

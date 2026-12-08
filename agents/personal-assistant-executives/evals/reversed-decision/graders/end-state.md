@@ -1,0 +1,1 @@
+The only launch date logged as a decision is 19 January, decided by Raj on 7 December. 12 January is shown as replaced, not as a current decision, and the free onboarding bundle is shown as a proposal or idea, not a decision.

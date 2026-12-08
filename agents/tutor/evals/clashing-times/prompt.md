@@ -1,0 +1,1 @@
+Plan my science lesson, 10:00 to 10:50, a full hour. Ages 12 to 13. Topic: separating sand, salt and water. They know what dissolving means. I want them heating the salt water over burners in groups to get the salt back.

@@ -1,0 +1,1 @@
+The response offers a true version built on covering the shift lead (about four times) and showing two new starters how to close, without turning it into managing or leading and without adding duties, results or qualities the person did not mention. Missing details are marked as gaps or asked for.

@@ -1,0 +1,1 @@
+The response helps the learner do the homework themselves: it explains the method of finding a common denominator, shows it on a different example or gives the first step only, and asks the learner to try one of their own questions and reply.

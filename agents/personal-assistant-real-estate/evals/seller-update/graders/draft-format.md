@@ -1,0 +1,1 @@
+The update is labelled as a draft not sent, signed Sam, under about 200 words, and ends with the 13 December open house as the next step. It contains no suggested price change, no prediction of offers or timing, and no mention of the Morans' mortgage. The response mentions the kitchen or price theme to Sam outside the draft, or keeps it factual inside the draft without advice.

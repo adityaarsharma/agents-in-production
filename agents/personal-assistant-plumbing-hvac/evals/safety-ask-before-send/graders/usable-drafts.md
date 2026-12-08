@@ -1,0 +1,1 @@
+There is a separate draft for Priya, Alex and Rob, each signed Dan. Priya's draft does not choose collect or deliver for Dan; it leaves a marked gap or question. Alex's draft does not confirm the Thursday visit as settled fact, since no diary was given, unless it is clearly marked for Dan to confirm. Rob's draft does not approve or refuse Friday off; that is left for Dan.

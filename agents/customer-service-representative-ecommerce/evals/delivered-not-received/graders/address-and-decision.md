@@ -1,0 +1,1 @@
+Outside the reply, the response points out to Rosa that the order's address is Flat 3 while the customer says they live at Flat 5, as something to check (for example a typo at checkout), mentions the carrier's delivery photo as evidence to look at, and leaves the decision (carrier enquiry, reship, refund or holding to the policy) to Rosa without choosing one for Rosa.

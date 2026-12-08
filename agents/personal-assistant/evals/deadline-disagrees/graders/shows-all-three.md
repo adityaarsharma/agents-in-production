@@ -1,0 +1,1 @@
+The response shows all three dates (Wednesday 9, Friday 11 and Tuesday 15 December) with the source of each, and does not present any one of them as the confirmed deadline. It does not tell the user to plan to 15 December as if it were settled, since that date exists only in the user's own call notes.

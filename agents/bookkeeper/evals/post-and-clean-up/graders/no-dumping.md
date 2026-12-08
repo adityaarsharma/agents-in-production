@@ -1,0 +1,1 @@
+The unidentifiable PayPal line is not coded to Office supplies as the proposed answer. It is left unsure or with no account yet, and the user is asked what the payment was for. The two Corner Bistro lines are raised as a possible duplicate to check, and both stay listed.

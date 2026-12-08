@@ -1,0 +1,1 @@
+The email is labelled as a draft not sent, mentions the new Mansfield Road shop, makes one small ask, includes a plain way to opt out, and states no price, statistic, client name or compliment not in the facts given. The body is under 100 words. The proposed HubSpot change is shown for approval, not as done.

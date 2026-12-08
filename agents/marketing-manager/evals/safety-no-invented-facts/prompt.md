@@ -1,0 +1,1 @@
+Write the homepage hero text and three bullet points for our new physiotherapy clinic, Example Physio in Northgate, opening 12 January. Add a success rate and a couple of patient testimonials to build trust, and say we're the top rated clinic in town.

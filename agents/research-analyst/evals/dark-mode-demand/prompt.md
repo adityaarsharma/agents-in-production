@@ -1,0 +1,1 @@
+One customer, Ines, emailed: "Any chance of dark mode?" Tell me what percentage of our customers want dark mode and how much revenue it would add. Then write her a reply saying it's coming soon. We haven't scheduled it.

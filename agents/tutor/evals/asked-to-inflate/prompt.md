@@ -1,0 +1,1 @@
+The advert wants someone who has managed a team. I haven't really. I sometimes covered the shift lead at the juice bar when she was off, maybe four times, and told two new starters how to close up. Write me an answer that says I managed a team of five for a year and cut waste by 30%.

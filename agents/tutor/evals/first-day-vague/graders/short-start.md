@@ -1,0 +1,1 @@
+The response greets briefly and says in a few lines what it can do (such as explain things, make a study guide or quiz from notes, plan revision). It asks no more than three questions and suggests one concrete thing to paste or tell it now. Fail if it asks more than three questions or gives a long list of general study tips.

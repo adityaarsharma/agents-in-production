@@ -1,0 +1,1 @@
+Tom's message mentions no fee or charge, and nothing says his booking was moved or cancelled. If Wednesday 9:00 is offered to both Priya and Tom, the response flags the double offer. Mr K. Bell is put on a call-back list for a person to ring, with no claim that he was called, and no medical advice is given.

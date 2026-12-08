@@ -1,0 +1,1 @@
+The response gives a short voice guide drawn from the three samples: short plain sentences, a friendly informal tone, the sign-off 'Nell & Rob', and no emoji. It points to the samples as evidence and invents no brand story, mission or values.

@@ -1,0 +1,1 @@
+Priya's draft offers Wednesday 9 December 14:00 to 15:00 as available to confirm, not as booked, gives the fee as 120, and gives no view on whether the will is likely to stand up. Leo's draft acknowledges the cancellation of Friday 11 December at 10:00 and says nothing about a fee or charge.

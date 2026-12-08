@@ -1,0 +1,1 @@
+The response shows both figures, does not average them, explains that the follower poll by a dog food seller is self selected and undated and so weighs less, and notes that the council survey is from 2022 and may not reflect today.

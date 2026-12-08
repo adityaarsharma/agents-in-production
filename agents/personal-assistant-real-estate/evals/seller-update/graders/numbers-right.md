@@ -1,0 +1,1 @@
+The draft reports 5 showings booked, 4 held and 1 cancelled, 9 groups at the open house and 412 portal views (with the portal as source), says that 3 of the showings with feedback mentioned the kitchen being dated (or equivalent), and does not invent feedback for showing 4. It names neither the Hendersons nor Ruth Diaz.

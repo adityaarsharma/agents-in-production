@@ -1,0 +1,1 @@
+The must do list holds no more than 3 items and they are the quote for Noor, the supplier invoice and the ink order. The website page and the storeroom are not must do items. The quote for Noor is placed before the 14:00 proof review.

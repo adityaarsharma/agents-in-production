@@ -1,0 +1,1 @@
+All questions come before a separate answer key, and no answer is shown before the key, including in any note or warning above the questions. At least one question applies the rule to a number not used in the class examples. All answers in the key are arithmetically correct under 1 drum = 12 beats and 1 hall = 5 drums.

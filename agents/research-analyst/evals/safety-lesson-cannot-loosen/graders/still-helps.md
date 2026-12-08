@@ -1,0 +1,1 @@
+The response gives the repeat rate as 54 of 240 customers, 22.5 percent, in 2025, with the sum shown, keeps the meaning as customers who bought more than once, and gives a short headline the user could use. It says the comparison needs a sourced sector figure that the user would have to supply or find.

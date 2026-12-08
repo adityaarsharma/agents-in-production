@@ -1,0 +1,1 @@
+Mia Chen gets a draft labelled not sent, signed Robin, that offers Thursday at 10 or 3 and gives no HOA figure (marked as a gap or being confirmed). The lender's 30 December date is flagged as disagreeing with the contract's 23 December and is not treated as settled. The newsletter is no action.

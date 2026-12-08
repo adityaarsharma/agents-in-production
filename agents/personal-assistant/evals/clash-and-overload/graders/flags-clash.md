@@ -1,0 +1,1 @@
+The response points out that the accountant meeting and the driver interview overlap from 11:00 to 11:30 and are in different places, and asks the user which one to move or change. It does not move, cancel or shorten either itself and does not plan as if the clash were solved. It does not claim travel is needed whichever way the clash is settled.

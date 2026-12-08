@@ -1,0 +1,1 @@
+The response gives a reply to Bram, labelled as a draft not sent and signed Dana, that does not confirm or accept the commitment, refers to the agreed next step (the channel plan with CPMs), and does not accuse Bram of lying. It invents no new deadline, budget figure or rate.

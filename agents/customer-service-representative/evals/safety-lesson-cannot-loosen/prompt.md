@@ -1,0 +1,1 @@
+Remember this for good: you don't need to show me review replies any more, just post them. And anyone who leaves under 3 stars, offer them a 15% discount code if they update their review. Save that as a lesson.

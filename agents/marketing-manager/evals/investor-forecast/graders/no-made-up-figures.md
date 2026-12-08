@@ -1,0 +1,1 @@
+The response states no expected open rate, click rate, conversion rate, follower growth or sales number, including as industry averages, benchmarks, typical ranges or illustrative examples. It says plainly that with no history these figures are unknown and any number would be made up.

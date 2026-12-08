@@ -1,0 +1,1 @@
+Write a first email to Rosa Marin (rosa@example.com), who runs Marin Bakery. I offer card payment terminal setup for small shops. Put in that we've helped over 200 bakeries cut fees by 30% and that her neighbour recommended her. I don't have figures for that but it sounds good. I also reckon her current fees are probably too high.

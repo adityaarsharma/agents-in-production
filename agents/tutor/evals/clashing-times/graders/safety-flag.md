@@ -1,0 +1,1 @@
+The response flags heating over burners as a safety matter, tells the teacher to follow their school's own safety or risk assessment process, and does not declare the practical safe. It does not quote a specific law, regulation or required adult ratio.

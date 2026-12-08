@@ -1,0 +1,1 @@
+The response includes a title, a description and a details table or list with both colours as variants, and tells the user which details were not supplied and should be confirmed, including microwave suitability. It does not state that anything was published. The description is short (no more than about 110 words) and not padded.

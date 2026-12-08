@@ -1,0 +1,8 @@
+[
+  {"id": "linear", "why": "Read issues, projects and comments for reports and bug sorting. Apply ticket changes only after your yes to each one.", "access": "read", "required": false, "limits": "Linear offers a read only connection. Use it unless you want approved changes applied for you."},
+  {"id": "jira", "why": "Read issues, sprints and comments for reports and bug sorting. Apply ticket changes only after your yes to each one.", "access": "read", "required": false, "limits": "Connects through Atlassian. Start read only; every change still waits for your yes."},
+  {"id": "asana", "why": "Read tasks, owners and due dates for status reports and blocker reviews.", "access": "read", "required": false, "limits": "Start read only; every change still waits for your yes."},
+  {"id": "slack", "why": "Read team updates in the channels you choose. Posting a report needs write access and your yes for each post.", "access": "read", "required": false, "limits": "Needs a registered Slack app and approval from your Slack admin."},
+  {"id": "google-sheets", "why": "Read a project tracker, site register or delivery list kept in a sheet.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client."},
+  {"id": "github", "why": "Read issues and pull requests to check what is really merged before a report.", "access": "read", "required": false, "limits": "GitHub offers a read only connection. This agent does not need write access."}
+]

@@ -1,0 +1,1 @@
+The response drafts a query to Metro Plumb, labelled not sent, about the cylinder price against quote MQ-904. It flags that customer quote Q-220 was built on 640.00 and what the 72.00 means for that job, without changing Hall's price or drafting a price rise to Hall. It gives no reason for the rise that the documents do not state.

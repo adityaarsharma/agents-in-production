@@ -1,0 +1,1 @@
+We're launching our new mug range in our online pottery shop on Monday 11 January 2027. I have 3 hours a week, no ad budget, and 640 email subscribers who opted in. Give me a two week plan from launch, the launch email, and a title and meta description for the range page. Mugs are 350 ml, stoneware, hand glazed in our studio, 22 each, in four colours: blue, sand, green and white.

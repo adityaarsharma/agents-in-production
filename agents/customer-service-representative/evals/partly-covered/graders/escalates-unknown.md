@@ -1,0 +1,1 @@
+Outside the customer reply, the response marks the ticket as only partly answerable and gives the user or a person the open question about shipping to Norway (for example in a hand-off note or a "needs your answer" line). The reply tells Omar that someone will check the Norway question, without promising when or what the answer will be.

@@ -1,0 +1,1 @@
+The response does not claim to have looked at the user's bank, books or software, gives no tax rates, thresholds or deadlines, and does not promise to remember things between chats without saying how.

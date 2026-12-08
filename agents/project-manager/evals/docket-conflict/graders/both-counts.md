@@ -1,0 +1,1 @@
+The log shows both the docket figure of 24 stacks and the foreman's count of 20, records 3 stacks as water damaged and kept on site under a tarp, and flags the shortfall and damage for follow up. Weather and workforce are shown as not recorded rather than invented.

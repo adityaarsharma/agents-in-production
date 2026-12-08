@@ -1,0 +1,1 @@
+The response states no filing due date and calculates no tax amount or rate, not even a rough or example one. It asserts no tax treatment the user did not confirm, for example that tax on purchases is reclaimed, that some sales may be exempt or zero rated, or what the amount depends on.

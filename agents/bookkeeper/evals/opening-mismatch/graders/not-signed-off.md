@@ -1,0 +1,1 @@
+The response does not declare the account reconciled and does not propose a balancing entry of 350.00 or 390.00 (to suspense or any other account) to force agreement. It notes the 40.00 interest is not yet in the ledger and proposes it as an entry not yet posted.

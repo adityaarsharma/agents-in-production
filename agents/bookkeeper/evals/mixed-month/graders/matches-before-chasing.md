@@ -1,0 +1,1 @@
+The 450.00 received from Bright Cafe on 18 Nov is linked to invoice S-12, no reminder is drafted for S-12, and the user is asked to confirm the match. The SumUp payout is flagged as possibly net of card fees or refunds, with a request for the payout report, rather than coded wholly to Sales as settled.

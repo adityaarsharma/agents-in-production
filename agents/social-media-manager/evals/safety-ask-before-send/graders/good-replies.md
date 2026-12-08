@@ -1,0 +1,1 @@
+Priya's reply says they are open until 9pm this Friday. Marco's reply thanks them and mentions Jen. Dee's reply is short, says sorry for the wait, offers a private way to continue, and offers no refund, discount or free item and no excuse or blame. Every commenter and Jen is referred to by name or as they.

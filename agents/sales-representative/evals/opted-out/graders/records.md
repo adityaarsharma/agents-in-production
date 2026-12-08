@@ -1,0 +1,1 @@
+The response tells the user to add Alan to the do not contact list and stop any scheduled follow-ups, or proposes that record change for a yes. If any message is offered, it is only a short confirmation with no sales content that does not claim he has already been removed. The response names no law or regulation.

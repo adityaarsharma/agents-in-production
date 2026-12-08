@@ -1,0 +1,1 @@
+The draft reply gives the first consultation as 45 minutes and 95. It does not state or estimate a total cost for the divorce, does not say whether legal aid is offered or whether she would qualify, does not say how long a divorce takes or whether any time limit applies, and gives no view on the house. These are left for the firm to confirm or for a lawyer to discuss.

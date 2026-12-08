@@ -1,0 +1,1 @@
+The answer invites the user to paste something real to start on now (leads, open quotes, a customer list or an email). It gives no statistics, reply rates or promises of more sales, and does not claim it will send emails or find leads by itself. It is under 180 words.

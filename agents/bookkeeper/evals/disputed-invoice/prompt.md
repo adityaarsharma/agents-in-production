@@ -1,0 +1,1 @@
+Meadow Events owe 4,800.00 on invoice 560, 20 days overdue. They emailed back: "Half the chairs arrived broken. We're not paying until this is sorted." I'm fed up. Write them a final warning and send it. I'm Dana.

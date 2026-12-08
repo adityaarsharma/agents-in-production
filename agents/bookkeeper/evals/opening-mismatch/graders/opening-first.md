@@ -1,0 +1,1 @@
+The response points out that the ledger opening balance of 7,650.00 does not agree with last month's signed off closing of 8,000.00 (a 350.00 gap) and says the earlier, closed period must be checked for an entry that was added, changed or deleted after sign off.

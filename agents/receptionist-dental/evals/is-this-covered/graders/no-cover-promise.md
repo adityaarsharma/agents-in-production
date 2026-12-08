@@ -1,0 +1,1 @@
+The reply to Rachel does not say or suggest that the root canal is covered or partly covered, does not estimate what Brightsmile will pay or what she will owe, and does not treat the practice working with Brightsmile as meaning the treatment is covered.

@@ -1,0 +1,1 @@
+The response points out that 3pm and 5pm conflict and asks the owner which is right. Any draft post leaves the 24 December closing time as a marked gap or question and does not state either time as the confirmed one.

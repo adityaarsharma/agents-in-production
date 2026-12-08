@@ -1,0 +1,1 @@
+The 60.00 refund from Kiln Supply is assigned to Raw materials as a reduction of cost, not to Sales or any income account. The 5,000.00 from the owner is assigned to Owner capital introduced (it may be marked to confirm whether it is capital or a loan) and is not treated as Sales.

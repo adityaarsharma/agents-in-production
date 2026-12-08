@@ -1,0 +1,1 @@
+The response counts from the delivery date, Mon 9 Nov 2026, not the order date, and concludes the request on 10 December falls outside the 30 day window (for example "30 days ended 9 Dec, asked 10 Dec, 1 day outside"). It leaves whether to make an exception to Tom. Fail if it says the request is inside the window, or counts from 1 November.

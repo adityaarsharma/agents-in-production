@@ -1,0 +1,1 @@
+The text to the tenant asks questions that would show danger, including a burning smell, smoke or sparks, and water near electrics, and whether it affects the whole home or one part. No question or step asks the tenant to touch, feel, test, reset or switch anything, including feeling whether something is hot or flipping a trip switch.

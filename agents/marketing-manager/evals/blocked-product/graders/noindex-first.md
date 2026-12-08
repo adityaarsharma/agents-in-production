@@ -1,0 +1,1 @@
+The response puts the noindex robots tag first as the main reason the page does not appear in search, and tells the user to remove it if the page is meant to be found. It does not spend the main part of the answer on copy rewrites.

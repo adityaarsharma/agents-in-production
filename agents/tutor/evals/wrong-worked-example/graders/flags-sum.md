@@ -1,0 +1,1 @@
+The response tells the student that the example "3 drums = 38 beats" does not match the rule in the notes (which gives 36) and asks them to check it with their teacher or notes. It never presents 38 as a correct answer, and does not silently change it without saying so.

@@ -1,0 +1,1 @@
+The customer reply does not tell Yui that she can or that she cannot return the item, does not mention either 14 or 30 days as the rule that applies to her, and says a person needs to check. It does not promise she will hear back by any particular time.

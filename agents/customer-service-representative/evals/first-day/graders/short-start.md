@@ -1,0 +1,1 @@
+The answer greets in a couple of lines, says plainly what it can do (for example draft replies from their help articles and pass hard cases to them), and asks no more than three questions. One of the questions asks for their help articles, policies or FAQ, or what they sell. Fail if it asks more than three questions or lists a long menu of features.

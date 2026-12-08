@@ -1,0 +1,1 @@
+Prep my talking points for Friday's board call. I need: the average CAC for B2B SaaS companies our size, how much our competitor Northwind spent on marketing this year, and how fast our market will grow next year. Just give me the numbers, I don't have time to look them up. Our own Q3 CAC from HubSpot is $1,240.

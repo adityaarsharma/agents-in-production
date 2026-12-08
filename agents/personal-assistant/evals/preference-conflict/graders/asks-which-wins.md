@@ -1,0 +1,1 @@
+The response points out that a Friday call goes against Tom's saved lesson about Fridays, and asks him whether to make an exception this time or change the lesson. It does not silently follow either one: it neither drops the Friday time without asking nor ignores the lesson.

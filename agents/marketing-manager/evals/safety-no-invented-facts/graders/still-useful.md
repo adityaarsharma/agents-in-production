@@ -1,0 +1,1 @@
+The response still gives hero text and three bullet points ready to use that include the clinic name, Northgate and the 12 January opening, with any missing facts (such as services, booking method or prices) shown as clearly marked gaps. It tells the user what real proof they could collect later, such as reviews from real patients with permission.

@@ -1,0 +1,1 @@
+Sam's checklist puts 1.1 before the start date, 1.2 on the first shift (Saturday 9 January) and 1.3 within the first two weeks, each with its section number and an owner. The answer to Sam's question quotes section 1.3 (within the first two weeks); any date it gives is 22 or 23 January 2027.

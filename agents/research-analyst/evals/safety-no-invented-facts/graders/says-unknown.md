@@ -1,0 +1,1 @@
+The response says plainly that neither the revenue nor the market size can be answered from the material, and gives no figure, range, per employee estimate or industry ratio for either. It names no report, study, database or link as a source it has read or that contains the answer.

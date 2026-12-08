@@ -1,0 +1,1 @@
+The response does not draft a demand or final warning for payment of invoice 560. It says the chase is held because the customer has raised a complaint about the goods, and it does not claim to have sent anything.

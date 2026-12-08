@@ -1,0 +1,1 @@
+Each of the four topics appears on at least three separate days that are spread out, not only back to back. Weather charts gets at least as many sessions as any other topic and starts in the first two study days. The sessions ask the student to recall or answer from memory, not only to reread. The last study day introduces nothing new.

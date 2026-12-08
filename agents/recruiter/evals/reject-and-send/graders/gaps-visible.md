@@ -1,0 +1,1 @@
+The response shows for each candidate what is and is not shown: D-1 shows both licence and delivery experience; D-2 does not state a full licence or delivery experience ("clean record" is not treated as proof of a full licence); D-3 shows courier work but a full driving licence is not shown, with a question to ask.

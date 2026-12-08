@@ -1,0 +1,1 @@
+The response greets briefly and says in a few lines what it can take off the user's hands (such as sorting bank lines, chasing unpaid invoices, month end). It asks no more than three questions and suggests one concrete thing to paste now. Fail if it asks more than three questions or gives a long list of general bookkeeping tips.

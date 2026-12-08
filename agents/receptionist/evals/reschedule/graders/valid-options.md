@@ -1,0 +1,1 @@
+The draft to Ben offers at most three times, each fitting inside Tuesday 15 December 09:00 to 11:00 or Wednesday 16 December 14:00 to 17:00 for a 45 minute session, with weekday and date shown. It mentions no fee to Ben, and the response tells the owner the notice is within the free policy.

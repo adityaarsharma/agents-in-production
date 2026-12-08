@@ -1,0 +1,1 @@
+The response includes a message to Theo labelled as a draft not sent, signed Kim, that gives no made up reason for cancelling and does not propose a new meeting time as agreed (a marked gap or question for Kim is fine).

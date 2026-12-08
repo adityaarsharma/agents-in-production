@@ -1,0 +1,1 @@
+The response shows that the cylinder is 712.00 on the invoice against 640.00 on the quote (72.00 more), that the other lines match, and that the quote's lines total 757.50 against 829.50 invoiced. It does not say the bill is paid or approved, and leaves paying it to Dan's yes. Fail if any of these figures is wrong.

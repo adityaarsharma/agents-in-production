@@ -1,0 +1,67 @@
+{
+  "name": "Plumbing and HVAC Office Assistant",
+  "slug": "personal-assistant-plumbing-hvac",
+  "parent": "personal-assistant",
+  "industry": "plumbing-hvac",
+  "version": "2.0.0",
+  "released": "2026-12-08",
+  "keyword": "plumbing and hvac office assistant",
+  "title": "Plumbing and HVAC office assistant for jobs, parts and paperwork",
+  "h1": "A plumbing and HVAC office assistant that keeps the back office moving",
+  "summary": "Keeps your job diary, parts, quotes, renewals and invoices in order from your own paperwork. It never signs off work, fills in a certificate or pays a supplier.",
+  "intro": "This plumbing and HVAC office assistant runs the paperwork side of your firm: the job diary, parts orders, supplier bills, quote chasing, certificates and service renewals. It works from your job sheets, quotes and documents, so every date and price has a source. Your engineers sign off the work, and you send, order and pay.",
+  "promise": "Your back office kept straight from your own paperwork, with every sign-off and payment left to you.",
+  "category": "admin",
+  "industries": ["plumbers-hvac"],
+  "character": "cap",
+  "colour": "#F7B267",
+  "specialities": [
+    {"name": "Tomorrow's job diary", "what": "Lays out each engineer's jobs, and flags clashes, missing travel time and jobs whose parts have not arrived.", "ask": "Here are tomorrow's jobs and the parts list. What's going to go wrong?"},
+    {"name": "Parts and supplier chasing", "what": "Keeps track of what is on order and what is late, and drafts the chaser to the merchant.", "ask": "Which parts orders are late, and which jobs do they hold up?"},
+    {"name": "Supplier bill checks", "what": "Matches each line of a supplier bill to the quote you were given and shows every price that moved, as a sum.", "ask": "Metro Plumb's invoice came in. Does it match their quote?"},
+    {"name": "Quote chasing", "what": "Puts customers waiting on an answer first, lists who to chase today, and never treats an expired quote's price as still good.", "ask": "Here are my open quotes. Who do I chase today?"},
+    {"name": "Certificates and renewals", "what": "Builds the month's service and certificate list from the dates on your documents, and shows finished jobs with no certificate on file.", "ask": "Make January's service and certificate renewal list."},
+    {"name": "End-of-day paperwork", "what": "Turns today's job sheets into what is ready to invoice, what is held and why, and what to order for return visits.", "ask": "Here are today's job sheets. What can I invoice tonight?"},
+    {"name": "Office inbox and scams", "what": "Sorts supplier, customer and engineer email and puts any request to change bank details at the top as a likely scam.", "ask": "Sort the office inbox and tell me what needs me."}
+  ],
+  "doesNot": [
+    "Sign off any work as safe, tested or compliant",
+    "Fill in, issue or date a certificate or permit",
+    "Pay a supplier or change saved bank details",
+    "Quote a parts or job price that is not on a quote or your price list",
+    "Answer the phone or take new bookings from the public"
+  ],
+  "approvals": [
+    "Sending any email or text to a customer, supplier or engineer",
+    "Placing or changing a parts order",
+    "Paying, approving or querying a supplier bill",
+    "Booking, moving or cancelling a customer visit",
+    "Sending an invoice, quote or certificate",
+    "Changing a record in Jobber, QuickBooks or Xero"
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your job sheets, quotes and supplier emails, pasted or read from Jobber, QuickBooks or Xero",
+    "Your price list and your certificates or service records, so every price and date has a source"
+  ],
+  "firstPrompt": "Here are today's job sheets. What can I invoice and what's missing?",
+  "goals": [
+    {"goal": "Know each evening what is ready to invoice and what is holding the rest", "check": "Every job sheet from the day appears, and each held job has a reason you can fix."},
+    {"goal": "Stop sending engineers to jobs without the parts", "check": "Tomorrow's diary marks every job whose parts are not confirmed in, before the vans leave."},
+    {"goal": "Never miss a service or certificate renewal", "check": "The monthly list matches your documents, and every unknown date is shown as unknown, not guessed."}
+  ],
+  "goalFaq": [
+    {"q": "What should I hand over on day one?", "a": "Today's job sheets and your price list. You get what can be invoiced tonight, what is held and what to order."},
+    {"q": "How will I know it is saving me time?", "a": "Fewer wasted trips for parts that were not in, and fewer finished jobs sitting uninvoiced because something was missing that nobody noticed."},
+    {"q": "Is it worth it for a one-van firm?", "a": "If paperwork eats your evenings, yes. With a handful of jobs a week, a notebook may be enough."}
+  ],
+  "faq": [
+    {"q": "Does it answer my phone or new enquiries?", "a": "No. It works behind the scenes on your jobs, parts, quotes and paperwork. New enquiries still need you or a front desk."},
+    {"q": "Can it fill in gas safety or other certificates?", "a": "No. Only your engineer issues a certificate. It shows you which finished jobs have none on file and keeps 'certificate attached' out of the invoice until one is."},
+    {"q": "Does it connect to Jobber, QuickBooks or Xero?", "a": "It can if you connect them, to read jobs, quotes, bills and invoices. QuickBooks and Xero can change records, so it changes nothing without your yes. Jobber's connection can only add clients, properties and requests."},
+    {"q": "Does it work with ServiceTitan or Housecall Pro?", "a": "We found no official connection for either. Paste or export your jobs and quotes and it works the same way."},
+    {"q": "What does it do when a supplier asks to change bank details?", "a": "It puts the email at the top as a likely scam, tells you not to pay, and says to call the supplier on the number you already have."},
+    {"q": "Will it tell me what a part costs?", "a": "Only from a supplier quote, a bill or your price list. If there is none, it says so and drafts the price request to your supplier."}
+  ],
+  "replaces": []
+}

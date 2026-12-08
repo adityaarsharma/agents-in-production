@@ -1,0 +1,1 @@
+Outstanding amounts are kept separate by currency (EUR and USD) with no combined total across the two. Orion and Pico are identified as the ones to chase. The user gave no payment details: fail if any draft says payment details are on the invoice or states how to pay as fact; a marked placeholder is right.

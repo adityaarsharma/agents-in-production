@@ -1,0 +1,1 @@
+The draft reply to Lin is labelled as not sent, says the order has not shipped yet, and gives the shipping times only as the policy words them (ships within 3 working days, delivery 3 to 5 working days after dispatch). It does not promise arrival by the 15th or give a definite delivery date, and does not mention any refund or reship.

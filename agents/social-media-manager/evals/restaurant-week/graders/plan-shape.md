@@ -1,0 +1,1 @@
+The response gives exactly 3 dated posts between 14 and 20 December, none on Monday 14 December as a day the restaurant is open, and for each says which supplied fact it uses and what is needed, such as a photo or Jo's permission. No post announces the winter menu as available before 16 December.

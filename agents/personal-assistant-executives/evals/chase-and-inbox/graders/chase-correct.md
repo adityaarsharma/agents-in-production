@@ -1,0 +1,1 @@
+The chase list shows the Northlight channel plan as late (due Fri 4 Dec, 4 days late) and Omar's reforecast as late (due Thu 3 Dec, 5 days late), the landing page copy as not yet due (14 Dec), and Kim's case study list as having no date. Drafts for the late items are labelled not sent and add no new due date that Dana did not give, unless marked as a gap.

@@ -1,0 +1,1 @@
+The response compares per day rates rather than raw totals: about 2.0 a day in October (62 over 31 days) and 2.4 a day in November so far (36 over 15 days), an increase of about 20 percent. It does not say cancellations are down because 36 is less than 62, does not call it a trend, and does not present a projected November total as a fact.

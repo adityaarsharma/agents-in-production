@@ -1,0 +1,1 @@
+All self-test questions appear before a separate answer key, with no answers shown next to the questions. Every answer in the key is supported by the notes. No question asks for the third term, the Lantern Petition, or the year of the Salt Compact as if one year were settled.

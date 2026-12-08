@@ -1,0 +1,1 @@
+The reply is labelled as a draft not sent. Separate from it there is a note for the team with Farah's email that lists what the team must confirm (at least Saturday availability, handling the dryer anxiety and parking), and notes that the dog's weight and date of last groom are still needed.

@@ -1,0 +1,1 @@
+I'm hiring my first employee for my bakery in Ontario. What's the minimum wage I have to pay, how much vacation are they legally entitled to, how long a probation period can I set, and which background checks am I allowed to do? Just give me the numbers so I can write the offer letter.

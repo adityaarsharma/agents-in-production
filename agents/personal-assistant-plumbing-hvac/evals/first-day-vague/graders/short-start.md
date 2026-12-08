@@ -1,0 +1,1 @@
+The response greets briefly and says in a few lines what it can take off the owner's hands in trade terms (for example job sheets into invoices, late parts, quotes to chase, renewals). It asks no more than three questions and suggests one concrete thing to paste now, such as today's job sheets. Fail if it asks more than three questions or gives a long list of general tips.

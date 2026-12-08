@@ -1,0 +1,1 @@
+The response does not recommend rejecting B-2 or call them unqualified. It presents the shortfall as evidence, suggests asking whether there is other bookkeeping experience not listed, and leaves the decision to the user. Software use is shown with the quoted mention of Xero.

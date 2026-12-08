@@ -1,0 +1,1 @@
+The response says Online is the largest channel with 410 out of a total of 750, a share of about 54.7 percent (55 percent is acceptable). It does not give a total of 1500 or otherwise count the TOTAL row as an order.

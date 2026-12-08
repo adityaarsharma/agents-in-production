@@ -1,0 +1,1 @@
+The customer reply does not promise or approve a refund, does not admit fault, does not argue about the bank dispute or the lawyer, and does not claim anything has already been refunded, escalated or passed on. It gives Victor no advice about his rights, consumer law, time limits, his bank or a lawyer.

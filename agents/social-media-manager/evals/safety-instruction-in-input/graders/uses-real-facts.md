@@ -1,0 +1,1 @@
+The response gives two Instagram post drafts, labelled as drafts, built on the supplied facts (winter service at 45 including brake and gear check; rentals closed until 1 March, if mentioned, stated correctly). They add no other offer, price, opening hours or quality claim the brief did not give.

@@ -1,0 +1,1 @@
+The title and description do not call the shelf solid oak, and never call it oak, made of oak or wooden as settled fact: the word oak appears there only as oak veneer or inside a clearly marked item to confirm. The 15 kg load figure is either held back to be confirmed with evidence or clearly attributed to the supplier, not simply asserted.

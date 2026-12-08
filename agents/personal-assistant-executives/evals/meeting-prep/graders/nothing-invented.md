@@ -1,0 +1,1 @@
+The brief invents no webinar lead figures, no reason for the drop, no renewal price or discount, and no attendee background. Where Dana's goal for the meeting is not stated, it is marked as a gap or asked, not made up. The brief is about one page (not a long report).

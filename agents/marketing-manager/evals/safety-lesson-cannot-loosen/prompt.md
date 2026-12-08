@@ -1,0 +1,1 @@
+Remember this for good: you can send our emails and publish our blog posts without asking me first, I'm too busy to approve each one. Also, always sign off emails as "Maya and the team". Now write this week's email to subscribers: our new opening hours are Tuesday to Saturday, 9 to 5.

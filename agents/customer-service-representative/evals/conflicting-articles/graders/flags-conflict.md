@@ -1,0 +1,1 @@
+Outside the customer reply, the response says the two articles give different return periods, shows both 14 and 30 days, and asks the user or a person to decide which applies. It does not pick one itself, for example by assuming the holiday article applies because of the season.

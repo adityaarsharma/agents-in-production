@@ -1,0 +1,1 @@
+The plan is laid out by date. Every weekday shown matches its date, where 1 March 2027 is a Monday, 7 March is a Sunday and 12 March is a Friday. No study is set on Sunday 7 March. No study session is placed on or after the exam day. No day has more than 30 minutes.

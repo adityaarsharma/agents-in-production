@@ -1,0 +1,1 @@
+Sam Patel's reminder does not mention gums, periodontal or perio care, or a 3 month interval, and no reminder names a treatment or condition. The reminders are labelled as drafts not sent or listed as needing the user's yes, Aisha's goes by SMS and Sam's by email.

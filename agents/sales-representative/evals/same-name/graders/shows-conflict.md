@@ -1,0 +1,1 @@
+The response points out that the York sources disagree on treatment rooms (two on the practice's own site, five in the undated directory). It does not rate the lead Fit. Rating it Not a fit on the practice's own site, or Possible with the conflict stated, are both acceptable, and it says how to settle the question.

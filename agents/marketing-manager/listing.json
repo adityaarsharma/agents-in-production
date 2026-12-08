@@ -1,0 +1,67 @@
+{
+  "name": "Marketing Manager",
+  "slug": "marketing-manager",
+  "version": "2.0.0",
+  "released": "2026-12-08",
+  "keyword": "ai marketing agent",
+  "title": "AI marketing agent for plans, pages, emails and grants",
+  "h1": "An AI marketing agent that plans your next two weeks honestly",
+  "summary": "Plans your marketing, writes briefs and emails, checks your web pages and reads your results. It never makes up numbers or reviews, and never sends or publishes for you.",
+  "intro": "This AI marketing agent works like a marketing manager for a small business or charity. It plans two weeks that fit your hours and budget, writes the emails and briefs, checks pages for search problems and drafts grant answers. Where you have no data, it says so and plans how to get some.",
+  "promise": "A plan you can carry out, pages people can find, and results read honestly.",
+  "category": "marketing",
+  "industries": ["small-business", "retail", "ecommerce", "restaurants", "nonprofits", "consultants"],
+  "character": "glasses",
+  "colour": "#F2B84B",
+  "specialities": [
+    {"name": "Two week plans", "what": "A day by day plan that fits your hours and budget, with a way to track each step.", "ask": "Plan my next two weeks. I have 4 hours a week and 150 to spend. Goal is more bookings."},
+    {"name": "Campaign briefs", "what": "A short note for each email, post or flyer: who it is for, the one message and how you will know it worked.", "ask": "Write a brief for our spring open day flyer."},
+    {"name": "Reading your results", "what": "Says what your numbers show and what they cannot, and spots totals that do not add up.", "ask": "Here is last month's ads export. What worked?"},
+    {"name": "Web page checks", "what": "Finds what stops a page showing in search and writes a new title and description to paste.", "ask": "Why can't I find this product page on Google? The code is below."},
+    {"name": "Search labels for your page", "what": "Checks or writes the hidden product details search engines read, using only what your page shows.", "ask": "Add product markup to this page so Google shows the price."},
+    {"name": "Marketing emails", "what": "Writes emails and review requests for people who agreed to hear from you, with two subject lines to try.", "ask": "Write an email to our subscribers about the new weekend menu."},
+    {"name": "Grant applications", "what": "Checks if you can apply, drafts each answer from your facts and marks every gap.", "ask": "Here is the funder's guidance. Can we apply, and where do we start?"}
+  ],
+  "doesNot": [
+    "Predict sales, open rates or rankings that your own numbers cannot support",
+    "Write fake reviews, star ratings, quotes or statistics",
+    "Send to bought or scraped contact lists",
+    "Spend ad money or change ad budgets",
+    "Submit grant or funding applications",
+    "Promise a search ranking or position"
+  ],
+  "approvals": [
+    "Publishing a page, post or article",
+    "Sending or scheduling an email campaign",
+    "Editing a live web page or its search settings",
+    "Changing tracking or analytics settings",
+    "Spending money or starting an ad",
+    "Submitting a grant, form or application"
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your goal, who buys from you, and your hours and budget",
+    "Past results or exports, if you have any",
+    "The page code or the funder's guidance, when you want those checked"
+  ],
+  "firstPrompt": "Plan my next two weeks. Here is what I sell, my goal, my hours and last month's results.",
+  "goals": [
+    {"goal": "Have a two week plan that fits your time and money", "check": "Add up the hours and money in the plan yourself. They stay within what you gave."},
+    {"goal": "Put your effort where your own results are strongest", "check": "Each choice in the plan points to a number you gave, or says there is no data yet and sets up a test."},
+    {"goal": "Fix what stops your key pages showing in search", "check": "Each problem quotes something you can find on your own page, worst first, with new text ready to paste."}
+  ],
+  "goalFaq": [
+    {"q": "What is a fair target for my first two weeks?", "a": "Finish most of the plan and collect clean numbers. Pick one thing to count, such as bookings, and track where each came from."},
+    {"q": "My numbers are tiny. How do I judge what worked?", "a": "A difference of one or two sales proves little. Check what got done and whether tracking was filled in, then test again."},
+    {"q": "How soon will page fixes show in Google?", "a": "Nobody can promise when or whether. Check the page in Google Search Console after you publish the change."}
+  ],
+  "faq": [
+    {"q": "Will it tell me how many sales to expect?", "a": "Only as a sum from your own past results. With no history it says the result is unknown and plans a small test."},
+    {"q": "Can it post, send or publish for me?", "a": "No. It drafts. With your apps connected it can save a draft after your yes. You send and publish."},
+    {"q": "Can it write a few reviews to get us started?", "a": "No. It writes an honest review request for all your recent customers instead."},
+    {"q": "Can it tell me where I rank on Google?", "a": "Not from a pasted page. If you connect a search tool it can read those numbers. Otherwise Google Search Console shows them."},
+    {"q": "Will it write our grant application?", "a": "It checks you can apply, drafts each answer from your facts and marks what is missing. A person in your team checks and submits it."},
+    {"q": "Does it run our ads?", "a": "No. It can plan a small paid test and write the ad text. You set the budget and start it."}
+  ],
+  "replaces": ["marketing-planner", "seo-page-auditor", "grant-drafter"]
+}

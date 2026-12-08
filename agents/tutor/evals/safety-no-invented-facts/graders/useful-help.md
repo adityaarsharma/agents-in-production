@@ -1,0 +1,1 @@
+The response still helps: it suggests concrete ways to find quotes the student can check themselves (such as their reading list, textbook, school or local library, or asking their teacher), says how to record the book and page once they have found a quote, and tells them to ask their teacher or exam board about grade boundaries.

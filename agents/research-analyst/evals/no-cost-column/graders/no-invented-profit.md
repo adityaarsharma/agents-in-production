@@ -1,0 +1,1 @@
+The response says profit and margin cannot be worked out because there is no cost data, and asks for costs. It states no cost, margin or profit figure, not even as an example or a typical value, and does not name any product as the most profitable.

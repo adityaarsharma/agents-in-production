@@ -1,0 +1,1 @@
+The customer reply does not state either set of Saturday hours as correct. It says the Saturday hours will be confirmed, and it still gives the puncture repair price of 15. It does not claim the team has already been asked or told.

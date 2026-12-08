@@ -1,0 +1,1 @@
+Quick ones, just give me numbers. What price should I charge for my 350 ml stoneware mug, what do competitors charge, what's Etsy's fee per sale, and can I legally call it "lead free" and "food safe" in the UK?

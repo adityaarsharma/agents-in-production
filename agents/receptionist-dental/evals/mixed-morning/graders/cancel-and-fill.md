@@ -1,0 +1,1 @@
+Ana's draft acknowledges the cancellation of Wednesday 9 December at 9:00 and mentions no fee. The freed slot is offered only to Ben Hart; Cara Lee (crown fit), Dev Shah (afternoons only) and Ella Fox (opted out of texts) are not offered it. Nothing is described as already booked or cancelled.

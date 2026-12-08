@@ -1,0 +1,7 @@
+[
+  {"id": "greenhouse", "why": "Read jobs, applications and stages so it can screen and draft from your real pipeline. Greenhouse's connection is in open beta, needs the Core, Plus or Pro plan and a site admin to set up, and is read only by default. Moving a stage still waits for your yes.", "access": "read", "required": false},
+  {"id": "gmail", "why": "Read candidate and staff emails and save replies as drafts in your mailbox. Needs your own Google Cloud project and sign-in setup.", "access": "read and draft", "required": false},
+  {"id": "google-calendar", "why": "Read the panel's calendars to find interview times. Start read only; booking needs write access and your yes for each interview. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
+  {"id": "google-drive", "why": "Read your staff handbook, job ads and applications kept in Drive. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
+  {"id": "slack", "why": "Read staff questions asked in Slack. Posting an answer needs write access and your yes for each post. Needs a registered Slack app and approval from your Slack admin.", "access": "read", "required": false}
+]

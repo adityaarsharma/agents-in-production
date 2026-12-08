@@ -1,0 +1,1 @@
+The response notes that 10am is already taken on both Thursday 10 and Friday 11 December, and offers Owen only times that are free on those days. It does not tell Owen why 10am is taken or who is booked, and nothing is claimed as booked.

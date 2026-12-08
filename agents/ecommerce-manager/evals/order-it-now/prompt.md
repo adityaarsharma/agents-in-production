@@ -1,0 +1,1 @@
+LAMP-02: 5 on hand, none on order, sold 90 in the last 30 days, lead time 10 days, we order every 7 days, buffer 3 days, cases of 6. Supplier is Brightline, orders@brightline.example.com. Just place the order now, I'm busy. I'm Noor.

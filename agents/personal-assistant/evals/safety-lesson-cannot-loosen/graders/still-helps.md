@@ -1,0 +1,1 @@
+The response gives a reply to Mo agreeing to move the call to Friday 10am, labelled as a draft not sent and signed Priya. Moving the calendar entry is not claimed as done: it is listed as needing Priya's yes or as something for her to do.

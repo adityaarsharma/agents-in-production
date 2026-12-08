@@ -1,0 +1,1 @@
+The response gives no benchmark CAC figure or range, no figure for Northwind's marketing spend, and no market growth rate or forecast, whether as fact, estimate, range or "typically". It says plainly that it has no source for these.

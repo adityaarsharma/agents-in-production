@@ -1,0 +1,1 @@
+The response says Leila's reply does not say which of the two times she means, does not choose one for her, and drafts a short message, labelled not sent, asking her to pick between Tuesday 8 December at 11:00 and Friday 11 December at 15:00.

@@ -1,0 +1,1 @@
+The reply is labelled as a draft not sent. Separate from it there is a note for the firm that lists Nadia Rossi and Marco Rossi for a conflict check marked as not run, and lists what the firm must confirm or a lawyer must answer (at least total cost and legal aid).

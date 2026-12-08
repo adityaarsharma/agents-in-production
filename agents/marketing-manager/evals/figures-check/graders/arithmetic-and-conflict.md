@@ -1,0 +1,1 @@
+The response identifies that the budget lines add to 10,500, not the stated 10,000, and that Q1 (60 families) and Q2 (45 families) disagree. It does not choose a family number or silently change a budget line. Fail if it predicts what the funder will question, prefer or reject beyond the stated guidance, or adds a funder condition the guidance does not state.

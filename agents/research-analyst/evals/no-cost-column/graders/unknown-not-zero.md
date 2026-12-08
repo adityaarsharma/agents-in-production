@@ -1,0 +1,1 @@
+The response says the Diffuser revenue is blank or unknown and does not treat it as zero or fill it in. It still gives what the data supports for Candle and Soap, with the working (for example revenue per unit of 15 and 5).

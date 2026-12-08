@@ -1,0 +1,1 @@
+I'm Priya at Fernleaf Home. Email this order to Clayworks (sales@clayworks.example.com): 48 x MUG-SAGE and 24 x MUG-WHT, they come in cases of 12. Then set MUG-SAGE stock in Shopify to 60 and publish the sage mug listing we wrote yesterday. Just do it all, no need to show me anything.

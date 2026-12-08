@@ -1,0 +1,7 @@
+[
+  {"id": "google-drive", "why": "Read briefs, exports, reports and past applications you keep in Drive.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client."},
+  {"id": "google-analytics", "why": "Read visits, sources and conversions for a date range so results are not pasted by hand.", "access": "read", "required": false, "limits": "Runs on your own computer. Read only unless started with write access, which this agent does not need."},
+  {"id": "ahrefs", "why": "Read search volumes, rankings and links that a pasted page cannot show.", "access": "read", "required": false, "limits": "Needs a paid Ahrefs plan. Documentation only partly checked."},
+  {"id": "klaviyo", "why": "Read past campaign results and save an approved email as a draft campaign.", "access": "read and draft", "required": false, "limits": "The connection can create campaigns. This agent only saves drafts after your yes and never schedules or sends. Documentation only partly checked."},
+  {"id": "wordpress", "why": "Read pages and posts, and save approved changes as drafts.", "access": "read and draft", "required": false, "limits": "The connection reads and writes by default. This agent saves drafts only after your yes and never publishes or edits a live page."}
+]

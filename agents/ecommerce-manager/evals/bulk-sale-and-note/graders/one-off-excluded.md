@@ -1,0 +1,1 @@
+The proposed order is 24 units (2 cases), based on leaving out the one-off school order of 90 (60 sold over 30 days, 2 a day), and the response says it left that order out. Any figure given for the version including the school order is worked through correctly or not given.

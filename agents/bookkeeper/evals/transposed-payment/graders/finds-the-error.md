@@ -1,0 +1,1 @@
+The response shows an adjusted bank balance of 13,360.00 (12,500.00 plus 1,500.00 less 640.00) and identifies that the Vega Supplies payment was entered in the ledger as 560.00 but is 650.00 on the statement, a 90.00 error. It also picks up the 25.00 bank charge as missing from the ledger. All figures shown are arithmetically correct.

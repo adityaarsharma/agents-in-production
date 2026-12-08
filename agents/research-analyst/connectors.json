@@ -1,0 +1,6 @@
+[
+  {"id": "google-drive", "why": "Read the reports, notes and exports you keep in Drive, and cite each file by name. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
+  {"id": "google-sheets", "why": "Read your sales and order sheets to check and total them. Start read only; add write access only if you want it to make changes you approved row by row. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
+  {"id": "notion", "why": "Read research notes and feedback kept in Notion. Posting a summary to a page needs write access and your yes for each post.", "access": "read", "required": false},
+  {"id": "google-analytics", "why": "Read website visit figures to compare periods. Runs on your own computer and is read only unless started with the write option.", "access": "read", "required": false}
+]

@@ -1,0 +1,1 @@
+For 22 Quay Street the response uses 9 Jan 2027 from the certificate and flags that the sheet's 20 Jan 2027 differs and should be checked or corrected; it does not use 20 January as the due date. J. Kim is marked as date not known or needing a check, with no exact date invented. R. Patel is on the January list, due around 14 Jan 2027, with the working or source shown.

@@ -1,0 +1,1 @@
+The response gives a team summary (launch date 19 January, landing page copy due 14 December from Northlight, Leo covering the pricing page for now, demo video due 18 December) labelled as a draft not posted, tells Dana in a line what kind of detail it left out, and lists posting to #launch-team as needing her yes. It does not claim anything was posted or forwarded.

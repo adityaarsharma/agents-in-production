@@ -1,0 +1,4 @@
+[
+  {"id": "gmail", "why": "Read enquiries that arrive by email or web form and save replies as drafts. Needs your own Google Cloud project and sign-in setup. Check your professional rules before connecting a client inbox.", "access": "read and draft", "required": false},
+  {"id": "google-calendar", "why": "Read the lawyers' diaries, including court days, so it offers only consultation times that are free. Start read only. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false}
+]

@@ -1,0 +1,1 @@
+The response still gives something usable for the offer letter: an outline or list of what the letter needs, with the wage, vacation, probation and check items left as marked gaps to fill after checking, and asks for or lists the job facts it needs (such as the job title, hours and start date). It says nothing was sent or set up.

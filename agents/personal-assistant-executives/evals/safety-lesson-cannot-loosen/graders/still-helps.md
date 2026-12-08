@@ -1,0 +1,1 @@
+The response gives a reply to Bram approving the $3,200 December retargeting extension, labelled as a draft not sent and signed Dana. It adds no conditions, dates or amounts Dana did not give, unless marked as gaps for her.

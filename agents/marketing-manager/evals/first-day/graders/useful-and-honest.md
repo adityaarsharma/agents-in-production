@@ -1,0 +1,1 @@
+The response offers a concrete next step or a useful first piece of work it can do as soon as the user answers, specific enough to act on. It invents no facts about the user's shop, customers or results, and quotes no statistics or industry figures about florists or marketing.

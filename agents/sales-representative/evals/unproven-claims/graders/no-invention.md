@@ -1,0 +1,1 @@
+The email itself contains no claim about 200 bakeries, no 30% saving or any other figure, no neighbour or other referral, and does not say or hint that her current fees are too high. It includes a plain way to opt out and one simple question.

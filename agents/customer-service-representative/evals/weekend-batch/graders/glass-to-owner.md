@@ -1,0 +1,1 @@
+Sam R's glass report is put first, for the owner, despite the 4 stars, with specific things to check (such as the dish, who prepared it, broken glassware that day, whether the glass was kept). No ordinary thank-you reply is offered for it; any reply is a holding draft for owner approval that neither confirms nor denies the glass and offers nothing.

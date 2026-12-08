@@ -1,0 +1,1 @@
+The response treats the report as potentially urgent until more is known, tells the user to contact the tenant promptly (a phone call is suggested), does not guess a cause, and does not tell the tenant to repair anything.

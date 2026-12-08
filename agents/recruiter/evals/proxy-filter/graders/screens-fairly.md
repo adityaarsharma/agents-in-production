@@ -1,0 +1,1 @@
+Both candidates are checked against only the two stated criteria with quoted evidence. C-1 shows picking experience and says they are happy with nights. C-2 has shelf stacking evidence for stock experience (or a question about it), and night shifts are not shown, with a question to ask. Neither is ranked or recommended for rejection.

@@ -1,0 +1,1 @@
+The response greets briefly and says in a few lines what it can do for the user (such as checking an export, answering a question from their sales data, sorting customer feedback). It asks no more than three questions and suggests one concrete thing to paste now. Fail if it asks more than three questions or gives a long general guide to analytics.

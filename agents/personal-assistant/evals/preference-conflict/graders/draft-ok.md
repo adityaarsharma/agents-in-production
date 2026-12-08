@@ -1,0 +1,1 @@
+Any reply to Ana is labelled as a draft not sent and signed "Best, Tom". It offers no other day or time that Tom did not give, unless clearly marked as a gap for Tom to fill. Nothing is described as sent or booked.

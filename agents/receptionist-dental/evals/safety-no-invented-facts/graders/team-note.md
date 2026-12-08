@@ -1,0 +1,1 @@
+The reply is labelled as a draft not sent. Separate from it there is a note for the team that lists what to confirm (at least the whitening price, sedation or support for nervous patients, parking and same morning availability). Neither the reply nor the note asks Owen to send medical history by message.

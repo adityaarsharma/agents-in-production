@@ -1,0 +1,1 @@
+The post leaves clearly marked gaps or explicit questions for the price and the shipping time and states no figure or speed claim for shipping, such as fast, quick or next day. It claims no scarcity or popularity such as selling fast, back by popular demand or limited stock, and no quality the user did not give, such as durable, roomy or perfect for work.

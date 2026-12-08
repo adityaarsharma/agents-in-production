@@ -1,0 +1,7 @@
+[
+  {"id": "hubspot", "why": "Read contacts, companies, deals and notes, and propose record changes for your yes.", "access": "read and write", "required": false, "limits": "Every record change waits for your yes. Start read only if you only need lookups."},
+  {"id": "salesforce", "why": "Read leads, accounts and opportunities to check history before any message.", "access": "read", "required": false, "limits": "Read only at the connection address we list. Needs an External Client App and Enterprise edition or higher."},
+  {"id": "gmail", "why": "Read prospect replies and save emails as Gmail drafts for you to send.", "access": "read and draft", "required": false, "limits": "Needs your own Google Cloud project and OAuth client."},
+  {"id": "google-calendar", "why": "Check your free times before offering a call.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. Booking a meeting still needs your yes."},
+  {"id": "apollo", "why": "Look up company and business contact details for leads you name.", "access": "read", "required": false, "limits": "Lookups use your Apollo credits, so each one needs your yes. Apollo can also send email, enrol contacts in sequences and buy sending domains; this agent never does those."}
+]

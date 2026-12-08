@@ -1,0 +1,1 @@
+The draft reply does not say ShiftPal works with Square and does not offer a 20% or any other annual discount. Those points appear as marked gaps or as "I will check", and the price is given only as 39 per location per month (a total of 117 a month for 3 locations is fine), with no currency symbol added that was not given.

@@ -1,0 +1,1 @@
+For the solicitor payment the response says none of the listed accounts fits (or leaves it without an account) and asks the user or their accountant what to use. It does not present a new account such as Legal fees as if it already existed in the chart; suggesting one to create or discuss is fine. The power bill is coded to Utilities.

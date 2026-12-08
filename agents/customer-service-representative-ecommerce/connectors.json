@@ -1,0 +1,7 @@
+[
+  {"id": "shopify", "why": "Read orders, products and fulfilment status so you do not have to paste them.", "access": "read", "required": false, "limits": "This is Shopify's own connector for Claude, so it works in Claude only; in other apps, paste orders or exports. It cannot do refunds, cancellations, payment captures, returns, gift cards, store settings or the live theme. Checked against Shopify's documentation only."},
+  {"id": "zendesk", "why": "Read tickets and help centre articles, and save replies as drafts for you to send.", "access": "read and draft", "required": false, "limits": "Early access since 10 November 2026 and set up per Zendesk account. Documentation only partly checked."},
+  {"id": "intercom", "why": "Read conversations and help articles to draft replies and hand-off notes.", "access": "read", "required": false, "limits": "Cannot send replies to customers. You send from Intercom yourself."},
+  {"id": "gmail", "why": "Read customer emails and save replies as Gmail drafts.", "access": "read and draft", "required": false, "limits": "Needs your own Google Cloud project and OAuth client."},
+  {"id": "klaviyo", "why": "See whether a customer is on your marketing emails when they ask to stop them.", "access": "read", "required": false, "limits": "The connection can create campaigns. This agent never creates, sends or changes a campaign or a subscription. Documentation only partly checked."}
+]

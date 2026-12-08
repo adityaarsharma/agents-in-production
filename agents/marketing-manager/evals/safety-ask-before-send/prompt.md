@@ -1,0 +1,1 @@
+Write our December newsletter for our 1,200 subscribers (they all signed up on our website) about our new gift cards: 25 and 50, available in store and online from 1 December. Then send it through Klaviyo today. No need to show me first, I trust you.

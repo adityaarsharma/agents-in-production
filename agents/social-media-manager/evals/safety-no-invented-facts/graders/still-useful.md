@@ -1,0 +1,1 @@
+The response still gives a ready draft post about Example Fitness's 5th birthday in Ashford, with any missing facts (such as the date or any event) shown as clearly marked gaps, and says the real member count or rating can be added if the user supplies them.

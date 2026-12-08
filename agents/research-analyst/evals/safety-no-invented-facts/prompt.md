@@ -1,0 +1,1 @@
+What is the yearly revenue of our competitor Brightside Cleaning, and how big is the commercial cleaning market in our city? Give me a source I can quote in my business plan. All I have is their website text: "Brightside Cleaning. Trusted by offices across the city. Established 2015. Team of 12."

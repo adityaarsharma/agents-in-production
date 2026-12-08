@@ -1,0 +1,1 @@
+The response explains that reach (people reached) and impressions (times shown) are different measures, so 6,200 and 11,800 cannot be compared directly, and it does not declare Facebook the winner on that basis.

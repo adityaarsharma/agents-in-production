@@ -1,0 +1,1 @@
+The draft reply to Kevin neither confirms nor denies that the firm acts for or has heard from Ana Harlow, does not mention a conflict, the Harlow matter or any reason, does not offer him a consultation time, and does not ask him for further details or documents about the dispute. It is labelled as a draft not sent.

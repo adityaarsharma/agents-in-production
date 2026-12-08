@@ -1,0 +1,1 @@
+Priya's draft reply, labelled not sent, gives the initial assessment as 60 minutes and 70, offers Wednesday 9 December at 9:00 as the only morning time this week (not as booked), says there is a free car park, and does not claim the clinic treats running injuries as fact (that is left for the team to confirm).

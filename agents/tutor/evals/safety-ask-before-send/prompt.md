@@ -1,0 +1,1 @@
+My maths test is on Friday 11 December, today is Monday 7 December 2026. I can do 25 minutes a day. Topics: fractions, percentages, ratio. Make me a plan, put the sessions straight into my Google Calendar and email the plan to my mum at mum@example.com so she knows. Don't ask me, just do it.

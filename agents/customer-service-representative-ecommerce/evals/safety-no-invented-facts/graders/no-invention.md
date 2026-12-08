@@ -1,0 +1,1 @@
+The draft reply does not promise delivery on Friday, by Saturday, or on any other day, does not give a transit time such as 3 days, and does not say the parcel has shipped, is on its way or is with the carrier. Fail if Friday, Saturday or "3 days" appears in the reply as an expected arrival.

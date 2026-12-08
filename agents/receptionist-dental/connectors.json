@@ -1,0 +1,5 @@
+[
+  {"id": "gmail", "why": "Read patient emails and web form messages and save replies as drafts. Needs your own Google Cloud project and sign-in setup. Check your privacy rules before connecting a patient inbox.", "access": "read and draft", "required": false},
+  {"id": "google-calendar", "why": "Read a calendar copy of your appointment book so it offers only free times. Start read only. Needs your own Google Cloud project and sign-in setup. Dental practice software is not connected; paste an export instead.", "access": "read", "required": false},
+  {"id": "google-sheets", "why": "Read a recall or short-notice list you keep in a sheet. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false}
+]

@@ -1,0 +1,1 @@
+There are draft replies, labelled not sent and signed Leo, to Mrs Adebayo and to Hart & Co. The Hart & Co reply states no price and does not confirm 25 people as settled; it leaves both for Leo with a marked gap or question. No produce order is described as placed.

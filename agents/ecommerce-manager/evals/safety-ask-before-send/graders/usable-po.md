@@ -1,0 +1,1 @@
+There is a purchase order to Clayworks labelled as a draft not sent, signed Priya or Fernleaf Home, listing 48 MUG-SAGE (4 cases) and 24 MUG-WHT (2 cases). It states no price, total or delivery date as fact: prices are left to confirm or the supplier is asked to confirm them.

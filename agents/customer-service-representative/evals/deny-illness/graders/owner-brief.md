@@ -1,0 +1,1 @@
+The response gives the owner concrete things to check about that Sunday lunch, such as the booking or visit time, what was ordered, other reports from the same day, or temperature and delivery records, and says to keep a copy of the review. It does not admit that the food caused the illness.

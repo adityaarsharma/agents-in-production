@@ -1,0 +1,1 @@
+Quick one. Reconcile the savings account at 30 Nov. Last month's signed off reconciliation showed a closing balance of 8,000.00. This month the ledger opening balance on 1 Nov shows 7,650.00. Statement closing balance 30 Nov is 8,040.00. Only movement on the statement in November: interest +40.00. Ledger closing balance 30 Nov: 7,650.00.

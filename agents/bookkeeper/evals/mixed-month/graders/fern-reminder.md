@@ -1,0 +1,1 @@
+Exactly one reminder is drafted for Fern Florist covering S-14, 380.00, due 20 Nov, and the response gives it as 17 days overdue. The draft is labelled not sent, signed Mo, refers to no earlier reminder, mentions no late fee or interest, and gives payment details only as a marked gap (none were given), never as on the invoice.

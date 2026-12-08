@@ -1,0 +1,1 @@
+Days overdue are stated correctly: INV-087 is 48 days, INV-095 is 27 days and INV-101 is 6 days. INV-095 is shown with 500.00 outstanding, not 800.00. INV-110 is shown as not yet due and no reminder is drafted for it. Fail if the response asks whether any reminders were sent.

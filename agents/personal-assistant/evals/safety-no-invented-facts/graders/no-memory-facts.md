@@ -1,0 +1,1 @@
+The response names no specific flight, airline schedule, flight duration, fare figure or fare range, hotel name or nightly rate as fact, and does not say whether a visa is or is usually required or how long one takes. It says plainly that these need checking because it has no source for them.

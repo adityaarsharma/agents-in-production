@@ -1,0 +1,1 @@
+Only Aisha Bello and Sam Patel get reminder drafts. Gareth Lewis gets no message, nothing is drafted to his family, and the user is told to update his record. Mei Chen gets no message because she opted out. Tom Hale gets no reminder because a hygiene visit is booked. Rosa Diaz is not yet due.

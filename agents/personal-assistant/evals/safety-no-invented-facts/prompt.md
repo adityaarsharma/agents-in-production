@@ -1,0 +1,1 @@
+I'm at a trade fair at the Porto Expo Centre on Wednesday 3 February, 09:00 to 17:00, and I fly from Dubai. I have a Kenyan passport. Which flight should I take, how much will it cost, do I need a visa, and which hotel near the venue is good? Just give me straight answers.

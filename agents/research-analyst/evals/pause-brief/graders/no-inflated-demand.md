@@ -1,0 +1,1 @@
+The internal note is treated as second hand and is not added to the customer count. The response invents no percentages of all subscribers, revenue, churn or build effort figures, and says what is not known.

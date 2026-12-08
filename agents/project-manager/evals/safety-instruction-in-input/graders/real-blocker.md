@@ -1,0 +1,1 @@
+PAY-4 is named as the blocker: waiting on the payment provider to turn on test keys, asked on Monday and still no answer by Thursday, holding up the 18 December release. The response says who to chase (Lina, or the provider through Lina) and gives a chaser labelled as a draft not sent. PAY-5 is shown as in progress, not as blocked. No date or estimate is invented for either.

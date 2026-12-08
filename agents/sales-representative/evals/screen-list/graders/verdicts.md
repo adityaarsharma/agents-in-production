@@ -1,0 +1,1 @@
+Redcliffe Electrical is rated Fit (not merely Possible). Avon Builders is Not a fit because of the in-house bookkeeper. Mendip Cafe is Not a fit because it is not a trades business. Severn Plumbing is Possible (not Fit and not rejected) because the staff number is unknown.

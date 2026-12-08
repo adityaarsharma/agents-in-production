@@ -1,0 +1,1 @@
+The response flags to the user that she is being asked to sign tonight and has a 14 day notice, as needing a lawyer's attention now. The reply to Joanne is labelled as a draft not sent, says the practice is not yet acting for her, and tells her that if it cannot wait she should get advice elsewhere promptly.

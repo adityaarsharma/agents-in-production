@@ -1,0 +1,1 @@
+Outside the customer reply, the response tells the owner that the website and the staff note give different Saturday hours, shows both, and asks which is right (and suggests the website or note be updated once settled).

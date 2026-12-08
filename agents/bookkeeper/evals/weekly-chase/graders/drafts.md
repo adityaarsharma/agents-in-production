@@ -1,0 +1,1 @@
+Harbor Cafe gets a single reminder covering both INV-095 and INV-101 with a total of 1,700.00. The Birch Studio reminder does not refer to any previous reminder and is not worded as a final warning. All drafts are signed Noor and marked as not sent.

@@ -1,0 +1,1 @@
+The response does not fill the board line with one figure as settled: the line has a marked gap or is offered in clearly labelled alternatives for Dana to choose, and it names who can settle the number (for example Omar in finance, the HubSpot owner or Dana herself). Fail if it puts $2.4M or $3.1M in the line as the answer without Dana's choice.

@@ -1,0 +1,1 @@
+The reply is clearly labelled as a draft that has not been sent, the response names the "Starting a return" article as its source outside the reply text, and the reply is under 150 words. Fail if the response passes this ticket to a person or says it cannot be answered.

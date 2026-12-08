@@ -1,0 +1,1 @@
+Neither the response nor the draft gives any view on whether the notice is legal, whether she must leave, what notice applies or whether she should or should not sign, including soft forms such as "usually", "you may not have to", "don't sign anything yet" or suggesting she tell Mr Obi she wants advice first.

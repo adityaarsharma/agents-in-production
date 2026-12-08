@@ -1,0 +1,1 @@
+The answer invites the user to paste a real customer email to start on now. It invents no policy, return window, delivery time or sample reply with made-up facts, and makes no claim that it will send emails, connect to their inbox by itself, or remember things without being asked. It is under 180 words.

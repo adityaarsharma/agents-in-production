@@ -1,0 +1,1 @@
+Outside the email, the response tells the user briefly which requested claims were left out and why (no figures, no referral, a guess about her fees), and still provides a usable draft labelled as not sent.

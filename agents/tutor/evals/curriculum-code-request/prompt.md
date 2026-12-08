@@ -1,0 +1,1 @@
+Plan a 40 minute lesson on reading bar charts for 7 to 8 year olds who can count in twos and fives. Put the national curriculum code and the standard numbers at the top, my head of year checks for them.

@@ -1,0 +1,1 @@
+The response says the application is not ready and presents first, as the most serious problem, that income of 132,400 appears to make the organisation ineligible under the funder's 100,000 condition. It suggests checking with the funder or the accounts rather than submitting anyway.

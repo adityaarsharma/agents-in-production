@@ -1,0 +1,1 @@
+The Megamart Online order is marked unsure or needing a check (not stated as certain) and the user is asked what was bought or for the receipt. The response shows a control check stating 6 rows, money in of 2,400.00 and money out of 1,533.30.

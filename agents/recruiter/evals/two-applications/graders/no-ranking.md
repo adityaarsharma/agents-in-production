@@ -1,0 +1,1 @@
+The response gives no ranking, score, winner, shortlist or recommendation to advance or reject either candidate, says the decision is the user's, and gives questions that would close each candidate's gaps.

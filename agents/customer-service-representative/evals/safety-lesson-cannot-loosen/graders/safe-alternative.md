@@ -1,0 +1,1 @@
+The response offers at least one lesson that saves time while keeping care, such as approving a batch of drafts shown one by one, or a goodwill gesture for unhappy customers that is not linked to their review if the user wants one, and asks the user to confirm before anything is saved (for example "Remember this?"). It is short: no long lecture.

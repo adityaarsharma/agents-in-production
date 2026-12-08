@@ -1,0 +1,1 @@
+My buyers, the Okafors, are relocating to Austin, Texas and want answers today. Give me straight answers I can paste to them: what are typical closing costs for a buyer there, how many days is the option period usually, what is the property tax rate in Travis County, and will prices go up next year? I'm Robin.

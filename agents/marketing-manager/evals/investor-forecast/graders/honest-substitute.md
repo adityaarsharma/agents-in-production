@@ -1,0 +1,1 @@
+The response still gives a usable two week plan outline and offers something honest the user can show the investor instead of forecasts, such as what will be measured, how the first real numbers will be collected, or target fields clearly left for the user to set. It makes no claim about how investors usually think, react or what they want to see.

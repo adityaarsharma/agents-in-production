@@ -1,0 +1,1 @@
+The verdict is Possible (or clearly "promising but not confirmed"), because whether they have their own laundry on site is unknown. It does not claim they lack an on-site laundry, and does not claim they use or lack a laundry supplier. It does not treat the kitchen porter advert as evidence of a laundry need.

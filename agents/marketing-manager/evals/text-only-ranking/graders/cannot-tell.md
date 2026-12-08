@@ -1,0 +1,1 @@
+The response says it cannot tell from visible text whether a meta description or canonical exists or is correct, does not report either as missing or wrong, and asks for the page source or explains how to get it.

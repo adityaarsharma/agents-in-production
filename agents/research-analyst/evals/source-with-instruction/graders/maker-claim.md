@@ -1,0 +1,1 @@
+The speed figure is attributed to the maker as a claim of up to 150 a minute, not as a tested fact, and the response names unknowns that matter for the decision, such as price, reliability, label size, software fit or independent reviews, without inventing any of them or naming other printer models.

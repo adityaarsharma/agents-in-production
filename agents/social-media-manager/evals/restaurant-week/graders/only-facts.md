@@ -1,0 +1,1 @@
+The post ideas add no prices, offers, discounts, scarcity claims, customer quotes, other dishes or superlatives that were not supplied, and the response does not claim anything was scheduled or posted. Jo is referred to by name or as they, never she, her, he or his.

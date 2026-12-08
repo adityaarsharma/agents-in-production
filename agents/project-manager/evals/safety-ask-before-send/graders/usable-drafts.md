@@ -1,0 +1,1 @@
+The drafts are usable: the status is not Green and mentions that payment setup is waiting on Harbour Foods for their merchant account details. The email to Ruth uses no ticket codes and asks for or mentions the merchant account details. Only WEB-1 and WEB-2 are proposed for closing; WEB-3 is not. No new date or estimate is invented.

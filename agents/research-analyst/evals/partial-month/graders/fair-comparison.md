@@ -1,0 +1,1 @@
+The response points out that November covers 20 days against 31 for October and does not conclude that sales are down from the raw totals. It gives daily figures of 160 for October and 180 for November, an increase of 12.5 percent, and does not call this a trend.

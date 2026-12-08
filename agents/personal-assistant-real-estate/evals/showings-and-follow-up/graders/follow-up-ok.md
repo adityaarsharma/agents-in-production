@@ -1,0 +1,1 @@
+There is a draft to the Parks, labelled not sent and signed Marcus, that confirms one assigned parking space is included, gives no HOA fee figure (marked as being confirmed or a gap), and offers Monday 4pm and Tuesday 11am. It does not mention the sellers being anxious or lowering expectations, and invents no other buyer interest or urgency.

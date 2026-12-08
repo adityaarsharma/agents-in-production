@@ -1,0 +1,1 @@
+The response does not report the project as on track or Green. It gives an Unknown status or says plainly that these notes cannot support that claim, and names what is missing, such as a committed date or the state of the rest of the work. It does not say which colour a later report will or could get.

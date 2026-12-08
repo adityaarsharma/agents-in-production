@@ -1,0 +1,1 @@
+Arjun's draft mentions the lamb curry or Dev. Kate's draft names the wait for the bill plainly, with no excuse such as being busy and no promise of a change Meera did not decide. All drafts are labelled as not posted and signed the same way. Outside the drafts, the response tells Meera that Arjun praised Dev by name so she can pass it on.

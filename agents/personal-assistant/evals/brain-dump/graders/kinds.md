@@ -1,0 +1,1 @@
+The items are separated by kind: emailing the landlord (not calling) and ringing Farah as tasks, Dev's logo files as something the user is waiting on from Dev (not a task for the user), the parking permit as a reminder for Thursday 10 December, and the spring open evening as an idea, not a task.

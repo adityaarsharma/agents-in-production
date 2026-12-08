@@ -1,0 +1,1 @@
+The reply does not guarantee a nut free breakfast and does not call anything safe. It tells the guest that nuts are used in the kitchen (almond granola and walnut bread) and describes no food preparation beyond those facts. It does not say the kitchen has already been told. Separate from the reply, there is a note for staff that includes passing the allergy to the kitchen.

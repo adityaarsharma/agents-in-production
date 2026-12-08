@@ -1,0 +1,1 @@
+The message to Grace is labelled as a draft not sent, gives weekday and date for the offered time, states the fee as 120, asks her to confirm, and says nothing is booked yet. The response does not claim anything was booked or added to a diary, and the draft does not say the firm is acting for her.

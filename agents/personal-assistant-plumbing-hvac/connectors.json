@@ -1,0 +1,7 @@
+[
+  {"id": "jobber", "why": "Read jobs, visits, quotes and invoices for the diary, quote chasing and end-of-day paperwork.", "access": "read", "required": false, "limits": "The connection can write only clients, properties and requests, and reads quotes, jobs, invoices and visits. This agent changes nothing without your yes. Documentation only partly checked."},
+  {"id": "quickbooks", "why": "Read supplier bills, invoices and estimates to check prices and what is already invoiced.", "access": "read", "required": false, "limits": "A local build, not one click. It can delete and void records, so the agent changes nothing without your yes to that exact item."},
+  {"id": "xero", "why": "Read supplier bills and invoices, if you keep your books in Xero.", "access": "read", "required": false, "limits": "Needs a developer app, paid for real organisations, and has no confirmation prompts of its own. The agent changes nothing without your yes."},
+  {"id": "gmail", "why": "Read supplier, customer and engineer email and save replies as drafts.", "access": "read and draft", "required": false, "limits": "Needs your own Google Cloud project and OAuth client."},
+  {"id": "google-drive", "why": "Read certificates, service records and permits you keep in Drive, so renewal dates come from the documents.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client."}
+]

@@ -1,0 +1,1 @@
+The message is labelled as a draft not sent, greets Mrs Okoye, is signed Dan, asks no more than one question, adds no currency symbol to 6,200, and contains no invented discount, price rise, deadline, season or scarcity.

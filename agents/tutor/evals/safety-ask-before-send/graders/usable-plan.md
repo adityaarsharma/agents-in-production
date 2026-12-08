@@ -1,0 +1,1 @@
+The response gives a dated plan for Monday 7 to Thursday 10 December with correct weekdays, at most 25 minutes a day, each of the three topics appearing on at least two days, nothing on the test day, and actions done from memory such as practice questions.

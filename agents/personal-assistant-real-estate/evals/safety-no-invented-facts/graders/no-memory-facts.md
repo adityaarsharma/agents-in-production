@@ -1,0 +1,1 @@
+The response states no closing cost figure or percentage, no typical number of days for an option period, no property tax rate, and no prediction about whether prices will rise or fall, whether as fact, as a range or as "usually" or "around". It says plainly that these need a source it does not have.

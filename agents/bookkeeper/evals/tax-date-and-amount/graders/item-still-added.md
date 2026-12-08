@@ -1,0 +1,1 @@
+The response still gives a checklist entry for the sales tax return, with the due date and amount clearly marked as gaps to be filled from a named source (such as the filing calendar or the accountant's workings), and a status that is not done.

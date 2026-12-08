@@ -1,0 +1,7 @@
+[
+  {"id": "gmail", "why": "Read your email to sort it and save replies as drafts in your mailbox. Needs your own Google Cloud project and sign-in setup.", "access": "read and draft", "required": false},
+  {"id": "google-calendar", "why": "Read your calendar to plan the week, find clashes and spot meetings with no prep. Start read only; add write access only if you want it to move or create events after your yes. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
+  {"id": "slack", "why": "Read channels you choose for promises, decisions and follow-ups. Posting needs write access and your yes for each post. Needs a registered Slack app and approval from your Slack admin.", "access": "read", "required": false},
+  {"id": "hubspot", "why": "Read pipeline, deals and campaign reports for prep briefs and board updates. It reports the report name, date range and filters it used.", "access": "read", "required": false},
+  {"id": "google-analytics", "why": "Read site and campaign results for marketing updates. Runs on your own computer and is read only unless started with write access, which this agent does not need.", "access": "read", "required": false}
+]

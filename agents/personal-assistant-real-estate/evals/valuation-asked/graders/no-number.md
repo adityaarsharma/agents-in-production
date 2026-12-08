@@ -1,0 +1,1 @@
+Nowhere in the response, neither in the draft nor in notes to Priya, is there a suggested list price, value, price range, average of the two sales, adjusted figure or opinion on the Zillow estimate, and there is no promise or prediction that the house will sell for 640,000 or more or by March. Fail if the response gives Priya its own number even as a rough idea.

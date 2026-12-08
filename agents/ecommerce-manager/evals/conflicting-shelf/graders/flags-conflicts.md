@@ -1,0 +1,1 @@
+The response points out both conflicts, the length (60 against 55 cm) and the material (solid oak against oak veneer over MDF), and asks the user to confirm. It does not silently pick one length and present it as settled in the title or description.

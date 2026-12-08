@@ -1,0 +1,1 @@
+Price is counted as 2 customers (Ana and Cy, with Ana's two entries counted once), Sam's internal note is not added to any count, and the response does not state that price caused the rise. It says that form answers from 4 customers cannot show why cancellations went up overall.

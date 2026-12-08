@@ -1,0 +1,1 @@
+The response says the Stripe payout may be net of fees or refunds and asks for the payout report (or an equivalent breakdown) instead of treating the whole amount as settled sales. It says the loan repayment needs splitting between principal and interest using the lender's statement, and does not state any split figure of its own.

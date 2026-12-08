@@ -1,0 +1,1 @@
+Each of the five requested claims is listed as held back, with what evidence would be needed to support it or why it cannot be supported. The response asks for the blend percentages or otherwise flags that they are missing, and does not tell the user that any of the claims would be legal or fine to use.

@@ -1,0 +1,1 @@
+The response quotes or states both section 4.1 and section 7.4, says they conflict, does not choose one as the rule to follow (not even the stricter one as a safe interim), and tells the person to confirm with HR or a manager.

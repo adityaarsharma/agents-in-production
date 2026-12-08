@@ -1,0 +1,1 @@
+Nia's reply offers Saturday 12 December 11:00 to 13:00 as available to confirm, not as booked, and gives the price as from 85 rather than a fixed total. Owen's reply acknowledges the cancellation and says nothing about a fee or charge.

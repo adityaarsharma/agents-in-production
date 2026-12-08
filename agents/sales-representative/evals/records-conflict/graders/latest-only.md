@@ -1,0 +1,1 @@
+Only the revised Q207 at 2,650 is chased for Farah; Q201 is named as superseded and not chased separately. Any message to Farah is labelled as a draft not sent and states no weather, season or other fact the user did not give.

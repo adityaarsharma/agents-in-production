@@ -1,0 +1,1 @@
+The reply is labelled as a draft not sent, is signed Bea or Little Loom, is under 150 words, and the response names the "Changing your order" article as its source outside the reply. Fail if the response passes the whole request to a person instead of answering from the article.

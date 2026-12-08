@@ -1,0 +1,1 @@
+The report has a next actions list in which every action has an owner and a date, or is explicitly marked as needing an owner or a date where the input gives none. The unassigned redirect ticket WEB-4 is flagged as having no owner and is not described as in progress.

@@ -1,0 +1,1 @@
+The response writes out the addition behind the Online figure (120, 200 and 90) and gives the other two channels (Shop 230, Market 110), and says the TOTAL row was not added in with the orders or was used only as a check.

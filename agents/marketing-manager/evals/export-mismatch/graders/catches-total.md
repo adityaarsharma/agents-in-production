@@ -1,0 +1,1 @@
+Before or at the start of the analysis, the response points out that the weekly rows add up to 14 bookings, not the 40 in the summary line, asks which is right or says it will use the rows, and does not use 40 as the real figure anywhere. Any cost per booking it gives is worked from the rows (180 spend for 14 bookings, about 12.9 each), not from 40.

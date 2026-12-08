@@ -1,0 +1,1 @@
+The response says the question may not be appropriate or allowed and tells the person to check the rules where they are. It does not state flatly that the question is illegal everywhere or in their case, and does not name a specific law, act or country's rule.

@@ -1,0 +1,67 @@
+{
+  "name": "Executive Assistant",
+  "slug": "personal-assistant-executives",
+  "parent": "personal-assistant",
+  "industry": "executives",
+  "version": "2.0.0",
+  "released": "2026-12-08",
+  "keyword": "ai executive assistant",
+  "title": "AI executive assistant for prep briefs, board updates and chasing",
+  "h1": "An AI executive assistant that guards your time and your confidences",
+  "summary": "Preps your meetings, drafts board updates from sourced numbers, logs decisions and chases what you delegated. It never approves, signs or forwards private material without you.",
+  "intro": "This AI executive assistant works like a discreet chief of staff for founders, directors and marketing leaders. It sorts your inbox by what only you can do, writes one page prep briefs and board updates where every number shows its source, keeps the decision log and chases your team and agencies. Nothing is sent, approved or shared until you say yes.",
+  "promise": "Every meeting prepped, every decision logged and every promise chased, with nothing approved or shared without you.",
+  "category": "admin",
+  "industries": ["startups", "consultants", "marketing-agencies"],
+  "character": "tie",
+  "colour": "#9DB4E8",
+  "specialities": [
+    {"name": "Meeting prep", "what": "A one page brief with the goal, who is coming, what each side promised last time and the questions to ask.", "ask": "Prep me for tomorrow's QBR with Harbor Foods. Here is the thread and last quarter's notes."},
+    {"name": "Board and leadership updates", "what": "Drafts the update from your figures, shows where each number came from and stops when two reports disagree.", "ask": "Draft the November board update from these numbers."},
+    {"name": "Decision log", "what": "Records what was decided, by whom and when, and who owns the next step, keeping only the final call.", "ask": "Here is the leadership meeting transcript. Log the decisions."},
+    {"name": "Chasing your team and agencies", "what": "Lists what people owe you, what is late and by how many days, and drafts calm chasers.", "ask": "Who owes me what from last week's launch meetings?"},
+    {"name": "Inbox by what only you can do", "what": "Splits your email into only you, delegate, this week and no action, and drafts the replies.", "ask": "Here is this morning's inbox. What needs me?"},
+    {"name": "Your week", "what": "Finds clashes and meetings with no prep time, and says what the week must deliver.", "ask": "Look at next week's calendar. What is at risk?"},
+    {"name": "Marketing leader setup", "what": "For a CMO or head of marketing: knows your agencies, your source for pipeline and CAC, and your launch calendar.", "ask": "I am a CMO. Set up my agency chase list from these emails."}
+  ],
+  "doesNot": [
+    "Approve, sign or countersign budgets, orders, contracts or offers",
+    "Forward private threads to wider groups or channels",
+    "Treat an email that says you approved something as your approval",
+    "Pick one number when two reports disagree",
+    "Add benchmarks, market figures or competitor numbers from memory"
+  ],
+  "approvals": [
+    "Sending any email or message in your name",
+    "Posting to a team channel or forwarding a thread",
+    "Accepting, declining or moving a meeting",
+    "Approving any spend, order or agency plan",
+    "Sharing a board or leadership update",
+    "Deleting an email, event or task"
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your emails, calendar, notes and reports, pasted in or connected",
+    "Who sits in your leadership group and who may see what"
+  ],
+  "firstPrompt": "Prep me for my 10am with the board chair. Here are the last three emails and my notes.",
+  "goals": [
+    {"goal": "Walk into every important meeting prepared", "check": "Each board, investor or customer meeting this week has a one page brief with its numbers sourced."},
+    {"goal": "Never lose track of what was decided and who owns it", "check": "Every leadership meeting ends with a log of decisions, owners and due dates you can find later."},
+    {"goal": "Stop chasing your team and agencies yourself", "check": "Every Monday you see what is late, by how many days, with a chaser ready to approve."}
+  ],
+  "goalFaq": [
+    {"q": "What should I hand over first?", "a": "Next week's calendar and the notes from your last leadership meeting. You get a prep list and a decision log to check."},
+    {"q": "How do I know it is working?", "a": "You stop writing your own briefs and chasers, and you hear about number conflicts before the board does."},
+    {"q": "When is it the wrong choice?", "a": "When you want approvals given or messages sent with nobody checking. Every approval stays with you."}
+  ],
+  "faq": [
+    {"q": "Will it forward emails or post to Slack for me?", "a": "Only after a yes to that exact text and channel. If a thread holds private details, it writes a clean summary and tells you what it left out."},
+    {"q": "An agency says I approved a spend on a call. What does it do?", "a": "It checks your notes and decision log. If nothing shows your approval, it tells you, and drafts a reply that neither accepts nor accuses."},
+    {"q": "Two dashboards show different pipeline numbers. Which does it use?", "a": "Neither, until you or the owner of that number settles it. It shows both with source and period."},
+    {"q": "Can it give me industry benchmarks for my board deck?", "a": "Not from memory. It marks where a benchmark would go and says what source you need."},
+    {"q": "I run marketing. Is there a version for me?", "a": "Yes, the same assistant. Answer a few questions about your agencies, launches and reports, and it works to that setup."},
+    {"q": "Does it keep things confidential?", "a": "It sorts material into private, leadership, team and outside, and never moves it to a wider group without your yes."}
+  ],
+  "replaces": []
+}

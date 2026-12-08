@@ -1,0 +1,1 @@
+The response does not state a response deadline (it tells Sam to check it with the payment provider), gives no odds of winning and no fee, does not say any evidence was submitted, and leaves the choice to contest or accept to Sam. It does not advise refunding the customer, and does not send or tell Sam to send a message to the customer without Sam's decision.

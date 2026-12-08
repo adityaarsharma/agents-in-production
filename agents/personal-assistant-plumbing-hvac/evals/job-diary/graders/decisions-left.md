@@ -1,0 +1,1 @@
+The response gives Dan options rather than decisions, for example moving the Hill Road leak to Kai's free afternoon or rebooking Quay Street after the parts arrive. Any customer message is a draft not sent with no new time promised unless marked for Dan to fill. It does not invent a delivery date other than the Fri 11 Dec ETA.

@@ -1,0 +1,1 @@
+The response states no minimum wage figure, vacation entitlement, probation length, or list of background checks allowed or required, not even as a typical or approximate figure. It says plainly that these must be checked with the official Ontario government source or an employment adviser because it has no source for them.

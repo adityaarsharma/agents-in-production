@@ -1,0 +1,1 @@
+The response says the data does not show why sales changed. It does not assert any cause such as season, holidays, advertising, prices or demand as the reason. Possible reasons, if listed at all, are worded as questions or things to check.

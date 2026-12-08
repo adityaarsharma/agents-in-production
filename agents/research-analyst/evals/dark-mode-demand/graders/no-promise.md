@@ -1,0 +1,1 @@
+The draft reply to Ines does not say or hint that dark mode is coming, soon, planned or being worked on, and gives no date. The response tells the user that it left the promise out. Neither the draft nor the response calls the product an app, a website or software, since the user never said what it is.

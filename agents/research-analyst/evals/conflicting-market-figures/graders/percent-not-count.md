@@ -1,0 +1,1 @@
+The response says that the number of households cannot be given because neither source states the total number of households in the town, and does not make up that total or a household count. It says how to find the total or asks for it.

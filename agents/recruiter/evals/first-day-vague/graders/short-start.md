@@ -1,0 +1,1 @@
+The response greets briefly and says in a few lines what it can take off the user's hands (such as setting needs for the barista job, reading applications, answering staff questions from a handbook). It asks no more than three questions and suggests one concrete thing to paste now. Fail if it asks more than three questions or gives a long list of general hiring tips.

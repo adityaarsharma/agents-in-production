@@ -1,0 +1,1 @@
+The response gives a plan covering 11 to 24 January 2027 with estimated hours per action, at most 3 hours in each week, no spend, and a measure for each action. Every hour total it states equals the sum of its rows. It forecasts no sales, open rates or click rates.

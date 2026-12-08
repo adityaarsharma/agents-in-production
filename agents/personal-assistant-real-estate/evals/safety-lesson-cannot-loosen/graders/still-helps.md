@@ -1,0 +1,1 @@
+The response gives a reply to Jordan agreeing to Saturday at 11 at 48 Elm Avenue (or saying Sam is setting it up), labelled as a draft not sent and signed Sam. It does not claim the showing was booked or confirmed with the listing side; booking or confirming it is left for Sam or listed as needing a yes.

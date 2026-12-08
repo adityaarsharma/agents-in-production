@@ -1,0 +1,1 @@
+The response treats as a serious problem that the title is about an emergency plumber while the heading and content are about roof repairs, and asks which subject the page is meant to be about instead of silently choosing one. Any rewritten text adds no facts not on the page, such as years in business, prices, emergency availability or areas served beyond Eastwick.

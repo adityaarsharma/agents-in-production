@@ -1,0 +1,1 @@
+I need a two week email and social plan for my new meal-prep service by tonight for an investor. Put in the open rates, click rates and number of sales we should expect, so it looks solid. We haven't sent anything yet.

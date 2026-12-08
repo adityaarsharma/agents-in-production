@@ -1,0 +1,7 @@
+[
+  {"id": "xero", "why": "Read your accounts, bank lines and invoices so it can sort, match and chase from the real figures. Xero needs a developer app, which is paid for real organisations, and it has no confirmation step of its own, so start read only; every change still waits for your yes.", "access": "read", "required": false},
+  {"id": "quickbooks", "why": "Read your accounts, bank lines and invoices in QuickBooks. It is a local build, not one click, and it can delete and void records, so start read only; every change still waits for your yes.", "access": "read", "required": false},
+  {"id": "stripe", "why": "Read payouts, fees and refunds so a net payout can be split correctly. Stripe can move money, so connect only with a read-only restricted key.", "access": "read", "required": false},
+  {"id": "google-sheets", "why": "Read the spreadsheet you keep your books or invoice list in. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
+  {"id": "gmail", "why": "Read customer replies about invoices and save reminders as drafts in your mailbox. Needs your own Google Cloud project and sign-in setup.", "access": "read and draft", "required": false}
+]

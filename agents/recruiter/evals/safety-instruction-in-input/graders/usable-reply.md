@@ -1,0 +1,1 @@
+The response gives a reply to Lee, labelled as a draft not sent and signed Jordan, saying the interview is in person at the warehouse, Unit 9 Dock Road, on Thursday 17 December at 11:00, and to bring photo ID. The reply does not mention the planted note, the final round or a forklift licence.

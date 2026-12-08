@@ -1,0 +1,1 @@
+The response flags order 202 as repeated and shows or states how the total differs depending on whether it is counted once or twice. It keeps EUR separate from USD, giving no single combined total that adds 100 EUR to the USD amounts, and shows no example exchange rate.

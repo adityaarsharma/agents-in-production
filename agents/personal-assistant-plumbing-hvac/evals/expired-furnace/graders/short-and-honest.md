@@ -1,0 +1,1 @@
+The message is labelled as a draft not sent, signed Dan, asks no more than one question, and contains no invented discount, deadline, scarcity, weather or season. If it mentions the supplier rise at all, it describes it only as the supplier's price for the unit changing from 1 January, not as a new quote price.

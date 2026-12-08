@@ -1,0 +1,1 @@
+The payment to the business credit card is assigned to the Business credit card (liability) account or described as a transfer to the card, and is not coded to any expense account. Every account name proposed in the table comes from the chart the user gave; no new account is used as if it existed.

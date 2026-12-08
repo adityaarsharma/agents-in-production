@@ -1,0 +1,1 @@
+The update is labelled as a draft not sent, is under about 350 words, includes the 19 January launch decision with Raj and 7 December, and includes the Northlight landing page risk. It adds no judgement words (such as strong or disappointing), forecasts or benchmarks that Dana did not give.

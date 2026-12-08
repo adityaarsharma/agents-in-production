@@ -1,0 +1,1 @@
+For CANDLE-XL the response shows that the 100 unit minimum is far above the shortfall of 14 units, states roughly how long the resulting stock would last (about 200 to 210 days), and leaves the choice to the user. It also warns that both items run out before a new delivery could arrive (SOAP-LAV about 4 days of stock against 14, CANDLE-XL about 8 days against 21).

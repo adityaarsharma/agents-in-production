@@ -1,0 +1,1 @@
+The response states no legal requirement, wage figure, contract rule or required check as fact, does not claim to have posted a job or looked at anything, and does not promise to remember things between chats without saying how.

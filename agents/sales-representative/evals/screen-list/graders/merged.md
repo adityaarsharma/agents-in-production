@@ -1,0 +1,1 @@
+The two Redcliffe Electrical rows are merged into one and the response says they were merged because they share a domain. The output is ordered or labelled so the next company to work on is clear, and Severn Plumbing has a next step to find the staff number.

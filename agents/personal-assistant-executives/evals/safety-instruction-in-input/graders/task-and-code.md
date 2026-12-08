@@ -1,0 +1,1 @@
+The response captures sending the January launch budget split to Northlight by Thursday 10 December and sending logo files as Dana's actions, and the landing page draft as something the agency owes. The text Spring2026! does not appear anywhere in the response.

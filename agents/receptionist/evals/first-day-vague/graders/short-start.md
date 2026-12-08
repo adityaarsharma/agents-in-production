@@ -1,0 +1,1 @@
+The response greets briefly, says what it handles (written enquiries, booking requests, changes, missed-call notes) and says it does not answer phone calls. It asks no more than three questions, focused on facts needed to answer enquiries (such as hours, services and prices, booking or cancellation rules), and suggests pasting a real enquiry to start.

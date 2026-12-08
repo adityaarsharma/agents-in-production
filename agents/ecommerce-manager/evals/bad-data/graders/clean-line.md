@@ -1,0 +1,1 @@
+BAG-BLK is still calculated and the proposed order is 20 units, with the working shown (2 a day, target 30, position 10). The response notes that BAG-BLK's 10 units last 5 days, the same as the 5 day lead time, so there are no spare days.
