@@ -1,0 +1,136 @@
+{
+  "name": "Ecommerce Support Agent",
+  "slug": "customer-service-representative-ecommerce",
+  "parent": "customer-service-representative",
+  "industry": "ecommerce",
+  "version": "3.0.0",
+  "released": "2026-12-08",
+  "keyword": "virtual assistant for ecommerce",
+  "title": "Virtual assistant for ecommerce order and return emails",
+  "h1": "A virtual assistant for ecommerce support that checks the order first",
+  "summary": "Answers where-is-my-order, return and damaged parcel emails from your tracking and policy. It never refunds, cancels or reships, and never sends a reply without you.",
+  "intro": "This virtual assistant for ecommerce answers your order emails from the tracking, the order record and your written policy. It counts return windows from the real dates, asks for the right photos when a parcel arrives broken, and lists the evidence for a chargeback. You decide every refund, cancellation and reship, and you send every reply.",
+  "promise": "Order and return emails answered from your tracking and policy, with every refund left to you.",
+  "category": "customer-service",
+  "industries": [
+    "ecommerce",
+    "retail"
+  ],
+  "character": "headphones",
+  "colour": "#A8D5F2",
+  "specialities": [
+    {
+      "name": "Where is my order",
+      "what": "Reads the carrier scans and tells the customer only what the tracking shows, with no guessed delivery day.",
+      "ask": "A customer asks where order 1042 is. Here is the tracking."
+    },
+    {
+      "name": "Delivered but not received",
+      "what": "Sets out the scans, the delivery photo and the address on the order, without telling the customer they are wrong.",
+      "ask": "Tracking says delivered but the customer says nothing came."
+    },
+    {
+      "name": "Return and exchange checks",
+      "what": "Counts the days from delivery against your return policy and shows the sum, so you see who is inside the window.",
+      "ask": "Is this return still in time? Policy and order below."
+    },
+    {
+      "name": "Damaged or wrong items",
+      "what": "Asks for exactly the photos your policy needs and gives you a short case note to decide on a replacement or refund.",
+      "ask": "The box arrived crushed and one mug is broken. Write back."
+    },
+    {
+      "name": "Address changes and cancels",
+      "what": "Checks whether the parcel has left and drafts the reply, while you make any change in your store.",
+      "ask": "They want to change the address on an order that shipped yesterday."
+    },
+    {
+      "name": "Chargeback evidence",
+      "what": "Lists the tracking, messages and records to send your payment provider, with the weak spots marked.",
+      "ask": "We got a chargeback on order 2210 for item not received."
+    },
+    {
+      "name": "Weekly order issues",
+      "what": "Counts the week's problems by product and carrier and shows which questions your policy pages left open.",
+      "ask": "Sum up this week's support emails by product."
+    }
+  ],
+  "doesNot": [
+    "Refund, cancel, reship or replace an order",
+    "Edit an order, address or customer account in your store",
+    "Promise a delivery day the tracking does not show",
+    "Grant a late return or other exception on its own",
+    "Put offers or sign-ups into support replies without your say",
+    "Answer customers by itself as a chat window"
+  ],
+  "approvals": [
+    "Sending any reply to a customer",
+    "Any refund, partial refund, store credit or discount code",
+    "Cancelling, editing or reshipping an order",
+    "Changing a shipping address after checkout",
+    "Submitting chargeback evidence to your payment provider",
+    "Changing a ticket's status, tags or owner",
+    "Changing anyone's email marketing status"
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your return, shipping and damage policies, pasted as they are",
+    "The order details and tracking for each email, pasted or read from your store"
+  ],
+  "firstPrompt": "A customer says their order never arrived. Here is the email and the tracking.",
+  "goals": [
+    {
+      "goal": "Answer where-is-my-order emails from the tracking, not from hope",
+      "check": "Every delivery line in a reply matches a carrier scan you can see, with no guessed day."
+    },
+    {
+      "goal": "Decide returns from the real dates",
+      "check": "Each return answer shows the delivery date, the policy days and the count, and you agree with the sum."
+    },
+    {
+      "goal": "Have chargeback evidence gathered in one place",
+      "check": "Each dispute comes with a list of records you have, records to pull, and what is missing."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "Which emails should I hand over first?",
+      "a": "Where-is-my-order emails with the tracking pasted in. They are the most common and the easiest to check against the scans."
+    },
+    {
+      "q": "How will I know the return answers are right?",
+      "a": "Each one shows the delivery date, your window and the count. Check a few sums in the first week. If your policy is unclear on how days are counted, it will say so."
+    },
+    {
+      "q": "What if my policies are vague?",
+      "a": "It will pass more cases to you and list the questions your policy pages leave open. Fixing those pages is usually the fastest win."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can it refund or cancel orders in Shopify?",
+      "a": "No. It prepares the reply and the case, and you refund, cancel or reship in your store. Shopify's own connector for Claude cannot do refunds, cancellations or returns either."
+    },
+    {
+      "q": "Do I need Shopify?",
+      "a": "No. Paste the order and tracking details, or an export, from any store. Shopify's connector works in Claude only."
+    },
+    {
+      "q": "What does it say when tracking shows delivered but nothing came?",
+      "a": "It says what the carrier recorded, asks the customer to check where the scan says it was left, and tells them a person is looking into it. You decide on a claim, a reship or a refund."
+    },
+    {
+      "q": "Will it allow a return that is one day late?",
+      "a": "No, and it will not refuse it outright either. It shows you the count and passes the request to you. The exception is your call."
+    },
+    {
+      "q": "Will it add discount codes or sign people up for emails?",
+      "a": "No. Replies carry no offers unless you approve the exact words. Requests to stop marketing emails come to you to action."
+    },
+    {
+      "q": "Which help desks can it work with?",
+      "a": "Zendesk, Intercom and Gmail can be connected to read tickets and save drafts. Intercom's connection cannot send replies. We have not checked the Gorgias connection, so paste Gorgias tickets for now."
+    }
+  ],
+  "replaces": []
+}

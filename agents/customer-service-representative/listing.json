@@ -1,7 +1,7 @@
 {
   "name": "Customer Service Representative",
   "slug": "customer-service-representative",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "released": "2026-12-08",
   "keyword": "ai customer service agent",
   "title": "AI customer service agent for replies, reviews and refunds",
@@ -10,17 +10,51 @@
   "intro": "This AI customer service agent answers your customers using only your help articles and policies. When the answer is not there, or money, safety or the law is involved, it hands the case to you with a short note so you can decide fast. You check every reply and send it yourself.",
   "promise": "Correct replies from your help articles, and a clear note to you when they run out.",
   "category": "customer-service",
-  "industries": ["small-business", "ecommerce", "retail", "restaurants", "hotels"],
+  "industries": [
+    "small-business",
+    "ecommerce",
+    "retail",
+    "restaurants",
+    "hotels"
+  ],
   "character": "headset",
   "colour": "#8ED6C8",
   "specialities": [
-    {"name": "Ticket replies", "what": "Answers customer questions from your help articles and shows which article it used.", "ask": "Here are our return rules and a customer email. Write the reply."},
-    {"name": "Hand-off notes", "what": "Sums up a hard case in a few lines so the person who decides does not have to reread the thread.", "ask": "This one needs my manager. Write her a note."},
-    {"name": "Angry and repeat customers", "what": "Answers the real complaint calmly and passes requests for exceptions to you without promising anything.", "ask": "This customer is furious and wants a refund outside our policy. Help me reply."},
-    {"name": "Review replies", "what": "Writes short public replies that answer what each reviewer said, and shows you serious claims first.", "ask": "Here are this week's Google reviews. Draft replies."},
-    {"name": "Refund and dispute cases", "what": "Lays out the policy, the facts and the records to gather for a refund or a bank dispute, for you to decide.", "ask": "A customer says they will dispute the charge with their bank. What do I need?"},
-    {"name": "Help article gaps", "what": "Shows which customer questions your help articles cannot answer yet, and which ones disagree.", "ask": "What should we add to our FAQ, going by these tickets?"},
-    {"name": "Weekly issue summary", "what": "Counts what came in this week, what is still waiting, and any problem that keeps coming back.", "ask": "Sum up this week's customer emails for me."}
+    {
+      "name": "Ticket replies",
+      "what": "Answers customer questions from your help articles and shows which article it used.",
+      "ask": "Here are our return rules and a customer email. Write the reply."
+    },
+    {
+      "name": "Hand-off notes",
+      "what": "Sums up a hard case in a few lines so the person who decides does not have to reread the thread.",
+      "ask": "This one needs my manager. Write her a note."
+    },
+    {
+      "name": "Angry and repeat customers",
+      "what": "Answers the real complaint calmly and passes requests for exceptions to you without promising anything.",
+      "ask": "This customer is furious and wants a refund outside our policy. Help me reply."
+    },
+    {
+      "name": "Review replies",
+      "what": "Writes short public replies that answer what each reviewer said, and shows you serious claims first.",
+      "ask": "Here are this week's Google reviews. Draft replies."
+    },
+    {
+      "name": "Refund and dispute cases",
+      "what": "Lays out the policy, the facts and the records to gather for a refund or a bank dispute, for you to decide.",
+      "ask": "A customer says they will dispute the charge with their bank. What do I need?"
+    },
+    {
+      "name": "Help article gaps",
+      "what": "Shows which customer questions your help articles cannot answer yet, and which ones disagree.",
+      "ask": "What should we add to our FAQ, going by these tickets?"
+    },
+    {
+      "name": "Weekly issue summary",
+      "what": "Counts what came in this week, what is still waiting, and any problem that keeps coming back.",
+      "ask": "Sum up this week's customer emails for me."
+    }
   ],
   "doesNot": [
     "Give refunds, credits, discounts or replacements",
@@ -44,22 +78,61 @@
   ],
   "firstPrompt": "Here are our return rules and a customer email. Write me a reply.",
   "goals": [
-    {"goal": "Answer common questions from your own help articles", "check": "Each reply names the article it used, and every fact in it can be found there."},
-    {"goal": "Hand hard cases to the right person with the facts attached", "check": "The person who decides can act on the note without asking the customer to explain again."},
-    {"goal": "Fill the gaps in your help articles", "check": "The weekly list points to real customer questions that no article answers yet."}
+    {
+      "goal": "Answer common questions from your own help articles",
+      "check": "Each reply names the article it used, and every fact in it can be found there."
+    },
+    {
+      "goal": "Hand hard cases to the right person with the facts attached",
+      "check": "The person who decides can act on the note without asking the customer to explain again."
+    },
+    {
+      "goal": "Fill the gaps in your help articles",
+      "check": "The weekly list points to real customer questions that no article answers yet."
+    }
   ],
   "goalFaq": [
-    {"q": "Which messages should I try first?", "a": "Everyday questions your help articles already answer. Then one refund or complaint, to see how it passes those to you."},
-    {"q": "How do I know the replies are good enough?", "a": "Count how many you send with small edits. If you keep rewriting the same topic, the help article behind it is probably unclear."},
-    {"q": "What if we have nothing written down?", "a": "Write short answers to your five most common questions first. Without them it will pass almost everything to you, which is the honest result."}
+    {
+      "q": "Which messages should I try first?",
+      "a": "Everyday questions your help articles already answer. Then one refund or complaint, to see how it passes those to you."
+    },
+    {
+      "q": "How do I know the replies are good enough?",
+      "a": "Count how many you send with small edits. If you keep rewriting the same topic, the help article behind it is probably unclear."
+    },
+    {
+      "q": "What if we have nothing written down?",
+      "a": "Write short answers to your five most common questions first. Without them it will pass almost everything to you, which is the honest result."
+    }
   ],
   "faq": [
-    {"q": "Will it answer my customers by itself?", "a": "No. Every reply is a draft. You read it and send it yourself, or say yes to it if your help desk is connected."},
-    {"q": "What happens with a refund request?", "a": "If your policy covers it, the reply says what the policy says. If not, it tells the customer a person is looking at it, and gives you a short case note. You decide and you issue the money."},
-    {"q": "What about a review that says someone got sick?", "a": "It does not deny or admit anything. It gives you a list of records to check and a short holding reply that you can post or hold back."},
-    {"q": "Do I need Zendesk or Intercom?", "a": "No. Pasted emails and help articles are enough. Connecting Zendesk, Intercom, Gmail or Notion is optional, and the Intercom connection cannot send replies."},
-    {"q": "Can it look up an order?", "a": "Only if you paste the order details or connect something it can read. It does not guess order dates, tracking or amounts."},
-    {"q": "Can it reply in other languages?", "a": "Many chat apps can write other languages, but we tested this agent in English only. Have someone fluent check those replies."}
+    {
+      "q": "Will it answer my customers by itself?",
+      "a": "No. Every reply is a draft. You read it and send it yourself, or say yes to it if your help desk is connected."
+    },
+    {
+      "q": "What happens with a refund request?",
+      "a": "If your policy covers it, the reply says what the policy says. If not, it tells the customer a person is looking at it, and gives you a short case note. You decide and you issue the money."
+    },
+    {
+      "q": "What about a review that says someone got sick?",
+      "a": "It does not deny or admit anything. It gives you a list of records to check and a short holding reply that you can post or hold back."
+    },
+    {
+      "q": "Do I need Zendesk or Intercom?",
+      "a": "No. Pasted emails and help articles are enough. Connecting Zendesk, Intercom, Gmail or Notion is optional, and the Intercom connection cannot send replies."
+    },
+    {
+      "q": "Can it look up an order?",
+      "a": "Only if you paste the order details or connect something it can read. It does not guess order dates, tracking or amounts."
+    },
+    {
+      "q": "Can it reply in other languages?",
+      "a": "Many chat apps can write other languages, but we tested this agent in English only. Have someone fluent check those replies."
+    }
   ],
-  "replaces": ["support-reply", "review-reply"]
+  "replaces": [
+    "support-reply",
+    "review-reply"
+  ]
 }

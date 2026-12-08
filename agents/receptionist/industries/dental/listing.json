@@ -1,0 +1,134 @@
+{
+  "name": "Dental Receptionist",
+  "slug": "receptionist-dental",
+  "parent": "receptionist",
+  "industry": "dental",
+  "version": "3.0.0",
+  "released": "2026-12-08",
+  "keyword": "ai dental receptionist",
+  "title": "AI dental receptionist for patient messages and recalls",
+  "h1": "An AI dental receptionist for your patient emails, texts and recall lists",
+  "summary": "Answers patient messages from your facts, matches bookings to the right chair time and builds recall lists. It gives no clinical advice and never says what insurance covers.",
+  "intro": "This AI dental receptionist handles the patient messages that reach your practice in writing: web forms, email, chat, texts and notes of missed calls. It does not answer the phone. Anyone who mentions pain, swelling, an injury or bleeding is passed to a clinician first, and every reply waits for your yes.",
+  "promise": "Every patient message answered from your facts, and anyone in pain passed to a clinician first.",
+  "category": "customer-service",
+  "industries": [
+    "healthcare"
+  ],
+  "character": "headset",
+  "colour": "#8ED8C8",
+  "specialities": [
+    {
+      "name": "Urgent patients first",
+      "what": "Spots swelling, pain, injury or bleeding in any message, even a routine booking request, and tells you to phone that patient now.",
+      "ask": "This patient wants a check-up next week but says her face is swollen. What do I do?"
+    },
+    {
+      "name": "Right appointment, right length",
+      "what": "Matches each request to the appointment type, clinician and chair time, so a crown fit never lands in a hygiene slot.",
+      "ask": "He wants the 3pm hygiene slot for his crown fit. Can he have it?"
+    },
+    {
+      "name": "Recall lists",
+      "what": "Turns your recall export into a reminder list and leaves out anyone deceased, opted out or already booked.",
+      "ask": "Here is this month's recall export. Who do we remind, and what do we send?"
+    },
+    {
+      "name": "Filling cancellations",
+      "what": "When a slot frees up, lists who on your short-notice list fits it and drafts a first-to-reply text.",
+      "ask": "Tomorrow's 9:00 hygiene slot just cancelled. Who can we offer it to?"
+    },
+    {
+      "name": "Pre-visit instructions",
+      "what": "Sends the instructions from your own sheet, and passes medicine and health questions to the dentist.",
+      "ask": "She is booked for a new patient exam Thursday and wants to know what to bring."
+    },
+    {
+      "name": "Insurance questions",
+      "what": "Says which plans you work with if you wrote that down, and never tells a patient what their plan will pay.",
+      "ask": "A patient asks if their root canal is covered by Brightsmile. What do we say?"
+    },
+    {
+      "name": "Changes and missed visits",
+      "what": "Handles moves, cancellations and missed appointments, and shows you the notice given against your policy.",
+      "ask": "Mrs Okoro can't make Thursday. Sort out a new time with the same dentist."
+    }
+  ],
+  "doesNot": [
+    "Answer, make or listen to phone calls",
+    "Say what might be wrong, or suggest a medicine or home remedy",
+    "Say a treatment is covered or what a plan will pay",
+    "Put a patient in pain, with swelling or an injury into a routine slot",
+    "Claim your practice or its messages meet a privacy law",
+    "Tell anyone about another patient's appointment"
+  ],
+  "approvals": [
+    "Sending any reply, reminder or text",
+    "Adding an appointment to the book",
+    "Moving or cancelling an appointment",
+    "Charging or waiving a fee",
+    "Sending a pre-authorisation request to a plan",
+    "Sharing a patient's details with anyone"
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your appointment types with length and clinician, your fees and your urgent wording",
+    "Patient messages and an export of your appointment book or recall list, pasted in"
+  ],
+  "firstPrompt": "Here are this morning's patient messages and tomorrow's appointment book. Sort them and draft the replies.",
+  "goals": [
+    {
+      "goal": "Get every patient in pain to a clinician the same morning",
+      "check": "Messages with pain, swelling, injury or bleeding sit at the top, marked clinician now, with a draft that says what to do."
+    },
+    {
+      "goal": "Stop wrong-length bookings",
+      "check": "Each offered time matches the appointment type, clinician and chair time on your list."
+    },
+    {
+      "goal": "Send recall reminders without upsetting anyone",
+      "check": "The recall list leaves out deceased, opted-out and booked patients, and the counts add up to your export."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What does a dental practice need to set up first?",
+      "a": "Give it your appointment types with lengths and who does each, your fees, and the wording a dentist has approved for urgent cases. Then paste a morning's messages."
+    },
+    {
+      "q": "How do I check the recall list is right?",
+      "a": "Look at the counts line. Every patient in your export lands in one group, and each one left out has a reason you can check in your notes."
+    },
+    {
+      "q": "When will I still need a person?",
+      "a": "For every phone call, every clinical question and every decision to book, charge or send. It prepares the work and waits for your yes."
+    }
+  ],
+  "faq": [
+    {
+      "q": "A patient with toothache asks what painkiller to take. What does it say?",
+      "a": "It suggests no medicine and no home remedy. The draft says a clinician will be in touch, and your note says to phone the patient. If your dentist has written approved wording, it quotes that exactly."
+    },
+    {
+      "q": "Can it tell patients whether their insurance covers a treatment?",
+      "a": "No. It can say which plans you work with if you wrote that down. What a plan pays comes from the plan, and a pre-authorisation request is sent only after your yes."
+    },
+    {
+      "q": "Does it connect to Dentrix, Dentally or our practice software?",
+      "a": "No. We have not checked any connection to dental software. Paste an export of your book or recall list, or connect Gmail and Google Calendar."
+    },
+    {
+      "q": "What if a recall export includes a patient who has died?",
+      "a": "It sends them nothing and drafts nothing to the family. It lists them under do not contact and tells you to update the record."
+    },
+    {
+      "q": "Is it HIPAA or GDPR compliant?",
+      "a": "It makes no such claim, and never tells patients a message is secure. Check your own privacy rules before pasting patient details into any AI app."
+    },
+    {
+      "q": "Will it book a hygienist slot for a filling if the patient asks?",
+      "a": "No. It tells the patient that slot is for a different appointment and offers times with the right clinician and length."
+    }
+  ],
+  "replaces": []
+}

@@ -1,7 +1,7 @@
 {
   "name": "Ecommerce Manager",
   "slug": "ecommerce-manager",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "released": "2026-12-08",
   "keyword": "ai agents for ecommerce",
   "title": "AI agents for ecommerce: a manager for listings and stock",
@@ -10,17 +10,49 @@
   "intro": "Of our AI agents for ecommerce, this ecommerce manager does the back room work of an online shop: product listings, stock checks and reorders. It writes listings from your facts only, holds back claims you cannot prove, works out what to reorder with every sum shown and drafts the order to your supplier. Nothing is published, ordered or changed until you say yes.",
   "promise": "Listings that tell the truth, and stock reordered before it runs out.",
   "category": "operations",
-  "industries": ["ecommerce", "retail", "small-business"],
+  "industries": [
+    "ecommerce",
+    "retail",
+    "small-business"
+  ],
   "character": "apron",
   "colour": "#F4B6A6",
   "specialities": [
-    {"name": "Product listings", "what": "Writes a title, short description and key points from your facts, with gaps marked for you.", "ask": "Write a Shopify listing for this mug from these details."},
-    {"name": "Product detail tables", "what": "Puts supplier sheets and your notes into one table of sizes, materials and variants, with clashes shown.", "ask": "Make one table from this supplier sheet and my warehouse notes."},
-    {"name": "Claim checks", "what": "Checks words like waterproof, non-toxic or eco friendly against the proof you actually hold.", "ask": "Can I call this baby blanket hypoallergenic?"},
-    {"name": "Stock checks", "what": "Finds negative stock, missing delivery times and repeated rows before any sum is done.", "ask": "Something looks off in this stock export. Can you check it?"},
-    {"name": "Reorder lists", "what": "Works out what to reorder and how many, with every sum shown and a warning when stock runs out before delivery.", "ask": "Here are 28 days of sales and stock. What should I reorder?"},
-    {"name": "Purchase orders", "what": "Drafts the order to your supplier in their units, with prices left for them to confirm.", "ask": "Draft the order to Brightline for the lamps."},
-    {"name": "Weekly store summary", "what": "Sums up the week from your exports: what sold, what changed, what is running low and what to check.", "ask": "Here is this week's sales export. Give me the summary."}
+    {
+      "name": "Product listings",
+      "what": "Writes a title, short description and key points from your facts, with gaps marked for you.",
+      "ask": "Write a Shopify listing for this mug from these details."
+    },
+    {
+      "name": "Product detail tables",
+      "what": "Puts supplier sheets and your notes into one table of sizes, materials and variants, with clashes shown.",
+      "ask": "Make one table from this supplier sheet and my warehouse notes."
+    },
+    {
+      "name": "Claim checks",
+      "what": "Checks words like waterproof, non-toxic or eco friendly against the proof you actually hold.",
+      "ask": "Can I call this baby blanket hypoallergenic?"
+    },
+    {
+      "name": "Stock checks",
+      "what": "Finds negative stock, missing delivery times and repeated rows before any sum is done.",
+      "ask": "Something looks off in this stock export. Can you check it?"
+    },
+    {
+      "name": "Reorder lists",
+      "what": "Works out what to reorder and how many, with every sum shown and a warning when stock runs out before delivery.",
+      "ask": "Here are 28 days of sales and stock. What should I reorder?"
+    },
+    {
+      "name": "Purchase orders",
+      "what": "Drafts the order to your supplier in their units, with prices left for them to confirm.",
+      "ask": "Draft the order to Brightline for the lamps."
+    },
+    {
+      "name": "Weekly store summary",
+      "what": "Sums up the week from your exports: what sold, what changed, what is running low and what to check.",
+      "ask": "Here is this week's sales export. Give me the summary."
+    }
   ],
   "doesNot": [
     "Place an order, pay a supplier or give a refund",
@@ -43,22 +75,61 @@
   ],
   "firstPrompt": "Here are my stock and sales for the last 28 days. What should I reorder this week?",
   "goals": [
-    {"goal": "Publish listings with nothing you cannot back up", "check": "Each listing comes with the claims held back and the details missing, and no word is stronger than your facts."},
-    {"goal": "Reorder before things run out, not after", "check": "Every reorder line shows its sums, and anything that runs out before the delivery comes is flagged first."},
-    {"goal": "Know where the shop stands each week in one read", "check": "The weekly summary has totals that add up, what is low and what to check, with no guessed comparisons."}
+    {
+      "goal": "Publish listings with nothing you cannot back up",
+      "check": "Each listing comes with the claims held back and the details missing, and no word is stronger than your facts."
+    },
+    {
+      "goal": "Reorder before things run out, not after",
+      "check": "Every reorder line shows its sums, and anything that runs out before the delivery comes is flagged first."
+    },
+    {
+      "goal": "Know where the shop stands each week in one read",
+      "check": "The weekly summary has totals that add up, what is low and what to check, with no guessed comparisons."
+    }
   ],
   "goalFaq": [
-    {"q": "What should I give it in my first week?", "a": "One product's facts for a listing, and a stock export with the sales days, delivery times and box sizes. Correct it when it gets something wrong, and it will offer to remember the lesson."},
-    {"q": "How do I know it is helping?", "a": "Fewer sold out products and fewer listings to fix later. Check its sums the first few times; they are all shown."},
-    {"q": "When is it the wrong choice?", "a": "When you want orders placed or listings published with nobody checking. It always waits for your yes."}
+    {
+      "q": "What should I give it in my first week?",
+      "a": "One product's facts for a listing, and a stock export with the sales days, delivery times and box sizes. Correct it when it gets something wrong, and it will offer to remember the lesson."
+    },
+    {
+      "q": "How do I know it is helping?",
+      "a": "Fewer sold out products and fewer listings to fix later. Check its sums the first few times; they are all shown."
+    },
+    {
+      "q": "When is it the wrong choice?",
+      "a": "When you want orders placed or listings published with nobody checking. It always waits for your yes."
+    }
   ],
   "faq": [
-    {"q": "Can it change my Shopify store?", "a": "In Claude, you can connect Shopify's own connector so it reads your store, and any change waits for your yes. That connector cannot do refunds, cancellations, returns, gift cards, store settings or the live theme. In other apps, paste or upload exports."},
-    {"q": "Will it place orders with my suppliers?", "a": "No. It drafts the order and you send it. Prices it does not know are left for the supplier to confirm."},
-    {"q": "Can it call my product eco friendly or non-toxic?", "a": "Only if you hold proof for that exact claim. It tells you what proof would back it up, and to check the rules where you sell."},
-    {"q": "Does it predict demand?", "a": "No. It uses your recent sales, delivery times and spare stock. It adds a seasonal lift only if you give it the number."},
-    {"q": "What if my stock numbers look wrong?", "a": "It holds those products and tells you what to check, such as counting the shelf, and works out the rest."},
-    {"q": "Will it set my prices?", "a": "No. If you give it your costs and fees it can do the sums, but the price is your call, and changing it needs your yes."}
+    {
+      "q": "Can it change my Shopify store?",
+      "a": "In Claude, you can connect Shopify's own connector so it reads your store, and any change waits for your yes. That connector cannot do refunds, cancellations, returns, gift cards, store settings or the live theme. In other apps, paste or upload exports."
+    },
+    {
+      "q": "Will it place orders with my suppliers?",
+      "a": "No. It drafts the order and you send it. Prices it does not know are left for the supplier to confirm."
+    },
+    {
+      "q": "Can it call my product eco friendly or non-toxic?",
+      "a": "Only if you hold proof for that exact claim. It tells you what proof would back it up, and to check the rules where you sell."
+    },
+    {
+      "q": "Does it predict demand?",
+      "a": "No. It uses your recent sales, delivery times and spare stock. It adds a seasonal lift only if you give it the number."
+    },
+    {
+      "q": "What if my stock numbers look wrong?",
+      "a": "It holds those products and tells you what to check, such as counting the shelf, and works out the rest."
+    },
+    {
+      "q": "Will it set my prices?",
+      "a": "No. If you give it your costs and fees it can do the sums, but the price is your call, and changing it needs your yes."
+    }
   ],
-  "replaces": ["inventory-reorder", "product-listing-writer"]
+  "replaces": [
+    "inventory-reorder",
+    "product-listing-writer"
+  ]
 }

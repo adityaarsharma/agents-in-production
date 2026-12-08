@@ -7,13 +7,13 @@ import { readFileSync, writeFileSync, readdirSync, mkdtempSync, rmSync } from 'n
 import { createHash } from 'node:crypto';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { ROLES, bundle } from './role-bundle.mjs';
+import { roleDir, bundle } from './role-bundle.mjs';
 
 const argv = process.argv.slice(2);
 const opt = (name, fallback) => { const i = argv.indexOf('--' + name); return i >= 0 ? argv.splice(i, 2)[1] : fallback; };
 const runs = Number(opt('runs', 3)), model = opt('model', 'sonnet'), judge = opt('judge', 'sonnet'), only = opt('only', '');
 const slug = argv[0];
-const dir = join(ROLES, slug);
+const dir = roleDir(slug);
 const work = mkdtempSync(join(tmpdir(), 'role-eval-'));
 const system = join(work, 'agent.md');
 const judgeFile = join(work, 'judge.md');

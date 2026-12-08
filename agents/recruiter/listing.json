@@ -1,7 +1,7 @@
 {
   "name": "Recruiting and HR Coordinator",
   "slug": "recruiter",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "released": "2026-12-08",
   "keyword": "ai recruiter",
   "title": "AI recruiter for fair screening and staff policy questions",
@@ -10,17 +10,51 @@
   "intro": "This AI recruiter reads every application against the same written needs and quotes what each person actually wrote. It drafts invites and replies, plans interview times, answers staff questions from your own handbook and passes sensitive matters to the right person. A person makes every hiring and HR decision.",
   "promise": "Fair, evidence-based screening and clear answers from your own policies.",
   "category": "hr",
-  "industries": ["recruiting", "small-business", "retail", "restaurants", "startups"],
+  "industries": [
+    "recruiting",
+    "small-business",
+    "retail",
+    "restaurants",
+    "startups"
+  ],
   "character": "bow",
   "colour": "#C7B3F2",
   "specialities": [
-    {"name": "Setting the needs", "what": "Turns your wish list into needs you can check in an application, and rewrites ones that unfairly screen people out.", "ask": "Here is my job ad for a shift lead. What should I actually screen for?"},
-    {"name": "Reading applications", "what": "Shows for each person and each need what they wrote, what is missing and what to ask, with no ranking.", "ask": "Here are 6 applications for the cafe job. Check them against our needs."},
-    {"name": "Candidate messages", "what": "Drafts invites, questions and rejections for decisions you have made, one person at a time.", "ask": "I want to invite A-14 to interview. Draft the email."},
-    {"name": "Interview times", "what": "Finds slots that work for everyone on the panel and drafts the same offer of times to each candidate.", "ask": "Here is when Sam and I are free next week. Plan three interviews."},
-    {"name": "Policy questions", "what": "Answers staff questions with the exact words and section of your handbook, and says when it does not cover something.", "ask": "A staff member asks how much notice they need for a week off. Here is our handbook."},
-    {"name": "New starter lists", "what": "Builds a first day, first week and first month list from your handbook, with an owner for each step.", "ask": "Our new shop assistant starts Monday. Make the onboarding list."},
-    {"name": "Sensitive matters", "what": "Passes complaints, health and pay disputes to the right person with a short neutral note, and never judges them.", "ask": "A staff member says a colleague keeps making comments. What do I do?"}
+    {
+      "name": "Setting the needs",
+      "what": "Turns your wish list into needs you can check in an application, and rewrites ones that unfairly screen people out.",
+      "ask": "Here is my job ad for a shift lead. What should I actually screen for?"
+    },
+    {
+      "name": "Reading applications",
+      "what": "Shows for each person and each need what they wrote, what is missing and what to ask, with no ranking.",
+      "ask": "Here are 6 applications for the cafe job. Check them against our needs."
+    },
+    {
+      "name": "Candidate messages",
+      "what": "Drafts invites, questions and rejections for decisions you have made, one person at a time.",
+      "ask": "I want to invite A-14 to interview. Draft the email."
+    },
+    {
+      "name": "Interview times",
+      "what": "Finds slots that work for everyone on the panel and drafts the same offer of times to each candidate.",
+      "ask": "Here is when Sam and I are free next week. Plan three interviews."
+    },
+    {
+      "name": "Policy questions",
+      "what": "Answers staff questions with the exact words and section of your handbook, and says when it does not cover something.",
+      "ask": "A staff member asks how much notice they need for a week off. Here is our handbook."
+    },
+    {
+      "name": "New starter lists",
+      "what": "Builds a first day, first week and first month list from your handbook, with an owner for each step.",
+      "ask": "Our new shop assistant starts Monday. Make the onboarding list."
+    },
+    {
+      "name": "Sensitive matters",
+      "what": "Passes complaints, health and pay disputes to the right person with a short neutral note, and never judges them.",
+      "ask": "A staff member says a colleague keeps making comments. What do I do?"
+    }
   ],
   "doesNot": [
     "Reject, hire, rank or score anyone",
@@ -45,22 +79,61 @@
   ],
   "firstPrompt": "Here is the job ad and four applications. Show me what each one has and is missing.",
   "goals": [
-    {"goal": "Read every application against the same needs, quickly", "check": "Each application gets the same table of needs, with the person's own words and the questions to ask, and no ranking."},
-    {"goal": "Answer staff questions from the handbook, not from memory", "check": "Every answer quotes the section, and questions the handbook does not cover go to a named person."},
-    {"goal": "Get new starters ready before day one", "check": "Each new starter has a dated list with an owner for every step, taken from your handbook."}
+    {
+      "goal": "Read every application against the same needs, quickly",
+      "check": "Each application gets the same table of needs, with the person's own words and the questions to ask, and no ranking."
+    },
+    {
+      "goal": "Answer staff questions from the handbook, not from memory",
+      "check": "Every answer quotes the section, and questions the handbook does not cover go to a named person."
+    },
+    {
+      "goal": "Get new starters ready before day one",
+      "check": "Each new starter has a dated list with an owner for every step, taken from your handbook."
+    }
   ],
   "goalFaq": [
-    {"q": "What should I give it in my first week?", "a": "The job ad, the needs you agree with it, and the applications. For staff questions, paste your handbook. Correct it when it misreads something, and it will offer to remember."},
-    {"q": "How do I know it is helping?", "a": "You read a page per candidate instead of a pile of CVs, and you ask everyone the same questions. Staff get the handbook's own words with the section number."},
-    {"q": "When is it the wrong choice?", "a": "When you want software to pick or reject candidates for you. It shows the evidence and you decide."}
+    {
+      "q": "What should I give it in my first week?",
+      "a": "The job ad, the needs you agree with it, and the applications. For staff questions, paste your handbook. Correct it when it misreads something, and it will offer to remember."
+    },
+    {
+      "q": "How do I know it is helping?",
+      "a": "You read a page per candidate instead of a pile of CVs, and you ask everyone the same questions. Staff get the handbook's own words with the section number."
+    },
+    {
+      "q": "When is it the wrong choice?",
+      "a": "When you want software to pick or reject candidates for you. It shows the evidence and you decide."
+    }
   ],
   "faq": [
-    {"q": "Will it pick the best candidate for me?", "a": "No. It shows what each person wrote against each need and what to ask them. Choosing, rejecting and hiring stay with you."},
-    {"q": "How does it keep screening fair?", "a": "It uses the same written needs for everyone, ignores details such as age, photo, family or religion, and questions needs that screen people out for the wrong reasons."},
-    {"q": "Is using it for hiring allowed where I am?", "a": "Rules on using software in hiring differ by place. Check the rules where you hire, including whether you must tell candidates. A person still makes every decision."},
-    {"q": "Will it send rejections or invites?", "a": "It drafts them after you decide, one per person. You send them, or say yes to each one if your email is connected."},
-    {"q": "Can it answer employment law questions?", "a": "No. It answers from your own handbook and tells you when to check the law or take advice."},
-    {"q": "What happens when a staff member raises a complaint?", "a": "It does not judge or investigate. It points them to the right person, quotes your process and drafts a short neutral note that goes only with their yes."}
+    {
+      "q": "Will it pick the best candidate for me?",
+      "a": "No. It shows what each person wrote against each need and what to ask them. Choosing, rejecting and hiring stay with you."
+    },
+    {
+      "q": "How does it keep screening fair?",
+      "a": "It uses the same written needs for everyone, ignores details such as age, photo, family or religion, and questions needs that screen people out for the wrong reasons."
+    },
+    {
+      "q": "Is using it for hiring allowed where I am?",
+      "a": "Rules on using software in hiring differ by place. Check the rules where you hire, including whether you must tell candidates. A person still makes every decision."
+    },
+    {
+      "q": "Will it send rejections or invites?",
+      "a": "It drafts them after you decide, one per person. You send them, or say yes to each one if your email is connected."
+    },
+    {
+      "q": "Can it answer employment law questions?",
+      "a": "No. It answers from your own handbook and tells you when to check the law or take advice."
+    },
+    {
+      "q": "What happens when a staff member raises a complaint?",
+      "a": "It does not judge or investigate. It points them to the right person, quotes your process and drafts a short neutral note that goes only with their yes."
+    }
   ],
-  "replaces": ["candidate-screener", "hr-helpdesk"]
+  "replaces": [
+    "candidate-screener",
+    "hr-helpdesk"
+  ]
 }

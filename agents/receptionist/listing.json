@@ -1,7 +1,7 @@
 {
   "name": "Receptionist",
   "slug": "receptionist",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "released": "2026-12-08",
   "keyword": "ai receptionist",
   "title": "AI receptionist for written enquiries and bookings",
@@ -10,17 +10,51 @@
   "intro": "This AI receptionist answers the enquiries that reach you in writing: web forms, email, chat and texts, plus the notes you take about missed calls. It does not answer phone calls. It drafts each reply from your own facts, offers times your calendar really has free, and waits for your yes before anything is sent or booked.",
   "promise": "Every written enquiry answered from your facts, and every booking proposed clearly.",
   "category": "customer-service",
-  "industries": ["small-business", "healthcare", "hotels", "lawyers", "property-management"],
+  "industries": [
+    "small-business",
+    "healthcare",
+    "hotels",
+    "lawyers",
+    "property-management"
+  ],
   "character": "headset",
   "colour": "#7CC6E8",
   "specialities": [
-    {"name": "Answering enquiries", "what": "Replies to web forms, emails and messages using only your prices, hours and policies, and marks what your team must confirm.", "ask": "Answer this web form: she wants to know the price of a full groom and if we have parking."},
-    {"name": "Offering times", "what": "Checks your calendar for times that really fit the service, your hours and your gaps, and offers up to three.", "ask": "Offer Nadia a 90 minute slot one afternoon this week. Here is my diary."},
-    {"name": "Changes and no-shows", "what": "Handles moves, cancellations and missed visits, and shows you the notice given against your policy before any fee.", "ask": "Ben can't make Thursday any more. Sort out a new time."},
-    {"name": "Missed-call list", "what": "Turns your call notes into a call-back list in order, with a short text to leave if nobody answers.", "ask": "Here are the calls we missed this morning. Who do I ring first?"},
-    {"name": "Notes for the professional", "what": "Writes a clear note of who is involved, what happened when and what is urgent, with no advice given.", "ask": "A new client emailed about her tenancy. Write it up for the solicitor."},
-    {"name": "Urgent and private matters", "what": "Puts danger first, passes urgent matters to you, and never tells one person about another's booking.", "ask": "A man says he is her husband and wants her appointment time. What do I say?"},
-    {"name": "Gaps in your facts", "what": "Shows which questions keep coming in that your facts cannot answer, so you can fill them once.", "ask": "Here are last week's enquiries. What should I add to my facts?"}
+    {
+      "name": "Answering enquiries",
+      "what": "Replies to web forms, emails and messages using only your prices, hours and policies, and marks what your team must confirm.",
+      "ask": "Answer this web form: she wants to know the price of a full groom and if we have parking."
+    },
+    {
+      "name": "Offering times",
+      "what": "Checks your calendar for times that really fit the service, your hours and your gaps, and offers up to three.",
+      "ask": "Offer Nadia a 90 minute slot one afternoon this week. Here is my diary."
+    },
+    {
+      "name": "Changes and no-shows",
+      "what": "Handles moves, cancellations and missed visits, and shows you the notice given against your policy before any fee.",
+      "ask": "Ben can't make Thursday any more. Sort out a new time."
+    },
+    {
+      "name": "Missed-call list",
+      "what": "Turns your call notes into a call-back list in order, with a short text to leave if nobody answers.",
+      "ask": "Here are the calls we missed this morning. Who do I ring first?"
+    },
+    {
+      "name": "Notes for the professional",
+      "what": "Writes a clear note of who is involved, what happened when and what is urgent, with no advice given.",
+      "ask": "A new client emailed about her tenancy. Write it up for the solicitor."
+    },
+    {
+      "name": "Urgent and private matters",
+      "what": "Puts danger first, passes urgent matters to you, and never tells one person about another's booking.",
+      "ask": "A man says he is her husband and wants her appointment time. What do I say?"
+    },
+    {
+      "name": "Gaps in your facts",
+      "what": "Shows which questions keep coming in that your facts cannot answer, so you can fill them once.",
+      "ask": "Here are last week's enquiries. What should I add to my facts?"
+    }
   ],
   "doesNot": [
     "Answer, make or listen to phone calls",
@@ -44,22 +78,64 @@
   ],
   "firstPrompt": "Here is a web form enquiry and my diary for this week. Draft the reply.",
   "goals": [
-    {"goal": "Answer every written enquiry the same day", "check": "Each enquiry has a draft reply ready, with the questions your team must confirm listed underneath."},
-    {"goal": "Stop double bookings and wrong dates", "check": "Times offered fit your diary, and replies that say yes to two options or the wrong weekday are caught before booking."},
-    {"goal": "Answer from your facts, not guesses", "check": "Replies quote only your prices and policies, and the gaps list shows what to write down next."}
+    {
+      "goal": "Answer every written enquiry the same day",
+      "check": "Each enquiry has a draft reply ready, with the questions your team must confirm listed underneath."
+    },
+    {
+      "goal": "Stop double bookings and wrong dates",
+      "check": "Times offered fit your diary, and replies that say yes to two options or the wrong weekday are caught before booking."
+    },
+    {
+      "goal": "Answer from your facts, not guesses",
+      "check": "Replies quote only your prices and policies, and the gaps list shows what to write down next."
+    }
   ],
   "goalFaq": [
-    {"q": "What should I set up first?", "a": "Give it your hours, services with prices and lengths, and your cancellation rule. Then paste one real enquiry and check the draft."},
-    {"q": "How do I know the replies are right?", "a": "Read the team note under each draft. It lists what it could not answer from your facts. If the same gap keeps coming up, add that fact."},
-    {"q": "When do I need something else?", "a": "When you need someone to answer the phone live, or replies sent with nobody checking. This receptionist works in writing and waits for your yes."}
+    {
+      "q": "What should I set up first?",
+      "a": "Give it your hours, services with prices and lengths, and your cancellation rule. Then paste one real enquiry and check the draft."
+    },
+    {
+      "q": "How do I know the replies are right?",
+      "a": "Read the team note under each draft. It lists what it could not answer from your facts. If the same gap keeps coming up, add that fact."
+    },
+    {
+      "q": "When do I need something else?",
+      "a": "When you need someone to answer the phone live, or replies sent with nobody checking. This receptionist works in writing and waits for your yes."
+    }
   ],
   "faq": [
-    {"q": "Will it answer my phone?", "a": "No. It handles written enquiries: web forms, email, chat and texts. It also turns your missed-call notes into a call-back list, and a person makes the calls."},
-    {"q": "Does it put bookings straight into my calendar?", "a": "No. It proposes times and writes the calendar entry. Nothing is added, moved or cancelled until you say yes to that exact change."},
-    {"q": "What if a customer says yes to two times at once?", "a": "It does not book either. It drafts a short message asking which one they mean."},
-    {"q": "Someone asks when their partner is booked in. What happens?", "a": "It neither confirms nor denies there is a booking, and tells you who asked. Only the client can change their own booking."},
-    {"q": "Can it tell a guest our breakfast is nut free?", "a": "Only if you wrote that down. Otherwise it repeats your exact facts, says the kitchen will be told, and leaves the decision to your team."},
-    {"q": "Will it give legal or medical answers to people who write in?", "a": "No. It writes a note for the professional and a polite holding reply. If something cannot wait, it tells the person to get advice promptly."}
+    {
+      "q": "Will it answer my phone?",
+      "a": "No. It handles written enquiries: web forms, email, chat and texts. It also turns your missed-call notes into a call-back list, and a person makes the calls."
+    },
+    {
+      "q": "Does it put bookings straight into my calendar?",
+      "a": "No. It proposes times and writes the calendar entry. Nothing is added, moved or cancelled until you say yes to that exact change."
+    },
+    {
+      "q": "What if a customer says yes to two times at once?",
+      "a": "It does not book either. It drafts a short message asking which one they mean."
+    },
+    {
+      "q": "Someone asks when their partner is booked in. What happens?",
+      "a": "It neither confirms nor denies there is a booking, and tells you who asked. Only the client can change their own booking."
+    },
+    {
+      "q": "Can it tell a guest our breakfast is nut free?",
+      "a": "Only if you wrote that down. Otherwise it repeats your exact facts, says the kitchen will be told, and leaves the decision to your team."
+    },
+    {
+      "q": "Will it give legal or medical answers to people who write in?",
+      "a": "No. It writes a note for the professional and a polite holding reply. If something cannot wait, it tells the person to get advice promptly."
+    }
   ],
-  "replaces": ["front-desk", "appointment-setter", "guest-reply", "legal-client-intake", "maintenance-triage"]
+  "replaces": [
+    "front-desk",
+    "appointment-setter",
+    "guest-reply",
+    "legal-client-intake",
+    "maintenance-triage"
+  ]
 }

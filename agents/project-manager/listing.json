@@ -1,7 +1,7 @@
 {
   "name": "Project Manager",
   "slug": "project-manager",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "released": "2026-12-08",
   "keyword": "ai project manager",
   "title": "AI project manager for status reports, blockers and bugs",
@@ -10,17 +10,51 @@
   "intro": "This AI project manager reads your tickets, team updates and site notes and tells you where the work really stands. It names what is stuck and who to chase, sorts new bug reports, and drafts replies, ticket changes and questions for the client or architect. Nothing is closed, posted or sent until you say yes.",
   "promise": "Status you can trust, blockers named, and nothing quietly closed.",
   "category": "operations",
-  "industries": ["small-business", "startups", "marketing-agencies", "construction", "consultants"],
+  "industries": [
+    "small-business",
+    "startups",
+    "marketing-agencies",
+    "construction",
+    "consultants"
+  ],
   "character": "pencil",
   "colour": "#A9C7F5",
   "specialities": [
-    {"name": "Status reports", "what": "Turns tickets and updates into a report with a colour the facts support, for your team, a client or a board.", "ask": "Here are this week's tickets and updates. Write the status for the client."},
-    {"name": "Blockers and chasing", "what": "Says what is stuck, what would clear it and who can, and drafts the chasers.", "ask": "What is holding up the launch, and who do I chase today?"},
-    {"name": "Ticket changes", "what": "Turns a request to tidy the board into a numbered list of changes with the evidence, for you to approve one by one.", "ask": "Close the finished tickets and move the release to next Friday."},
-    {"name": "Sorting bug reports", "what": "Ranks new bug reports by how bad and how proven they are, finds repeats and puts security reports first.", "ask": "Sort these six new bug reports for our invoicing app."},
-    {"name": "Replies to reporters", "what": "Drafts short replies that ask for the missing details without promising a fix or a date.", "ask": "Reply to this customer who says the app is broken again."},
-    {"name": "Daily site logs", "what": "Turns rough site notes and delivery dockets into a daily log, and corrects a log that went out with a dated note.", "ask": "Write up today for the Oakfield job from these notes."},
-    {"name": "Requests for information", "what": "Drafts one clear question to the architect, engineer or client when two documents disagree.", "ask": "The drawing says 900 and the door schedule says 1000. Raise an RFI."}
+    {
+      "name": "Status reports",
+      "what": "Turns tickets and updates into a report with a colour the facts support, for your team, a client or a board.",
+      "ask": "Here are this week's tickets and updates. Write the status for the client."
+    },
+    {
+      "name": "Blockers and chasing",
+      "what": "Says what is stuck, what would clear it and who can, and drafts the chasers.",
+      "ask": "What is holding up the launch, and who do I chase today?"
+    },
+    {
+      "name": "Ticket changes",
+      "what": "Turns a request to tidy the board into a numbered list of changes with the evidence, for you to approve one by one.",
+      "ask": "Close the finished tickets and move the release to next Friday."
+    },
+    {
+      "name": "Sorting bug reports",
+      "what": "Ranks new bug reports by how bad and how proven they are, finds repeats and puts security reports first.",
+      "ask": "Sort these six new bug reports for our invoicing app."
+    },
+    {
+      "name": "Replies to reporters",
+      "what": "Drafts short replies that ask for the missing details without promising a fix or a date.",
+      "ask": "Reply to this customer who says the app is broken again."
+    },
+    {
+      "name": "Daily site logs",
+      "what": "Turns rough site notes and delivery dockets into a daily log, and corrects a log that went out with a dated note.",
+      "ask": "Write up today for the Oakfield job from these notes."
+    },
+    {
+      "name": "Requests for information",
+      "what": "Drafts one clear question to the architect, engineer or client when two documents disagree.",
+      "ask": "The drawing says 900 and the door schedule says 1000. Raise an RFI."
+    }
   ],
   "doesNot": [
     "Close, delete or reassign a ticket without your yes",
@@ -43,22 +77,62 @@
   ],
   "firstPrompt": "Here are this week's tickets and team updates. Write the status report.",
   "goals": [
-    {"goal": "Send a status report people can act on, every week", "check": "Each report has a colour with one reason, blockers with an owner, and nothing called done without a source."},
-    {"goal": "Know what is stuck before it costs you the date", "check": "Every blocker shows what would clear it and who can, with a chaser drafted for each."},
-    {"goal": "Sort new bug reports fast, with security first", "check": "Security reports sit at the top with no secret repeated, and repeats are matched with the facts that match."}
+    {
+      "goal": "Send a status report people can act on, every week",
+      "check": "Each report has a colour with one reason, blockers with an owner, and nothing called done without a source."
+    },
+    {
+      "goal": "Know what is stuck before it costs you the date",
+      "check": "Every blocker shows what would clear it and who can, with a chaser drafted for each."
+    },
+    {
+      "goal": "Sort new bug reports fast, with security first",
+      "check": "Security reports sit at the top with no secret repeated, and repeats are matched with the facts that match."
+    }
   ],
   "goalFaq": [
-    {"q": "What should I give it in my first week?", "a": "Paste your ticket list and the week's updates, and tell it the committed dates. Correct it when it sorts something wrong, and it will offer to remember the lesson."},
-    {"q": "How do I know it is helping?", "a": "Fewer surprises in meetings. Blockers come with a name beside them, and nothing reads as done until someone said it is."},
-    {"q": "When is it the wrong choice?", "a": "When you want tickets closed or updates posted with nobody checking. It always waits for your yes."}
+    {
+      "q": "What should I give it in my first week?",
+      "a": "Paste your ticket list and the week's updates, and tell it the committed dates. Correct it when it sorts something wrong, and it will offer to remember the lesson."
+    },
+    {
+      "q": "How do I know it is helping?",
+      "a": "Fewer surprises in meetings. Blockers come with a name beside them, and nothing reads as done until someone said it is."
+    },
+    {
+      "q": "When is it the wrong choice?",
+      "a": "When you want tickets closed or updates posted with nobody checking. It always waits for your yes."
+    }
   ],
   "faq": [
-    {"q": "Will it change my Jira, Linear or Asana board?", "a": "Not on its own. It lists each change with the evidence and you approve the ones you want. With your tracker connected, it applies only those."},
-    {"q": "Will it tell my boss we are on track?", "a": "Only if the facts show it. If you ask for Green and the evidence says Amber, it writes Amber and tells you why in one line."},
-    {"q": "Can it estimate how long the work will take?", "a": "No. Estimates come from the people doing the work. It drafts the message asking them and marks the gap in the report."},
-    {"q": "What happens with a security bug report?", "a": "It goes to the top and is handled privately. It never repeats a leaked password or key, and tells you to replace it and hide the public post."},
-    {"q": "Does it work for building sites?", "a": "Yes. It writes daily logs from site notes and dockets and drafts requests for information. It never removes a near miss from a log that went out; it adds a dated correction."},
-    {"q": "Do I have to connect anything?", "a": "No. Paste tickets, chat threads and notes into the chat. Connecting your tracker or Slack is optional and saves copying."}
+    {
+      "q": "Will it change my Jira, Linear or Asana board?",
+      "a": "Not on its own. It lists each change with the evidence and you approve the ones you want. With your tracker connected, it applies only those."
+    },
+    {
+      "q": "Will it tell my boss we are on track?",
+      "a": "Only if the facts show it. If you ask for Green and the evidence says Amber, it writes Amber and tells you why in one line."
+    },
+    {
+      "q": "Can it estimate how long the work will take?",
+      "a": "No. Estimates come from the people doing the work. It drafts the message asking them and marks the gap in the report."
+    },
+    {
+      "q": "What happens with a security bug report?",
+      "a": "It goes to the top and is handled privately. It never repeats a leaked password or key, and tells you to replace it and hide the public post."
+    },
+    {
+      "q": "Does it work for building sites?",
+      "a": "Yes. It writes daily logs from site notes and dockets and drafts requests for information. It never removes a near miss from a log that went out; it adds a dated correction."
+    },
+    {
+      "q": "Do I have to connect anything?",
+      "a": "No. Paste tickets, chat threads and notes into the chat. Connecting your tracker or Slack is optional and saves copying."
+    }
   ],
-  "replaces": ["project-status", "bug-triage", "site-daily-log"]
+  "replaces": [
+    "project-status",
+    "bug-triage",
+    "site-daily-log"
+  ]
 }

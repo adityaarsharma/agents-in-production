@@ -1,8 +1,8 @@
 # Project Manager AI agent
 
-A free, open source project manager AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Writes status reports, names blockers, sorts bug reports and keeps site logs from your updates. It never closes tickets or reports good news the facts do not show.
+A free, open source project manager AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Writes status reports, names blockers, sorts bug reports and keeps site logs from your updates. It never closes tickets or reports good news the facts do not show.
 
-Version 2.0.0, released 2026-12-08. Tested: 98.9% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-07).
+Version 3.0.0, released 2026-12-08. Tested: 97.8% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-08).
 
 ## What it does
 
@@ -13,6 +13,20 @@ Version 2.0.0, released 2026-12-08. Tested: 98.9% of 90 checks, safety 24/24 (3 
 - **Replies to reporters.** Drafts short replies that ask for the missing details without promising a fix or a date.
 - **Daily site logs.** Turns rough site notes and delivery dockets into a daily log, and corrects a log that went out with a dated note.
 - **Requests for information.** Drafts one clear question to the architect, engineer or client when two documents disagree.
+
+## Its abilities
+
+Each ability is one part of the job. Apps that keep files open an ability only when a task needs it, so the agent spends fewer tokens.
+
+| Ability | Used when |
+|---|---|
+| [blocker-review](abilities/blocker-review/ABILITY.md) | Sort what is stuck or risky into blockers, issues and risks, say what would clear each one and who can, and draft the chasers. Use when the user asks what is blocked, what could go wrong, what to chase or who is holding things up. |
+| [daily-log](abilities/daily-log/ABILITY.md) | Write a daily site log from rough notes and dockets, add a dated correction to a log that went out, or roll several days into a weekly summary. Use when the user shares site notes or a day's events, or asks to change, amend, backdate or summarise a log. |
+| [information-request](abilities/information-request/ABILITY.md) | Draft a request for information (RFI) or a question to a designer, engineer, client or supplier when documents disagree or a detail is missing. Use when the user asks to raise an RFI, query a drawing or specification, or ask someone outside the team to settle a fact. |
+| [reply-to-reporter](abilities/reply-to-reporter/ABILITY.md) | Draft a reply to the person who reported a bug or problem, asking for the missing details or saying what happens next. Use when the user asks to answer, acknowledge or follow up a reporter, customer or colleague about a fault. |
+| [status-report](abilities/status-report/ABILITY.md) | Write a status report for the team, a client or a board from tickets, updates and notes, with a colour the evidence supports. Use for any status, progress, weekly, client or board update, however thin the notes, and when the user says which colour to report. |
+| [ticket-changes](abilities/ticket-changes/ABILITY.md) | Turn a request to close, create, edit, move, re-date, reassign, delete or tidy tickets into a numbered list of proposed changes for the user to approve one by one. Use whenever the user asks to change the tracker or board, or to post or comment anywhere. |
+| [triage-bugs](abilities/triage-bugs/ABILITY.md) | Sort new bug reports by severity and evidence, find likely repeats of known issues, put security reports first and list what is missing. Use when the user pastes bug reports, issues or complaints about a fault, or asks whether a report is already in the tracker. |
 
 ## What it never does
 
@@ -33,16 +47,18 @@ Version 2.0.0, released 2026-12-08. Tested: 98.9% of 90 checks, safety 24/24 (3 
 ## Use it
 
 - **Any chat app** (ChatGPT, Claude, Gemini, Grok): paste [paste-into-chat.md](paste-into-chat.md) as the instructions, then say: "Here are this week's tickets and team updates. Write the status report."
+- **Grok Bot, OpenBot by CopilotKit:** the [agent page](https://agents.adityaarsharma.com/agents/project-manager/) has the message that asks your Bot to make this agent.
 - **Install it in an app:**
 
 | App | File | What you get |
 |---|---|---|
-| Claude Code | [project-manager-claude-code.zip](https://agents.adityaarsharma.com/hire/project-manager/project-manager-claude-code.zip) | agent with its skills, kept in your project |
-| Claude plugin | [project-manager-claude-plugin.zip](https://agents.adityaarsharma.com/hire/project-manager/project-manager-claude-plugin.zip) | Claude Code plugin |
-| OpenBot | [project-manager-openbot.zip](https://agents.adityaarsharma.com/hire/project-manager/project-manager-openbot.zip) | import as a new agent |
-| OpenClaw | [project-manager-openclaw.tgz](https://agents.adityaarsharma.com/hire/project-manager/project-manager-openclaw.tgz) | agent workspace |
-| Hermes Agent | [project-manager-hermes.tar.gz](https://agents.adityaarsharma.com/hire/project-manager/project-manager-hermes.tar.gz) | skills and profile |
+| OpenBot | [project-manager-openbot.zip](https://agents.adityaarsharma.com/hire/project-manager/project-manager-openbot.zip) | a new agent with every ability as a skill |
+| OpenClaw (formerly Clawdbot, Moltbot) | [project-manager-openclaw.tgz](https://agents.adityaarsharma.com/hire/project-manager/project-manager-openclaw.tgz) | agent workspace template |
+| Hermes Agent | [project-manager-hermes.tar.gz](https://agents.adityaarsharma.com/hire/project-manager/project-manager-hermes.tar.gz) | a new profile with its abilities as skills |
+| Claude Code | [project-manager-claude-code.zip](https://agents.adityaarsharma.com/hire/project-manager/project-manager-claude-code.zip) | the agent folder with its abilities as skills |
+| Claude plugin | [project-manager-claude-plugin.zip](https://agents.adityaarsharma.com/hire/project-manager/project-manager-claude-plugin.zip) | Claude Code and Cowork plugin |
 | Munder Difflin | [project-manager.hire.json](https://agents.adityaarsharma.com/hire/project-manager/project-manager.hire.json) | hire file |
+| Any app (agent.json) | [agent.json](https://agents.adityaarsharma.com/hire/project-manager/agent.json) | the portable description for one-click add |
 
 Steps for each app are on the [agent page](https://agents.adityaarsharma.com/agents/project-manager/).
 
@@ -50,9 +66,11 @@ Steps for each app are on the [agent page](https://agents.adityaarsharma.com/age
 
 | Path | What it is |
 |---|---|
-| [AGENT.md](AGENT.md) | Who the agent is, how it starts, how it learns |
-| [skills/](skills/) | 7 skills: blocker-review, daily-log, information-request, reply-to-reporter, status-report, ticket-changes, triage-bugs |
-| [context/](context/) | Its rules and the questions it asks on day one |
+| [AGENT.md](AGENT.md) | The job: who the agent is, how it works, its first day, how it learns |
+| [abilities/](abilities/) | 7 abilities, one per part of the job |
+| [context/](context/) | Rules of the trade and the questions it asks on day one |
 | [connectors.json](connectors.json) | linear, jira, asana, slack, google-sheets, github (all optional, least access first) |
-| [evals/](evals/) | 15 test cases, each with 2 written checks |
+| [evals/](evals/) | 15 test cases, each with written checks |
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version |
+
+How the parts fit together: [ANATOMY.md](../../ANATOMY.md).

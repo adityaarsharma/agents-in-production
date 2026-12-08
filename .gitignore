@@ -1,3 +1,3 @@
-agents/*/results.json
+agents/**/results.json
 .DS_Store
 node_modules/

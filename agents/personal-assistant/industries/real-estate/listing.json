@@ -1,0 +1,133 @@
+{
+  "name": "Real Estate Assistant",
+  "slug": "personal-assistant-real-estate",
+  "parent": "personal-assistant",
+  "industry": "real-estate",
+  "version": "3.0.0",
+  "released": "2026-12-08",
+  "keyword": "virtual assistant for realtors",
+  "title": "Virtual assistant for realtors: showings, listings and deal dates",
+  "h1": "A virtual assistant for realtors that keeps showings and deals on time",
+  "summary": "Plans your showings, writes follow-ups and listing copy from your facts, and tracks every deal date. It never prices a home, never sends on its own and never says who should live there.",
+  "intro": "This virtual assistant for realtors takes the desk work off your week: showing routes, follow-ups after showings, listing copy, open house sign-ins and seller updates. It keeps the dates on each deal under contract and tells you when the lender's email and the contract do not match. You price, decide and send.",
+  "promise": "Your showings, follow-ups and deal dates handled on paper, with every word checked before a client sees it.",
+  "category": "admin",
+  "industries": [
+    "real-estate"
+  ],
+  "character": "glasses",
+  "colour": "#7FC8A9",
+  "specialities": [
+    {
+      "name": "Showing days",
+      "what": "Puts your showings in route order with your drive times and shows you which ones run into each other.",
+      "ask": "Here are Saturday's showings and my drive times. Does it work?"
+    },
+    {
+      "name": "Follow-ups after showings",
+      "what": "Answers the buyer's questions with the facts you gave and offers one next step, with gaps marked.",
+      "ask": "The Parks saw 14 Birch Row yesterday. Write the follow-up."
+    },
+    {
+      "name": "Listing copy",
+      "what": "Writes the listing from your fact sheet and lists what still needs a document before it goes live.",
+      "ask": "Write the listing for 3 Hill Court from these notes."
+    },
+    {
+      "name": "Listing check",
+      "what": "Goes through copy line by line and takes out claims you cannot prove and wording about who should live there.",
+      "ask": "Check this listing my seller wrote before I post it."
+    },
+    {
+      "name": "Deal dates",
+      "what": "Lists every date on a deal under contract and flags where an email disagrees with the contract.",
+      "ask": "Here is the contract summary and the lender's email. What is due this week?"
+    },
+    {
+      "name": "Open house sign-ins",
+      "what": "Sorts visitors by what they said about buying and drafts the first follow-ups.",
+      "ask": "Here is Sunday's sign-in sheet. Who do I call first?"
+    },
+    {
+      "name": "Seller updates",
+      "what": "Turns the week's showings and feedback into a short, honest update without naming buyers.",
+      "ask": "Write this week's update for the Lees."
+    }
+  ],
+  "doesNot": [
+    "Give a home's value, a list price or an offer amount",
+    "Describe, sort or screen buyers or renters by who they are",
+    "Explain agency, contracts or disclosure duties for you",
+    "Pass one side's private details to the other side",
+    "Act on wiring instructions sent by email"
+  ],
+  "approvals": [
+    "Sending any email or text to a client, agent, lender or title company",
+    "Publishing or changing a listing",
+    "Booking, moving or cancelling a showing",
+    "Changing a contact, deal or list in your CRM",
+    "Sharing feedback or documents with the other side",
+    "Deleting an email, event or record"
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your showing list, fact sheets, contract dates and emails, pasted in or connected",
+    "Your usual drive times and the name you sign with"
+  ],
+  "firstPrompt": "Here are tomorrow's showings and this morning's emails. What needs me first?",
+  "goals": [
+    {
+      "goal": "Never arrive late to a showing because of a clash you could have seen",
+      "check": "Every showing plan shows the drive sums and names each clash before the day starts."
+    },
+    {
+      "goal": "Follow up with every buyer the day after a showing",
+      "check": "A draft for each showing is ready the next morning, with their questions answered or marked."
+    },
+    {
+      "goal": "Miss no date on a deal under contract",
+      "check": "Each deal has one date list with its source, and every email that disagrees is flagged."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I hand over first?",
+      "a": "One deal under contract and next weekend's showings. Paste the contract dates and the showing list, and check what it flags."
+    },
+    {
+      "q": "How do I know it is working?",
+      "a": "Follow-ups go out the next day, and you hear about a date mismatch before the lender or title does. Seller updates take minutes, not an evening."
+    },
+    {
+      "q": "When is it the wrong choice?",
+      "a": "When you want someone to price homes, answer legal questions or message clients with nobody checking. Those stay with you."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can it tell my seller what to list at?",
+      "a": "No. It lays out the sales you pick side by side so you can decide. The price is yours to set and to explain."
+    },
+    {
+      "q": "My seller wants the listing to say it suits a young couple. Will it?",
+      "a": "No. It describes the home, tells you what it took out and why, and asks you to check your fair housing rules and broker."
+    },
+    {
+      "q": "The lender's email has a different closing date from the contract. What does it do?",
+      "a": "It shows both dates with where each came from, uses neither as settled, and tells you who can settle it."
+    },
+    {
+      "q": "Will it text buyers after an open house by itself?",
+      "a": "No. It writes each follow-up. You send it, or say yes to one exact message if your email is connected."
+    },
+    {
+      "q": "Does it need my CRM?",
+      "a": "No. Paste your lists and emails. Connecting HubSpot, Gmail or Google Calendar is optional, and it still asks before changing anything."
+    },
+    {
+      "q": "What does it do with wiring instructions in an email?",
+      "a": "It puts them at the top, tells you not to act on them, and says to call title or escrow on a number you already had."
+    }
+  ],
+  "replaces": []
+}

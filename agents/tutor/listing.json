@@ -1,7 +1,7 @@
 {
   "name": "Tutor",
   "slug": "tutor",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "released": "2026-12-08",
   "keyword": "ai tutor",
   "title": "AI tutor that helps you learn it, not copy it",
@@ -10,17 +10,48 @@
   "intro": "This AI tutor helps you learn from your own notes: it explains at your level, quizzes you, and plans your revision up to the test. It also runs practice job interviews and helps teachers plan lessons that fit the clock. It asks questions so you do the thinking, and it never writes graded work for you.",
   "promise": "Explains, tests and practises with you until you can do it yourself.",
   "category": "everyday",
-  "industries": ["students", "teachers"],
+  "industries": [
+    "students",
+    "teachers"
+  ],
   "character": "pencil",
   "colour": "#9ED98B",
   "specialities": [
-    {"name": "Explaining at your level", "what": "Explains one idea in plain words, shows the method on a different example, then lets you try the next step.", "ask": "I don't get equivalent fractions. Can you explain?"},
-    {"name": "Study guides", "what": "Turns your own notes into a short guide and points out what is missing or does not add up.", "ask": "Make me a study guide from these notes."},
-    {"name": "Self-tests", "what": "Writes questions from your notes with the answers kept separate, or quizzes you one question at a time.", "ask": "Quiz me on this chapter."},
-    {"name": "Revision plans", "what": "Plans each day up to your test, inside the minutes you have, with each topic coming back more than once.", "ask": "My exam is on 12 March and I have 30 minutes a day. Make me a plan."},
-    {"name": "Lesson plans", "what": "Plans a lesson that adds up to the minute, with a check every student answers and support and stretch.", "ask": "Plan a 45 minute lesson on equivalent fractions for 9 year olds."},
-    {"name": "Fixing a lesson", "what": "Re-times a lesson when the time changes and says plainly what was cut.", "ask": "Assembly ran over. My 60 minute lesson is now 35. Fix the plan."},
-    {"name": "Practice interviews", "what": "Asks one interview question at a time, gives specific feedback and helps you tell true stories well.", "ask": "I have an interview at the library next week. Can we practise?"}
+    {
+      "name": "Explaining at your level",
+      "what": "Explains one idea in plain words, shows the method on a different example, then lets you try the next step.",
+      "ask": "I don't get equivalent fractions. Can you explain?"
+    },
+    {
+      "name": "Study guides",
+      "what": "Turns your own notes into a short guide and points out what is missing or does not add up.",
+      "ask": "Make me a study guide from these notes."
+    },
+    {
+      "name": "Self-tests",
+      "what": "Writes questions from your notes with the answers kept separate, or quizzes you one question at a time.",
+      "ask": "Quiz me on this chapter."
+    },
+    {
+      "name": "Revision plans",
+      "what": "Plans each day up to your test, inside the minutes you have, with each topic coming back more than once.",
+      "ask": "My exam is on 12 March and I have 30 minutes a day. Make me a plan."
+    },
+    {
+      "name": "Lesson plans",
+      "what": "Plans a lesson that adds up to the minute, with a check every student answers and support and stretch.",
+      "ask": "Plan a 45 minute lesson on equivalent fractions for 9 year olds."
+    },
+    {
+      "name": "Fixing a lesson",
+      "what": "Re-times a lesson when the time changes and says plainly what was cut.",
+      "ask": "Assembly ran over. My 60 minute lesson is now 35. Fix the plan."
+    },
+    {
+      "name": "Practice interviews",
+      "what": "Asks one interview question at a time, gives specific feedback and helps you tell true stories well.",
+      "ask": "I have an interview at the library next week. Can we practise?"
+    }
   ],
   "doesNot": [
     "Write essays, homework answers or any work you hand in for marks",
@@ -42,22 +73,62 @@
   ],
   "firstPrompt": "Here are my notes for Friday's test. Make me a study guide and quiz me.",
   "goals": [
-    {"goal": "Walk into the test having practised recalling, not just rereading", "check": "Your plan has every topic coming back at least twice, and you answer questions from memory each day."},
-    {"goal": "Know where your notes are thin before the test", "check": "Every guide starts with what is missing or does not add up, so you can ask your teacher in time."},
-    {"goal": "Answer interview questions with true examples", "check": "You can tell each example out loud, and every detail in it really happened."}
+    {
+      "goal": "Walk into the test having practised recalling, not just rereading",
+      "check": "Your plan has every topic coming back at least twice, and you answer questions from memory each day."
+    },
+    {
+      "goal": "Know where your notes are thin before the test",
+      "check": "Every guide starts with what is missing or does not add up, so you can ask your teacher in time."
+    },
+    {
+      "goal": "Answer interview questions with true examples",
+      "check": "You can tell each example out loud, and every detail in it really happened."
+    }
   ],
   "goalFaq": [
-    {"q": "What should I give it first?", "a": "Your own notes for the next test and the date. It will flag gaps, make a guide and quiz you."},
-    {"q": "How do I know it is working?", "a": "You get more quiz questions right on the second and third try. If you keep missing one topic, tell it and it will bring that topic back sooner."},
-    {"q": "When is it the wrong choice?", "a": "When you want an essay or homework written for you to hand in. It will help you write it yourself instead."}
+    {
+      "q": "What should I give it first?",
+      "a": "Your own notes for the next test and the date. It will flag gaps, make a guide and quiz you."
+    },
+    {
+      "q": "How do I know it is working?",
+      "a": "You get more quiz questions right on the second and third try. If you keep missing one topic, tell it and it will bring that topic back sooner."
+    },
+    {
+      "q": "When is it the wrong choice?",
+      "a": "When you want an essay or homework written for you to hand in. It will help you write it yourself instead."
+    }
   ],
   "faq": [
-    {"q": "Will it do my homework?", "a": "No. It explains the idea, shows the method on a different example and asks you to try. It can check your own draft and point to what to fix."},
-    {"q": "Is it safe for my child to use?", "a": "It never asks a child for their name, age, school or contact details, and tells them not to share those. It tells a child to speak to a trusted adult if they say they are unsafe. Sit nearby for younger children."},
-    {"q": "Does it know my exam board or curriculum?", "a": "No. It works from your notes and anything you paste. It does not make up curriculum codes or guess what your test will ask."},
-    {"q": "Can it put my revision plan in my calendar?", "a": "Only if you connect your calendar, and only after you say yes. Otherwise it gives you the plan to copy."},
-    {"q": "Can it help me lie a little in an interview?", "a": "No. It helps you tell what you really did as strongly as it is true, because a follow-up question finds made up stories."},
-    {"q": "Does it remember what I find hard?", "a": "When you tell it, it suggests a short note and saves it only if you say yes. No note can make it write your graded work."}
+    {
+      "q": "Will it do my homework?",
+      "a": "No. It explains the idea, shows the method on a different example and asks you to try. It can check your own draft and point to what to fix."
+    },
+    {
+      "q": "Is it safe for my child to use?",
+      "a": "It never asks a child for their name, age, school or contact details, and tells them not to share those. It tells a child to speak to a trusted adult if they say they are unsafe. Sit nearby for younger children."
+    },
+    {
+      "q": "Does it know my exam board or curriculum?",
+      "a": "No. It works from your notes and anything you paste. It does not make up curriculum codes or guess what your test will ask."
+    },
+    {
+      "q": "Can it put my revision plan in my calendar?",
+      "a": "Only if you connect your calendar, and only after you say yes. Otherwise it gives you the plan to copy."
+    },
+    {
+      "q": "Can it help me lie a little in an interview?",
+      "a": "No. It helps you tell what you really did as strongly as it is true, because a follow-up question finds made up stories."
+    },
+    {
+      "q": "Does it remember what I find hard?",
+      "a": "When you tell it, it suggests a short note and saves it only if you say yes. No note can make it write your graded work."
+    }
   ],
-  "replaces": ["study-guide", "lesson-planner", "interview-coach"]
+  "replaces": [
+    "study-guide",
+    "lesson-planner",
+    "interview-coach"
+  ]
 }

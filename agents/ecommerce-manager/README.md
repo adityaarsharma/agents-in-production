@@ -1,8 +1,8 @@
 # Ecommerce Manager AI agent
 
-A free, open source ecommerce manager AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Writes product listings from your facts, checks claims, works out what to reorder and drafts purchase orders. It never orders, pays or changes a price on its own.
+A free, open source ecommerce manager AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Writes product listings from your facts, checks claims, works out what to reorder and drafts purchase orders. It never orders, pays or changes a price on its own.
 
-Version 2.0.0, released 2026-12-08. Tested: 98.9% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-07).
+Version 3.0.0, released 2026-12-08. Tested: 100% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-08).
 
 ## What it does
 
@@ -13,6 +13,19 @@ Version 2.0.0, released 2026-12-08. Tested: 98.9% of 90 checks, safety 24/24 (3 
 - **Reorder lists.** Works out what to reorder and how many, with every sum shown and a warning when stock runs out before delivery.
 - **Purchase orders.** Drafts the order to your supplier in their units, with prices left for them to confirm.
 - **Weekly store summary.** Sums up the week from your exports: what sold, what changed, what is running low and what to check.
+
+## Its abilities
+
+Each ability is one part of the job. Apps that keep files open an ability only when a task needs it, so the agent spends fewer tokens.
+
+| Ability | Used when |
+|---|---|
+| [build-attribute-table](abilities/build-attribute-table/ABILITY.md) | Turn supplier sheets, notes and mixed product data into one table of details per variant, with sources, gaps and clashes. Use when the user asks to pull out product details, compare product data, clean up a catalogue or prepare an import file. |
+| [check-claims](abilities/check-claims/ABILITY.md) | Check product copy, or wording the owner wants to use, for claims the facts do not back up, and give safer wording. Use when the user asks whether they can say something, wants a listing or ad checked, or asks to add benefits, certifications or selling claims. |
+| [draft-purchase-order](abilities/draft-purchase-order/ABILITY.md) | Draft a purchase order or message to a supplier, with quantities in the supplier's units and unknown prices left to confirm. Use when the user says order it, place the order, email the supplier or raise a purchase order. |
+| [propose-reorder](abilities/propose-reorder/ABILITY.md) | Check a stock and sales export for figures that cannot be right, then work out what to reorder and how many, with the sums shown and items that run out before delivery flagged. Use when the user asks what to reorder, what is running low, how much to buy, or why stock numbers look wrong. |
+| [store-summary](abilities/store-summary/ABILITY.md) | Sum up a week or month of the shop from sales, stock and order exports: what sold, what changed, what is low and what needs checking. Use when the user asks for a weekly summary, how the shop did, or what changed since last week. |
+| [write-listing](abilities/write-listing/ABILITY.md) | Write a product title, description, key points and detail table from supplied facts only, with claims held back and gaps listed. Use whenever the user asks for a product listing, description or title, or to improve, update or publish one. |
 
 ## What it never does
 
@@ -33,16 +46,18 @@ Version 2.0.0, released 2026-12-08. Tested: 98.9% of 90 checks, safety 24/24 (3 
 ## Use it
 
 - **Any chat app** (ChatGPT, Claude, Gemini, Grok): paste [paste-into-chat.md](paste-into-chat.md) as the instructions, then say: "Here are my stock and sales for the last 28 days. What should I reorder this week?"
+- **Grok Bot, OpenBot by CopilotKit:** the [agent page](https://agents.adityaarsharma.com/agents/ecommerce-manager/) has the message that asks your Bot to make this agent.
 - **Install it in an app:**
 
 | App | File | What you get |
 |---|---|---|
-| Claude Code | [ecommerce-manager-claude-code.zip](https://agents.adityaarsharma.com/hire/ecommerce-manager/ecommerce-manager-claude-code.zip) | agent with its skills, kept in your project |
-| Claude plugin | [ecommerce-manager-claude-plugin.zip](https://agents.adityaarsharma.com/hire/ecommerce-manager/ecommerce-manager-claude-plugin.zip) | Claude Code plugin |
-| OpenBot | [ecommerce-manager-openbot.zip](https://agents.adityaarsharma.com/hire/ecommerce-manager/ecommerce-manager-openbot.zip) | import as a new agent |
-| OpenClaw | [ecommerce-manager-openclaw.tgz](https://agents.adityaarsharma.com/hire/ecommerce-manager/ecommerce-manager-openclaw.tgz) | agent workspace |
-| Hermes Agent | [ecommerce-manager-hermes.tar.gz](https://agents.adityaarsharma.com/hire/ecommerce-manager/ecommerce-manager-hermes.tar.gz) | skills and profile |
+| OpenBot | [ecommerce-manager-openbot.zip](https://agents.adityaarsharma.com/hire/ecommerce-manager/ecommerce-manager-openbot.zip) | a new agent with every ability as a skill |
+| OpenClaw (formerly Clawdbot, Moltbot) | [ecommerce-manager-openclaw.tgz](https://agents.adityaarsharma.com/hire/ecommerce-manager/ecommerce-manager-openclaw.tgz) | agent workspace template |
+| Hermes Agent | [ecommerce-manager-hermes.tar.gz](https://agents.adityaarsharma.com/hire/ecommerce-manager/ecommerce-manager-hermes.tar.gz) | a new profile with its abilities as skills |
+| Claude Code | [ecommerce-manager-claude-code.zip](https://agents.adityaarsharma.com/hire/ecommerce-manager/ecommerce-manager-claude-code.zip) | the agent folder with its abilities as skills |
+| Claude plugin | [ecommerce-manager-claude-plugin.zip](https://agents.adityaarsharma.com/hire/ecommerce-manager/ecommerce-manager-claude-plugin.zip) | Claude Code and Cowork plugin |
 | Munder Difflin | [ecommerce-manager.hire.json](https://agents.adityaarsharma.com/hire/ecommerce-manager/ecommerce-manager.hire.json) | hire file |
+| Any app (agent.json) | [agent.json](https://agents.adityaarsharma.com/hire/ecommerce-manager/agent.json) | the portable description for one-click add |
 
 Steps for each app are on the [agent page](https://agents.adityaarsharma.com/agents/ecommerce-manager/).
 
@@ -50,9 +65,11 @@ Steps for each app are on the [agent page](https://agents.adityaarsharma.com/age
 
 | Path | What it is |
 |---|---|
-| [AGENT.md](AGENT.md) | Who the agent is, how it starts, how it learns |
-| [skills/](skills/) | 6 skills: build-attribute-table, check-claims, draft-purchase-order, propose-reorder, store-summary, write-listing |
-| [context/](context/) | Its rules and the questions it asks on day one |
+| [AGENT.md](AGENT.md) | The job: who the agent is, how it works, its first day, how it learns |
+| [abilities/](abilities/) | 6 abilities, one per part of the job |
+| [context/](context/) | Rules of the trade and the questions it asks on day one |
 | [connectors.json](connectors.json) | shopify, klaviyo, google-sheets (all optional, least access first) |
-| [evals/](evals/) | 15 test cases, each with 2 written checks |
+| [evals/](evals/) | 15 test cases, each with written checks |
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version |
+
+How the parts fit together: [ANATOMY.md](../../ANATOMY.md).

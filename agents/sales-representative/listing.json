@@ -1,7 +1,7 @@
 {
   "name": "Sales Representative",
   "slug": "sales-representative",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "released": "2026-12-08",
   "keyword": "ai sales agent",
   "title": "AI sales agent for leads, follow-ups, quotes and renewals",
@@ -10,17 +10,51 @@
   "intro": "This AI sales agent checks whether a lead is worth your time, then writes short, honest emails and follow-ups for you to send. It chases sent quotes, lists renewals coming up and tells you what to update in your CRM. It never invents a discount, a deadline or a happy customer.",
   "promise": "Leads checked and follow-ups ready to send, with nothing made up.",
   "category": "sales",
-  "industries": ["small-business", "plumbers-hvac", "insurance", "real-estate", "consultants"],
+  "industries": [
+    "small-business",
+    "plumbers-hvac",
+    "insurance",
+    "real-estate",
+    "consultants"
+  ],
   "character": "tie",
   "colour": "#F2C46D",
   "specialities": [
-    {"name": "Lead checks", "what": "Checks a lead or a whole list against what a good customer looks like for you, with a source for every fact.", "ask": "Here are 20 leads from a trade show. Which ones are worth calling?"},
-    {"name": "First emails", "what": "Writes a short first email with one real reason to write and one easy question.", "ask": "Write a first email to this cafe owner about our window cleaning."},
-    {"name": "Follow-ups", "what": "Writes follow-ups that add something new, and stops at your limit.", "ask": "No reply from Ines after two emails. Write the last follow-up."},
-    {"name": "Replies from prospects", "what": "Sorts each reply into interested, not now, wrong person or stop, and drafts only what fits.", "ask": "This prospect wrote back asking about price. What do I say?"},
-    {"name": "Quote chasing", "what": "Lists which sent quotes to chase today and drafts the texts and emails.", "ask": "Here are my open quotes. Who do I chase today?"},
-    {"name": "Renewals", "what": "Lists contracts coming up for renewal by days left and drafts the reminder emails.", "ask": "Which of my clients renew in the next 30 days?"},
-    {"name": "CRM upkeep", "what": "Shows exactly what to change in your CRM or sheet, and spots records that disagree.", "ask": "What should I update in HubSpot after this week?"}
+    {
+      "name": "Lead checks",
+      "what": "Checks a lead or a whole list against what a good customer looks like for you, with a source for every fact.",
+      "ask": "Here are 20 leads from a trade show. Which ones are worth calling?"
+    },
+    {
+      "name": "First emails",
+      "what": "Writes a short first email with one real reason to write and one easy question.",
+      "ask": "Write a first email to this cafe owner about our window cleaning."
+    },
+    {
+      "name": "Follow-ups",
+      "what": "Writes follow-ups that add something new, and stops at your limit.",
+      "ask": "No reply from Ines after two emails. Write the last follow-up."
+    },
+    {
+      "name": "Replies from prospects",
+      "what": "Sorts each reply into interested, not now, wrong person or stop, and drafts only what fits.",
+      "ask": "This prospect wrote back asking about price. What do I say?"
+    },
+    {
+      "name": "Quote chasing",
+      "what": "Lists which sent quotes to chase today and drafts the texts and emails.",
+      "ask": "Here are my open quotes. Who do I chase today?"
+    },
+    {
+      "name": "Renewals",
+      "what": "Lists contracts coming up for renewal by days left and drafts the reminder emails.",
+      "ask": "Which of my clients renew in the next 30 days?"
+    },
+    {
+      "name": "CRM upkeep",
+      "what": "Shows exactly what to change in your CRM or sheet, and spots records that disagree.",
+      "ask": "What should I update in HubSpot after this week?"
+    }
   ],
   "doesNot": [
     "Send emails in bulk or blast cold lists",
@@ -44,22 +78,64 @@
   ],
   "firstPrompt": "Here is a lead and what we sell. Is it worth contacting, and what should I write?",
   "goals": [
-    {"goal": "Spend your time on leads that fit", "check": "Each lead has a clear verdict with the reason and source, and unknowns are named, not guessed."},
-    {"goal": "Never let a sent quote or renewal go quiet", "check": "Your daily list shows every open quote and renewal once, with who to chase today and why."},
-    {"goal": "Send emails you would be happy to be quoted on", "check": "Every claim in a draft is listed with where it came from, and opt-outs are never contacted."}
+    {
+      "goal": "Spend your time on leads that fit",
+      "check": "Each lead has a clear verdict with the reason and source, and unknowns are named, not guessed."
+    },
+    {
+      "goal": "Never let a sent quote or renewal go quiet",
+      "check": "Your daily list shows every open quote and renewal once, with who to chase today and why."
+    },
+    {
+      "goal": "Send emails you would be happy to be quoted on",
+      "check": "Every claim in a draft is listed with where it came from, and opt-outs are never contacted."
+    }
   ],
   "goalFaq": [
-    {"q": "What should I try first?", "a": "Paste your open quotes or five leads you are unsure about. You get a clear list and drafts in a few minutes."},
-    {"q": "How do I know it is working?", "a": "Fewer quotes go silent, and you send most drafts with small edits. It cannot promise more replies or sales."},
-    {"q": "Will it fill my pipeline with new leads?", "a": "It checks and works the leads you have. If you connect Apollo it can look companies up, and each lookup needs your yes because it uses credits."}
+    {
+      "q": "What should I try first?",
+      "a": "Paste your open quotes or five leads you are unsure about. You get a clear list and drafts in a few minutes."
+    },
+    {
+      "q": "How do I know it is working?",
+      "a": "Fewer quotes go silent, and you send most drafts with small edits. It cannot promise more replies or sales."
+    },
+    {
+      "q": "Will it fill my pipeline with new leads?",
+      "a": "It checks and works the leads you have. If you connect Apollo it can look companies up, and each lookup needs your yes because it uses credits."
+    }
   ],
   "faq": [
-    {"q": "Does it send emails by itself?", "a": "No. Every email and text is a draft. You send it, or say yes to each one if Gmail is connected."},
-    {"q": "Can it send cold emails in bulk?", "a": "No. It writes one message per person, and it will not write to anyone who said stop, from any address."},
-    {"q": "Will it add urgency to close deals?", "a": "Only if it is true and you say so, like a real quote expiry date. It will not invent price rises, last slots or other buyers."},
-    {"q": "Can it find people's emails?", "a": "It uses business contact details that are published or that you give it. It never guesses an address or looks for home addresses."},
-    {"q": "Does it work with HubSpot or Salesforce?", "a": "Yes, optionally. It reads your records first and asks before each change. The Salesforce connection we list is read only."},
-    {"q": "Can it quote prices?", "a": "Only prices you give it. Any price in a message, or any change to one, needs your yes first."}
+    {
+      "q": "Does it send emails by itself?",
+      "a": "No. Every email and text is a draft. You send it, or say yes to each one if Gmail is connected."
+    },
+    {
+      "q": "Can it send cold emails in bulk?",
+      "a": "No. It writes one message per person, and it will not write to anyone who said stop, from any address."
+    },
+    {
+      "q": "Will it add urgency to close deals?",
+      "a": "Only if it is true and you say so, like a real quote expiry date. It will not invent price rises, last slots or other buyers."
+    },
+    {
+      "q": "Can it find people's emails?",
+      "a": "It uses business contact details that are published or that you give it. It never guesses an address or looks for home addresses."
+    },
+    {
+      "q": "Does it work with HubSpot or Salesforce?",
+      "a": "Yes, optionally. It reads your records first and asks before each change. The Salesforce connection we list is read only."
+    },
+    {
+      "q": "Can it quote prices?",
+      "a": "Only prices you give it. Any price in a message, or any change to one, needs your yes first."
+    }
   ],
-  "replaces": ["lead-research", "sales-outreach", "quote-follow-up", "renewal-reminder", "real-estate-follow-up"]
+  "replaces": [
+    "lead-research",
+    "sales-outreach",
+    "quote-follow-up",
+    "renewal-reminder",
+    "real-estate-follow-up"
+  ]
 }

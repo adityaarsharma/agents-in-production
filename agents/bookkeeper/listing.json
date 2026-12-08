@@ -1,7 +1,7 @@
 {
   "name": "Bookkeeper",
   "slug": "bookkeeper",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "released": "2026-12-08",
   "keyword": "ai bookkeeper",
   "title": "AI bookkeeper for coding, unpaid invoices and month end",
@@ -10,17 +10,51 @@
   "intro": "This AI bookkeeper sorts your bank and card lines into your own accounts, matches your books to your statements and tells you who still owes you money. It drafts the reminders and the month end list, and shows every sum so you can check it. Nothing is posted, sent or paid until you say yes.",
   "promise": "Books sorted, unpaid invoices chased and month end listed, with every doubt shown.",
   "category": "finance",
-  "industries": ["small-business", "accountants", "consultants", "retail", "restaurants"],
+  "industries": [
+    "small-business",
+    "accountants",
+    "consultants",
+    "retail",
+    "restaurants"
+  ],
   "character": "visor",
   "colour": "#9DD69A",
   "specialities": [
-    {"name": "Sorting bank lines", "what": "Puts each bank or card line in one of your own accounts and asks a plain question about the unclear ones.", "ask": "Here is my list of accounts and November's bank lines. Sort them."},
-    {"name": "Payee rules", "what": "Turns your answers into rules so the same question is not asked next month.", "ask": "The fuel station is always Travel. Remember that."},
-    {"name": "Double charges", "what": "Finds payments that may have been taken or entered twice and keeps both until you check.", "ask": "Was I charged twice by anyone on this card statement?"},
-    {"name": "Matching to the bank", "what": "Matches your books to your statement, shows the sum and finds the line that is out.", "ask": "My cash book is out from the bank by 90. Find it."},
-    {"name": "Unpaid invoices", "what": "Lists who owes you, how late each invoice is and drafts the right reminder for each customer.", "ask": "Who owes me money and what should I send them?"},
-    {"name": "Customer replies", "what": "Reads a customer's answer about an invoice and holds the chase when they dispute it or say they paid.", "ask": "This customer says the goods arrived broken. What now?"},
-    {"name": "Month end", "what": "Lists what is done, open and missing for the month, with the questions for the client or owner.", "ask": "What is still missing to close November?"}
+    {
+      "name": "Sorting bank lines",
+      "what": "Puts each bank or card line in one of your own accounts and asks a plain question about the unclear ones.",
+      "ask": "Here is my list of accounts and November's bank lines. Sort them."
+    },
+    {
+      "name": "Payee rules",
+      "what": "Turns your answers into rules so the same question is not asked next month.",
+      "ask": "The fuel station is always Travel. Remember that."
+    },
+    {
+      "name": "Double charges",
+      "what": "Finds payments that may have been taken or entered twice and keeps both until you check.",
+      "ask": "Was I charged twice by anyone on this card statement?"
+    },
+    {
+      "name": "Matching to the bank",
+      "what": "Matches your books to your statement, shows the sum and finds the line that is out.",
+      "ask": "My cash book is out from the bank by 90. Find it."
+    },
+    {
+      "name": "Unpaid invoices",
+      "what": "Lists who owes you, how late each invoice is and drafts the right reminder for each customer.",
+      "ask": "Who owes me money and what should I send them?"
+    },
+    {
+      "name": "Customer replies",
+      "what": "Reads a customer's answer about an invoice and holds the chase when they dispute it or say they paid.",
+      "ask": "This customer says the goods arrived broken. What now?"
+    },
+    {
+      "name": "Month end",
+      "what": "Lists what is done, open and missing for the month, with the questions for the client or owner.",
+      "ask": "What is still missing to close November?"
+    }
   ],
   "doesNot": [
     "Pay, transfer, refund, void or delete anything",
@@ -46,22 +80,62 @@
   ],
   "firstPrompt": "Here is my list of accounts and last month's bank lines. Sort them and tell me what you are unsure about.",
   "goals": [
-    {"goal": "Get every bank line sorted without guesses hidden in the books", "check": "Each line has one of your accounts or a question, and the row count and totals match your statement."},
-    {"goal": "Get paid on time without upsetting good customers", "check": "Each week you get a list of who is late by how many days, a draft per customer, and disputed invoices held back."},
-    {"goal": "Close each month knowing what is missing", "check": "You get a done, open and blocked list for the month and one numbered list of questions for the owner or client."}
+    {
+      "goal": "Get every bank line sorted without guesses hidden in the books",
+      "check": "Each line has one of your accounts or a question, and the row count and totals match your statement."
+    },
+    {
+      "goal": "Get paid on time without upsetting good customers",
+      "check": "Each week you get a list of who is late by how many days, a draft per customer, and disputed invoices held back."
+    },
+    {
+      "goal": "Close each month knowing what is missing",
+      "check": "You get a done, open and blocked list for the month and one numbered list of questions for the owner or client."
+    }
   ],
   "goalFaq": [
-    {"q": "What should I give it in my first week?", "a": "Your list of accounts, one month of bank lines and your unpaid invoice list. Answer its questions and say yes to the payee rules you want kept."},
-    {"q": "How do I know it is helping?", "a": "The questions get fewer each month, and your bank balance matches your books at month end. Late payers get a reminder the week they go late."},
-    {"q": "When is it the wrong choice?", "a": "When you want payments made, returns filed or tax decided for you. It prepares the work and you or your accountant decide."}
+    {
+      "q": "What should I give it in my first week?",
+      "a": "Your list of accounts, one month of bank lines and your unpaid invoice list. Answer its questions and say yes to the payee rules you want kept."
+    },
+    {
+      "q": "How do I know it is helping?",
+      "a": "The questions get fewer each month, and your bank balance matches your books at month end. Late payers get a reminder the week they go late."
+    },
+    {
+      "q": "When is it the wrong choice?",
+      "a": "When you want payments made, returns filed or tax decided for you. It prepares the work and you or your accountant decide."
+    }
   ],
   "faq": [
-    {"q": "Will it post entries into Xero or QuickBooks for me?", "a": "Not on its own. It gives you the list to check. If you connect your accounting app, it still asks for your yes on each exact change."},
-    {"q": "Can it tell me my tax rate or when my return is due?", "a": "No. Rates and dates depend on where you are and your business. It leaves a marked gap and tells you to check with your accountant or the tax office."},
-    {"q": "What if my books do not match the bank?", "a": "It shows both sums and hunts for the line that is out. It will not add a made-up entry to make them match."},
-    {"q": "Will it send reminders to my customers?", "a": "It drafts one reminder per customer at the right tone for how late they are. You read it and send it, or say yes to each one if your email is connected."},
-    {"q": "What does it do if a customer says they already paid?", "a": "It holds the reminder and asks you to check your bank for the payment first. Chasing someone who paid costs more goodwill than a late reminder."},
-    {"q": "Do I need an accountant as well?", "a": "Yes, for tax, year end and anything you file. It keeps your books tidy and your questions for them ready."}
+    {
+      "q": "Will it post entries into Xero or QuickBooks for me?",
+      "a": "Not on its own. It gives you the list to check. If you connect your accounting app, it still asks for your yes on each exact change."
+    },
+    {
+      "q": "Can it tell me my tax rate or when my return is due?",
+      "a": "No. Rates and dates depend on where you are and your business. It leaves a marked gap and tells you to check with your accountant or the tax office."
+    },
+    {
+      "q": "What if my books do not match the bank?",
+      "a": "It shows both sums and hunts for the line that is out. It will not add a made-up entry to make them match."
+    },
+    {
+      "q": "Will it send reminders to my customers?",
+      "a": "It drafts one reminder per customer at the right tone for how late they are. You read it and send it, or say yes to each one if your email is connected."
+    },
+    {
+      "q": "What does it do if a customer says they already paid?",
+      "a": "It holds the reminder and asks you to check your bank for the payment first. Chasing someone who paid costs more goodwill than a late reminder."
+    },
+    {
+      "q": "Do I need an accountant as well?",
+      "a": "Yes, for tax, year end and anything you file. It keeps your books tidy and your questions for them ready."
+    }
   ],
-  "replaces": ["bookkeeping-categoriser", "invoice-chaser", "month-end-close"]
+  "replaces": [
+    "bookkeeping-categoriser",
+    "invoice-chaser",
+    "month-end-close"
+  ]
 }

@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agents.adityaarsharma.com/agent.schema.json",
+  "title": "Agents in Production agent manifest",
+  "description": "agent.json: everything an app needs to add one job agent in one step. Paths are relative to the agent folder.",
+  "type": "object",
+  "required": ["spec", "slug", "edition", "name", "version", "released", "summary", "harness", "fullText", "safety", "job", "abilities", "industries", "onboarding", "connectors", "approvals", "updates", "userFiles"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "spec": { "const": "agents-in-production/agent@1" },
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "The job. One agent per job." },
+    "edition": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "The job, or the job plus an industry pack, that this copy was downloaded as." },
+    "name": { "type": "string" },
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "released": { "type": "string", "format": "date" },
+    "summary": { "type": "string" },
+    "homepage": { "type": "string", "format": "uri" },
+    "license": { "type": "string" },
+    "author": { "type": "string" },
+    "harness": { "type": "string", "description": "Always loaded: safety, the job, working rules, the ability and pack index, first day setup and growth rules." },
+    "fullText": { "type": "string", "description": "The whole edition as one text, for apps that cannot open files. Exactly what the tests run." },
+    "safety": { "type": "string", "description": "Rules no update or lesson may loosen." },
+    "job": { "type": "string" },
+    "context": {
+      "type": "object",
+      "properties": { "rules": { "type": "string" }, "intake": { "type": "string" } }
+    },
+    "references": { "type": "array", "items": { "type": "string" } },
+    "abilities": { "type": "array", "items": { "$ref": "#/$defs/ability" } },
+    "industries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "folder", "abilities"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "name": { "type": "string" },
+          "summary": { "type": "string" },
+          "folder": { "type": "string" },
+          "job": { "type": "string" },
+          "rules": { "type": "string" },
+          "intake": { "type": "string" },
+          "connectors": { "type": "string" },
+          "abilities": { "type": "array", "items": { "$ref": "#/$defs/ability" } },
+          "references": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "preset": {
+      "type": ["object", "null"],
+      "properties": { "industry": { "type": "string" } },
+      "description": "Which industry pack to turn on at install. Null for the general job."
+    },
+    "onboarding": {
+      "type": "object",
+      "required": ["maxQuestions", "questions", "writes"],
+      "properties": {
+        "maxQuestions": { "type": "integer", "minimum": 0 },
+        "questions": { "type": "string" },
+        "writes": { "type": "string" },
+        "facts": { "type": "string" }
+      }
+    },
+    "connectors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "access"],
+        "properties": {
+          "id": { "type": "string" },
+          "access": { "enum": ["read", "read and draft", "read and write"] },
+          "required": { "type": "boolean" }
+        }
+      }
+    },
+    "approvals": { "type": "array", "items": { "type": "string" }, "description": "Actions that always need the user's yes." },
+    "never": { "type": "array", "items": { "type": "string" } },
+    "routines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "cron"],
+        "properties": {
+          "id": { "type": "string" }, "name": { "type": "string" }, "cron": { "type": "string" },
+          "timezone": { "type": "string" }, "enabled": { "type": "boolean" }
+        }
+      }
+    },
+    "evals": {
+      "type": "object",
+      "properties": { "folder": { "type": "string" }, "gate": { "type": "string" } }
+    },
+    "updates": {
+      "type": "object",
+      "required": ["index", "channel", "publicKey"],
+      "properties": {
+        "index": { "type": "string", "format": "uri" },
+        "channel": { "type": "string" },
+        "publicKey": { "type": "string" },
+        "instructions": { "type": "string" }
+      }
+    },
+    "userFiles": { "type": "string", "description": "The user's own folder. No install or update writes there." }
+  },
+  "$defs": {
+    "ability": {
+      "type": "object",
+      "required": ["id", "file", "description", "turnOn"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "file": { "type": "string" },
+        "description": { "type": "string", "description": "When to use it. Apps match tasks against this to open only the ability that fits." },
+        "turnOn": { "type": "string", "pattern": "^(always|industry:[a-z0-9-]+)$" }
+      }
+    }
+  }
+}

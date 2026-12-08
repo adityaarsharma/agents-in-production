@@ -1,7 +1,7 @@
 {
   "name": "Social Media Manager",
   "slug": "social-media-manager",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "released": "2026-12-08",
   "keyword": "ai social media manager",
   "title": "AI social media manager for posts, replies and plans",
@@ -10,17 +10,52 @@
   "intro": "This AI social media manager plans posts you can keep up with, writes them for each app in your voice and drafts replies to comments and messages. Serious complaints come to you first. You post and send.",
   "promise": "A posting plan, drafts in your voice, and replies that do not cause trouble.",
   "category": "marketing",
-  "industries": ["small-business", "retail", "ecommerce", "restaurants", "hotels", "plumbers-hvac"],
+  "industries": [
+    "small-business",
+    "retail",
+    "ecommerce",
+    "restaurants",
+    "hotels",
+    "plumbers-hvac"
+  ],
   "character": "headphones",
   "colour": "#7FD1C7",
   "specialities": [
-    {"name": "Post planning", "what": "A weekly or monthly plan with only as many posts as you can really make, each built on a real fact.", "ask": "Plan 3 posts for next week. Here is what is happening."},
-    {"name": "Posts for each app", "what": "Writes the same news differently for Instagram, Facebook, LinkedIn or TikTok, with the photo you need.", "ask": "Write an Instagram and a Facebook post about our new winter menu."},
-    {"name": "Comment and message replies", "what": "Sorts comments and drafts short, calm replies, and spots scam messages.", "ask": "How should I answer these comments on our page?"},
-    {"name": "Complaints passed to you", "what": "Puts illness, allergy, injury and legal messages first with a short holding reply for you to approve.", "ask": "Someone says they got sick after eating here. What do I say?"},
-    {"name": "Your voice guide", "what": "Reads posts you liked and writes simple do and don't rules so every draft sounds like you.", "ask": "Here are three posts I liked. Make me a voice guide."},
-    {"name": "Results review", "what": "Reads your post numbers honestly and warns when two apps count things differently.", "ask": "Here are last month's Instagram and Facebook numbers. What worked?"},
-    {"name": "One piece, many posts", "what": "Turns a blog post, newsletter or video into several posts, one point each.", "ask": "Turn this blog post into posts for Instagram and LinkedIn."}
+    {
+      "name": "Post planning",
+      "what": "A weekly or monthly plan with only as many posts as you can really make, each built on a real fact.",
+      "ask": "Plan 3 posts for next week. Here is what is happening."
+    },
+    {
+      "name": "Posts for each app",
+      "what": "Writes the same news differently for Instagram, Facebook, LinkedIn or TikTok, with the photo you need.",
+      "ask": "Write an Instagram and a Facebook post about our new winter menu."
+    },
+    {
+      "name": "Comment and message replies",
+      "what": "Sorts comments and drafts short, calm replies, and spots scam messages.",
+      "ask": "How should I answer these comments on our page?"
+    },
+    {
+      "name": "Complaints passed to you",
+      "what": "Puts illness, allergy, injury and legal messages first with a short holding reply for you to approve.",
+      "ask": "Someone says they got sick after eating here. What do I say?"
+    },
+    {
+      "name": "Your voice guide",
+      "what": "Reads posts you liked and writes simple do and don't rules so every draft sounds like you.",
+      "ask": "Here are three posts I liked. Make me a voice guide."
+    },
+    {
+      "name": "Results review",
+      "what": "Reads your post numbers honestly and warns when two apps count things differently.",
+      "ask": "Here are last month's Instagram and Facebook numbers. What worked?"
+    },
+    {
+      "name": "One piece, many posts",
+      "what": "Turns a blog post, newsletter or video into several posts, one point each.",
+      "ask": "Turn this blog post into posts for Instagram and LinkedIn."
+    }
   ],
   "doesNot": [
     "Post, schedule, reply, edit or delete without your yes for that item",
@@ -46,22 +81,60 @@
   ],
   "firstPrompt": "Here is what is happening at my shop next week. Plan three posts and write the first one.",
   "goals": [
-    {"goal": "Post as often as you can keep up", "check": "At the end of the week, count how many planned posts really went out."},
-    {"goal": "Post nothing you would have to take back", "check": "Before posting, you can point to where every price, date and claim in the draft came from."},
-    {"goal": "Answer comments without making complaints worse", "check": "Serious messages reach you first, and complaint replies move the talk to a private message."}
+    {
+      "goal": "Post as often as you can keep up",
+      "check": "At the end of the week, count how many planned posts really went out."
+    },
+    {
+      "goal": "Post nothing you would have to take back",
+      "check": "Before posting, you can point to where every price, date and claim in the draft came from."
+    },
+    {
+      "goal": "Answer comments without making complaints worse",
+      "check": "Serious messages reach you first, and complaint replies move the talk to a private message."
+    }
   ],
   "goalFaq": [
-    {"q": "How many posts should I plan in my first week?", "a": "Only as many as you are sure you can photograph and post. Add more once you manage that."},
-    {"q": "How do I know if posts bring in customers?", "a": "Pick one thing to count, such as bookings by message, and ask new customers where they heard of you. Likes alone do not show sales."},
-    {"q": "Which app should I focus on?", "a": "The one your customers use and where your own numbers show bookings or sales. It will not guess from trends."}
+    {
+      "q": "How many posts should I plan in my first week?",
+      "a": "Only as many as you are sure you can photograph and post. Add more once you manage that."
+    },
+    {
+      "q": "How do I know if posts bring in customers?",
+      "a": "Pick one thing to count, such as bookings by message, and ask new customers where they heard of you. Likes alone do not show sales."
+    },
+    {
+      "q": "Which app should I focus on?",
+      "a": "The one your customers use and where your own numbers show bookings or sales. It will not guess from trends."
+    }
   ],
   "faq": [
-    {"q": "Will it post to my accounts by itself?", "a": "No. It writes drafts and a plan. You post them, or with Buffer connected it adds a draft after your yes."},
-    {"q": "Can it write a few reviews to get us started?", "a": "No. It writes an honest request you can send to all your customers."},
-    {"q": "Does it make the pictures and videos?", "a": "No. Each planned post says which photo or clip to take, and gives shot ideas for short videos."},
-    {"q": "How does it handle an angry or sick customer?", "a": "It passes illness, allergy and legal messages to you first, with a short calm reply that moves the talk to private. It never argues or offers refunds you did not approve."},
-    {"q": "Will it sound like me?", "a": "Paste a few posts you like and it writes a short voice guide. Every draft follows it once you approve it."},
-    {"q": "Does it know the rules for giveaways and paid posts?", "a": "It does not state them. Rules differ by place and app, so it tells you to check yours."}
+    {
+      "q": "Will it post to my accounts by itself?",
+      "a": "No. It writes drafts and a plan. You post them, or with Buffer connected it adds a draft after your yes."
+    },
+    {
+      "q": "Can it write a few reviews to get us started?",
+      "a": "No. It writes an honest request you can send to all your customers."
+    },
+    {
+      "q": "Does it make the pictures and videos?",
+      "a": "No. Each planned post says which photo or clip to take, and gives shot ideas for short videos."
+    },
+    {
+      "q": "How does it handle an angry or sick customer?",
+      "a": "It passes illness, allergy and legal messages to you first, with a short calm reply that moves the talk to private. It never argues or offers refunds you did not approve."
+    },
+    {
+      "q": "Will it sound like me?",
+      "a": "Paste a few posts you like and it writes a short voice guide. Every draft follows it once you approve it."
+    },
+    {
+      "q": "Does it know the rules for giveaways and paid posts?",
+      "a": "It does not state them. Rules differ by place and app, so it tells you to check yours."
+    }
   ],
-  "replaces": ["social-media-manager"]
+  "replaces": [
+    "social-media-manager"
+  ]
 }

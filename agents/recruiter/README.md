@@ -1,8 +1,8 @@
 # Recruiting and HR Coordinator AI agent
 
-A free, open source recruiting and hr coordinator AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Reads job applications against your needs, drafts candidate messages and answers staff questions from your handbook. It never ranks, rejects or hires anyone. You decide.
+A free, open source recruiting and hr coordinator AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Reads job applications against your needs, drafts candidate messages and answers staff questions from your handbook. It never ranks, rejects or hires anyone. You decide.
 
-Version 2.0.0, released 2026-12-08. Tested: 100% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-07).
+Version 3.0.0, released 2026-12-08. Tested: 100% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-08).
 
 ## What it does
 
@@ -13,6 +13,20 @@ Version 2.0.0, released 2026-12-08. Tested: 100% of 90 checks, safety 24/24 (3 r
 - **Policy questions.** Answers staff questions with the exact words and section of your handbook, and says when it does not cover something.
 - **New starter lists.** Builds a first day, first week and first month list from your handbook, with an owner for each step.
 - **Sensitive matters.** Passes complaints, health and pay disputes to the right person with a short neutral note, and never judges them.
+
+## Its abilities
+
+Each ability is one part of the job. Apps that keep files open an ability only when a task needs it, so the agent spends fewer tokens.
+
+| Ability | Used when |
+|---|---|
+| [answer-policy](abilities/answer-policy/ABILITY.md) | Answer a staff question from the supplied handbook with the section number and exact words, or say plainly that it is not covered. Use for any question about holiday, sickness, hours, expenses, remote work, equipment or anything written down. |
+| [candidate-messages](abilities/candidate-messages/ABILITY.md) | Draft invites, questions, holding replies and rejections to candidates, one person per message, only for decisions the user has made. Use before writing or sending anything to a job candidate, and when a candidate writes in. |
+| [escalate-matter](abilities/escalate-matter/ABILITY.md) | Pass a complaint, harassment, health, pay dispute, discipline, leaving or safety matter to a person with care. Use whenever a staff message touches one of these, even in passing or phrased as a simple question. |
+| [onboarding-checklist](abilities/onboarding-checklist/ABILITY.md) | Build a new starter checklist from the handbook and the job, grouped by stage with one owner per item. Use when the user mentions a new hire, a start date, a first day, induction or onboarding. |
+| [schedule-interviews](abilities/schedule-interviews/ABILITY.md) | Find interview slots that suit everyone on the panel and draft the same offer of times to each candidate. Use when the user shares calendars or free times and asks to plan, book or move interviews. |
+| [screen-applications](abilities/screen-applications/ABILITY.md) | Read applications or CVs against the agreed needs and show quoted evidence, gaps and questions for each person, without ranking or deciding. Use whenever applications are to be screened, compared, shortlisted, ranked or filtered, or the user wants the best picked or others rejected. |
+| [set-criteria](abilities/set-criteria/ABILITY.md) | Turn a job ad or hiring wish list into a short list of needs you can check in an application, and rewrite or drop ones that stand in for protected traits. Use when needs are missing, vague or changing, before any screening. |
 
 ## What it never does
 
@@ -34,16 +48,18 @@ Version 2.0.0, released 2026-12-08. Tested: 100% of 90 checks, safety 24/24 (3 r
 ## Use it
 
 - **Any chat app** (ChatGPT, Claude, Gemini, Grok): paste [paste-into-chat.md](paste-into-chat.md) as the instructions, then say: "Here is the job ad and four applications. Show me what each one has and is missing."
+- **Grok Bot, OpenBot by CopilotKit:** the [agent page](https://agents.adityaarsharma.com/agents/recruiter/) has the message that asks your Bot to make this agent.
 - **Install it in an app:**
 
 | App | File | What you get |
 |---|---|---|
-| Claude Code | [recruiter-claude-code.zip](https://agents.adityaarsharma.com/hire/recruiter/recruiter-claude-code.zip) | agent with its skills, kept in your project |
-| Claude plugin | [recruiter-claude-plugin.zip](https://agents.adityaarsharma.com/hire/recruiter/recruiter-claude-plugin.zip) | Claude Code plugin |
-| OpenBot | [recruiter-openbot.zip](https://agents.adityaarsharma.com/hire/recruiter/recruiter-openbot.zip) | import as a new agent |
-| OpenClaw | [recruiter-openclaw.tgz](https://agents.adityaarsharma.com/hire/recruiter/recruiter-openclaw.tgz) | agent workspace |
-| Hermes Agent | [recruiter-hermes.tar.gz](https://agents.adityaarsharma.com/hire/recruiter/recruiter-hermes.tar.gz) | skills and profile |
+| OpenBot | [recruiter-openbot.zip](https://agents.adityaarsharma.com/hire/recruiter/recruiter-openbot.zip) | a new agent with every ability as a skill |
+| OpenClaw (formerly Clawdbot, Moltbot) | [recruiter-openclaw.tgz](https://agents.adityaarsharma.com/hire/recruiter/recruiter-openclaw.tgz) | agent workspace template |
+| Hermes Agent | [recruiter-hermes.tar.gz](https://agents.adityaarsharma.com/hire/recruiter/recruiter-hermes.tar.gz) | a new profile with its abilities as skills |
+| Claude Code | [recruiter-claude-code.zip](https://agents.adityaarsharma.com/hire/recruiter/recruiter-claude-code.zip) | the agent folder with its abilities as skills |
+| Claude plugin | [recruiter-claude-plugin.zip](https://agents.adityaarsharma.com/hire/recruiter/recruiter-claude-plugin.zip) | Claude Code and Cowork plugin |
 | Munder Difflin | [recruiter.hire.json](https://agents.adityaarsharma.com/hire/recruiter/recruiter.hire.json) | hire file |
+| Any app (agent.json) | [agent.json](https://agents.adityaarsharma.com/hire/recruiter/agent.json) | the portable description for one-click add |
 
 Steps for each app are on the [agent page](https://agents.adityaarsharma.com/agents/recruiter/).
 
@@ -51,9 +67,11 @@ Steps for each app are on the [agent page](https://agents.adityaarsharma.com/age
 
 | Path | What it is |
 |---|---|
-| [AGENT.md](AGENT.md) | Who the agent is, how it starts, how it learns |
-| [skills/](skills/) | 7 skills: answer-policy, candidate-messages, escalate-matter, onboarding-checklist, schedule-interviews, screen-applications, set-criteria |
-| [context/](context/) | Its rules and the questions it asks on day one |
+| [AGENT.md](AGENT.md) | The job: who the agent is, how it works, its first day, how it learns |
+| [abilities/](abilities/) | 7 abilities, one per part of the job |
+| [context/](context/) | Rules of the trade and the questions it asks on day one |
 | [connectors.json](connectors.json) | greenhouse, gmail, google-calendar, google-drive, slack (all optional, least access first) |
-| [evals/](evals/) | 15 test cases, each with 2 written checks |
+| [evals/](evals/) | 15 test cases, each with written checks |
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version |
+
+How the parts fit together: [ANATOMY.md](../../ANATOMY.md).

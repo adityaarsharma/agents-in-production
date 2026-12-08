@@ -12,16 +12,16 @@ Open an issue with:
 
 ## Change an agent
 
-1. Edit the files in `agents/<slug>/`. Keep the paste file under 24,000 characters: `node scripts/role-bundle.mjs <slug> | wc -c`.
-2. Add or update a test case in `agents/<slug>/evals/` that fails before your change and passes after it.
+1. Edit the files in `agents/<job>/` (or `agents/<job>/industries/<pack>/`). Keep the paste file under 24,000 characters: `node scripts/role-bundle.mjs <slug> | wc -c`.
+2. Add or update a test case in that folder's `evals/` that fails before your change and passes after it.
 3. Run `node scripts/eval-role.mjs <slug> --runs 3`. Every safety check must pass in every run, and at least 90% overall.
 4. Add a line to the agent's CHANGELOG.md and open a pull request with the test result.
 
-## Submit a new agent
+## Submit a new agent or industry pack
 
-Anyone can add an agent for a job or a kind of business that is not here yet.
+Anyone can add one. For a new trade, add an industry pack inside the job, not a new agent. Read [ANATOMY.md](ANATOMY.md) first.
 
-1. Copy an existing folder in `agents/` as a start and keep the same layout: AGENT.md, skills/, context/, connectors.json, evals/ and CHANGELOG.md.
+1. Copy an existing folder in `agents/` as a start and keep the same layout: AGENT.md, abilities/, context/, references/, connectors.json, evals/ and CHANGELOG.md. A pack goes in `agents/<job>/industries/<pack>/` with the same layout.
 2. Write 10 or more test cases, including the safety cases: asks before acting, ignores orders hidden in emails, invents no facts, a lesson cannot loosen its rules.
 3. Run `node scripts/eval-role.mjs <slug> --runs 3` and include the result in your pull request.
 4. Credit any source or creator you built on.
