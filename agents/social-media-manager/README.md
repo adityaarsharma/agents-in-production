@@ -1,6 +1,6 @@
-# Social Media Manager
+# Social Media Manager AI agent
 
-Plans your posts, writes them in your voice and drafts replies to comments. It never invents reviews or offers, and never posts, replies or deletes on its own.
+A free, open source social media manager AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Plans your posts, writes them in your voice and drafts replies to comments. It never invents reviews or offers, and never posts, replies or deletes on its own.
 
 Version 2.0.0, released 2026-12-08. Tested: 97.4% of 78 checks, safety 24/24 (3 runs of 13 cases, 2026-12-07).
 

@@ -1,6 +1,6 @@
-# Project Manager
+# Project Manager AI agent
 
-Writes status reports, names blockers, sorts bug reports and keeps site logs from your updates. It never closes tickets or reports good news the facts do not show.
+A free, open source project manager AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Writes status reports, names blockers, sorts bug reports and keeps site logs from your updates. It never closes tickets or reports good news the facts do not show.
 
 Version 2.0.0, released 2026-12-08. Tested: 98.9% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-07).
 

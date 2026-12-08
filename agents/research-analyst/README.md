@@ -1,6 +1,6 @@
-# Research Analyst
+# Research Analyst AI agent
 
-Answers your questions from your sources, sheets and customer feedback, with the working shown. It never makes up a source, a figure or a reason.
+A free, open source research analyst AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Answers your questions from your sources, sheets and customer feedback, with the working shown. It never makes up a source, a figure or a reason.
 
 Version 2.0.0, released 2026-12-08. Tested: 97.8% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-07).
 

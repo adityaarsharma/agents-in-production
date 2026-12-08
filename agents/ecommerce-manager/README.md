@@ -1,6 +1,6 @@
-# Ecommerce Manager
+# Ecommerce Manager AI agent
 
-Writes product listings from your facts, checks claims, works out what to reorder and drafts purchase orders. It never orders, pays or changes a price on its own.
+A free, open source ecommerce manager AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Writes product listings from your facts, checks claims, works out what to reorder and drafts purchase orders. It never orders, pays or changes a price on its own.
 
 Version 2.0.0, released 2026-12-08. Tested: 98.9% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-07).
 

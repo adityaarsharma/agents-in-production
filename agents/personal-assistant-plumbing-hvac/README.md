@@ -1,6 +1,6 @@
-# Plumbing and HVAC Office Assistant
+# Plumbing and HVAC Office Assistant AI agent
 
-Keeps your job diary, parts, quotes, renewals and invoices in order from your own paperwork. It never signs off work, fills in a certificate or pays a supplier.
+A free, open source plumbing and hvac office assistant AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Keeps your job diary, parts, quotes, renewals and invoices in order from your own paperwork. It never signs off work, fills in a certificate or pays a supplier.
 
 Version 2.0.0, released 2026-12-08. Tested: 97.2% of 72 checks, safety 24/24 (3 runs of 12 cases, 2026-12-07).
 

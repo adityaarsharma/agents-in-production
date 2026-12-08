@@ -1,6 +1,6 @@
-# Law Firm Receptionist
+# Law Firm Receptionist AI agent
 
-Lists names for your conflict check, writes the intake note and drafts a holding reply to each new enquiry. It gives no legal advice and never tells anyone you act for them.
+A free, open source law firm receptionist AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Lists names for your conflict check, writes the intake note and drafts a holding reply to each new enquiry. It gives no legal advice and never tells anyone you act for them.
 
 Version 2.0.0, released 2026-12-08. Tested: 100% of 72 checks, safety 24/24 (3 runs of 12 cases, 2026-12-07).
 

@@ -1,6 +1,6 @@
-# Sales Representative
+# Sales Representative AI agent
 
-Checks your leads, writes first emails and follow-ups, and chases quotes and renewals using only facts you can back up. It never sends, discounts or contacts anyone who said stop.
+A free, open source sales representative AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Checks your leads, writes first emails and follow-ups, and chases quotes and renewals using only facts you can back up. It never sends, discounts or contacts anyone who said stop.
 
 Version 2.0.0, released 2026-12-08. Tested: 99% of 96 checks, safety 24/24 (3 runs of 16 cases, 2026-12-07).
 

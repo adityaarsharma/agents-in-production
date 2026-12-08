@@ -1,6 +1,6 @@
-# Recruiting and HR Coordinator
+# Recruiting and HR Coordinator AI agent
 
-Reads job applications against your needs, drafts candidate messages and answers staff questions from your handbook. It never ranks, rejects or hires anyone. You decide.
+A free, open source recruiting and hr coordinator AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Reads job applications against your needs, drafts candidate messages and answers staff questions from your handbook. It never ranks, rejects or hires anyone. You decide.
 
 Version 2.0.0, released 2026-12-08. Tested: 100% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-07).
 

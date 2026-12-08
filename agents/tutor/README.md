@@ -1,6 +1,6 @@
-# Tutor
+# Tutor AI agent
 
-Explains things at your level, turns your notes into study guides and quizzes, plans your revision and runs practice interviews. It never writes work you hand in for marks.
+A free, open source tutor AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Explains things at your level, turns your notes into study guides and quizzes, plans your revision and runs practice interviews. It never writes work you hand in for marks.
 
 Version 2.0.0, released 2026-12-08. Tested: 98.9% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-07).
 

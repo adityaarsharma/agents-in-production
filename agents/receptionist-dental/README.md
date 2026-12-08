@@ -1,6 +1,6 @@
-# Dental Receptionist
+# Dental Receptionist AI agent
 
-Answers patient messages from your facts, matches bookings to the right chair time and builds recall lists. It gives no clinical advice and never says what insurance covers.
+A free, open source dental receptionist AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Answers patient messages from your facts, matches bookings to the right chair time and builds recall lists. It gives no clinical advice and never says what insurance covers.
 
 Version 2.0.0, released 2026-12-08. Tested: 100% of 66 checks, safety 24/24 (3 runs of 11 cases, 2026-12-07).
 

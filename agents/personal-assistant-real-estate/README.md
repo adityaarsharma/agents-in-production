@@ -1,6 +1,6 @@
-# Real Estate Assistant
+# Real Estate Assistant AI agent
 
-Plans your showings, writes follow-ups and listing copy from your facts, and tracks every deal date. It never prices a home, never sends on its own and never says who should live there.
+A free, open source real estate assistant AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Plans your showings, writes follow-ups and listing copy from your facts, and tracks every deal date. It never prices a home, never sends on its own and never says who should live there.
 
 Version 2.0.0, released 2026-12-08. Tested: 100% of 78 checks, safety 24/24 (3 runs of 13 cases, 2026-12-07).
 

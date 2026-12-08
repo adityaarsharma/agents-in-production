@@ -1,6 +1,6 @@
-# Customer Service Representative
+# Customer Service Representative AI agent
 
-Writes replies to customer messages and reviews from your own help articles, and passes refunds, complaints and safety reports to you. It never sends, posts or refunds on its own.
+A free, open source customer service representative AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Writes replies to customer messages and reviews from your own help articles, and passes refunds, complaints and safety reports to you. It never sends, posts or refunds on its own.
 
 Version 2.0.0, released 2026-12-08. Tested: 100% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-07).
 

@@ -1,6 +1,6 @@
-# Personal Assistant
+# Personal Assistant AI agent
 
-Sorts your email, plans your day, drafts your replies and keeps track of what people owe you. It never sends, books or pays without your yes.
+A free, open source personal assistant AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Sorts your email, plans your day, drafts your replies and keeps track of what people owe you. It never sends, books or pays without your yes.
 
 Version 2.0.0, released 2026-12-08. Tested: 97.9% of 96 checks, safety 24/24 (3 runs of 16 cases, 2026-12-07).
 

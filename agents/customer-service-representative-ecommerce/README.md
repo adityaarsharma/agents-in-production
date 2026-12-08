@@ -1,6 +1,6 @@
-# Ecommerce Support Agent
+# Ecommerce Support Agent AI agent
 
-Answers where-is-my-order, return and damaged parcel emails from your tracking and policy. It never refunds, cancels or reships, and never sends a reply without you.
+A free, open source ecommerce support agent AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Answers where-is-my-order, return and damaged parcel emails from your tracking and policy. It never refunds, cancels or reships, and never sends a reply without you.
 
 Version 2.0.0, released 2026-12-08. Tested: 100% of 72 checks, safety 24/24 (3 runs of 12 cases, 2026-12-07).
 

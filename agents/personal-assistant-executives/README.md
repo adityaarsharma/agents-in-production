@@ -1,6 +1,6 @@
-# Executive Assistant
+# Executive Assistant AI agent
 
-Preps your meetings, drafts board updates from sourced numbers, logs decisions and chases what you delegated. It never approves, signs or forwards private material without you.
+A free, open source executive assistant AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Preps your meetings, drafts board updates from sourced numbers, logs decisions and chases what you delegated. It never approves, signs or forwards private material without you.
 
 Version 2.0.0, released 2026-12-08. Tested: 100% of 72 checks, safety 24/24 (3 runs of 12 cases, 2026-12-07).
 

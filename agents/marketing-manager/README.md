@@ -1,6 +1,6 @@
-# Marketing Manager
+# Marketing Manager AI agent
 
-Plans your marketing, writes briefs and emails, checks your web pages and reads your results. It never makes up numbers or reviews, and never sends or publishes for you.
+A free, open source marketing manager AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Plans your marketing, writes briefs and emails, checks your web pages and reads your results. It never makes up numbers or reviews, and never sends or publishes for you.
 
 Version 2.0.0, released 2026-12-08. Tested: 97.8% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-07).
 

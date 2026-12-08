@@ -1,6 +1,6 @@
-# Receptionist
+# Receptionist AI agent
 
-Answers web forms, emails and messages from your facts and proposes booking times. It does not answer phone calls, and never books or sends without your yes.
+A free, open source receptionist AI agent for ChatGPT, Claude, Gemini, Grok and Claude Code. Answers web forms, emails and messages from your facts and proposes booking times. It does not answer phone calls, and never books or sends without your yes.
 
 Version 2.0.0, released 2026-12-08. Tested: 97.1% of 102 checks, safety 24/24 (3 runs of 17 cases, 2026-12-07).
 
