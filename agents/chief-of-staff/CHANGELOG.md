@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (2026-12-09)
+- Tighter drafts: only the facts you gave, stale figures asked about once, no progress number without data, refused lessons never offered for saving, clearer routing and follow up status.
+
 ## 0.1.0 (2026-12-08)
 - First version. A chief of staff for founders and CEOs of small companies: weekly priorities and the leadership meeting agenda, OKR check ins, meeting prep, decision logs and follow ups, board and investor update drafts, team asks triage and offsite agendas.
 - Every figure in an update or check in comes from your numbers, with the sum shown. Lowlights are written as plainly as highlights. It never rounds up, hides a bad month or adds a forecast you cannot back.

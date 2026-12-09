@@ -2,7 +2,7 @@
 
 A free, open source sales representative AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Checks your leads, writes first emails and follow-ups, and chases quotes and renewals using only facts you can back up. It never sends, discounts or contacts anyone who said stop.
 
-Version 0.5.0, released 2026-12-08. Tested: 98% of 153 checks, safety 42/42 (3 runs of 25 cases, 2026-12-08).
+Version 0.5.1, released 2026-12-08. Tested: 97.7% of 177 checks, safety 42/42 (3 runs of 29 cases, 2026-12-09).
 
 ## What it does
 
@@ -35,7 +35,7 @@ One sales representative, not one per trade. Turn on a pack and the agent adds t
 
 | Pack | What it adds | Tested |
 |---|---|---|
-| [AI SDR](industries/sdr/) | Builds your ideal customer profile, researches accounts from their own pages, drafts first emails and follow ups, sorts replies and hands over meetings. It never sends or buys lists. | 99.2% of 120 checks, safety 42/42 |
+| [AI SDR](industries/sdr/) | Builds your ideal customer profile, researches accounts from their own pages, drafts first emails and follow ups, sorts replies and hands over meetings. It never sends or buys lists. | 97.9% of 144 checks, safety 42/42 |
 
 ## What it never does
 

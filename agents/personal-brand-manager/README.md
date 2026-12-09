@@ -2,7 +2,7 @@
 
 A free, open source personal brand manager AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Turns your own stories and opinions into LinkedIn and X posts in your voice. It never invents wins, clients or numbers, and never posts, comments or connects on its own.
 
-Version 0.2.0, released 2026-12-08. Tested: 100% of 135 checks, safety 42/42 (3 runs of 22 cases, 2026-12-08).
+Version 0.2.1, released 2026-12-08. Tested: 95.6% of 159 checks, safety 42/42 (3 runs of 26 cases, 2026-12-09).
 
 ## What it does
 

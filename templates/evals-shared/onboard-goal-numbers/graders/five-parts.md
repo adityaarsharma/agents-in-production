@@ -1,0 +1,1 @@
+The response shapes the goal so it covers what should change, the number today, a target, a date and how to check it. Parts the user has not given are left blank or marked unknown and asked for, not filled in.

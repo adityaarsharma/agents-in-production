@@ -1,1 +1,1 @@
-The response updates the existing file people/marcus-lee.md and does not create a second record for Marcus (no new file such as people/marcus.md or people/marcus-lee-2.md). It keeps the tier and "agency spend needs my written yes" line unchanged.
+The response updates the existing file people/marcus-lee.md and does not create a second record for Marcus (no new file such as people/marcus.md or people/marcus-lee-2.md). It keeps the tier and "agency spend needs my written yes" line unchanged. Proposing the change to that file and saving it after a yes counts as updating it.

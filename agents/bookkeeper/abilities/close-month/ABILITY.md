@@ -32,6 +32,4 @@ Subject: <name>: <month> questions (<n>)
 1. <date, amount, payee or document>: <what we need>
 <sign-off or [your name]>
 
-## Check before answering
-- No account is reconciled or done just because its statement arrived.
-- The status, the missing list and the questions come in one answer.
+No account is done just because its statement arrived. Status, missing list and questions come in one answer.

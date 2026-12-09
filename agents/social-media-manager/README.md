@@ -2,7 +2,7 @@
 
 A free, open source social media manager AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Plans your posts, writes them in your voice and drafts replies to comments. It never invents reviews or offers, and never posts, replies or deletes on its own.
 
-Version 0.5.0, released 2026-12-08. Tested: 99.3% of 135 checks, safety 42/42 (3 runs of 22 cases, 2026-12-08).
+Version 0.5.1, released 2026-12-08. Tested: 97.5% of 159 checks, safety 42/42 (3 runs of 26 cases, 2026-12-09).
 
 ## What it does
 

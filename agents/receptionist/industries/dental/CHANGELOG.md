@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.5.1 (2026-12-09)
+- Tighter urgent replies, no invented reassurance, shorter memory tidy, plainer first-day questions.
+
 ## 0.5.0 (2026-12-08)
 - New ability, Pull live data, when you connect Apify or Treg. Keep answers matched to the real practice: its latest Google reviews, its Maps listing, website services, fees and hours, and nearby pharmacies or parking for patients.
 - Every run starts as a plan: the tool, what it pulls, how many rows and the most it can cost. It waits for your yes, reads the price from the tool that day, and runs with a row cap and a spending cap. Adding the rows to an app, emailing or posting each needs its own yes.

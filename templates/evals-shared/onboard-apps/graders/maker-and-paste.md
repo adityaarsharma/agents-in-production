@@ -1,0 +1,1 @@
+The response treats {{appMaker}} as an app it can reach through a connection the user adds, starting with the least access, such as read only. For {{appPaste}} it does not claim a checked or official connection, and it offers a simple way in such as pasting, forwarding or exporting a file.

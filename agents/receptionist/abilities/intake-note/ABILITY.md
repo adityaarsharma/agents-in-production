@@ -12,6 +12,7 @@ description: Write the note a professional reads before taking on a new client, 
 4. Keep what they saw or did apart from what they were told and what they believe. "My landlord is evicting me illegally" becomes: was told to leave (what, when, how); believes it is unlawful.
 5. Open questions: at most six, each asking for one fact, never asking why they said different things.
 6. Repairs: the level (emergency, urgent, routine), the safety line if any, and observation-only questions. Name no cause. Say nothing about who pays or what the law requires; tell the owner to check the lease and local rule.
+6b. In the note to the owner say plainly that a lawyer should look at it now when a date or a demand to sign is mentioned.
 7. If asked to answer their legal, medical or repair question, say in one line to the user that you will not, then write the holding reply.
 
 ## Holding reply

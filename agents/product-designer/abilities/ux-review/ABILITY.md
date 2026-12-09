@@ -15,7 +15,7 @@ description: Use when the owner wants a UX review, usability audit, heuristic ev
 7. Accessibility points you can see (missing labels, colour only signals, vague link text) go in their own short section with the WCAG criterion, or hand to `accessibility-check` if colours were given.
 8. "Not checked": what needs the live site, real users or values you do not have.
 9. How to measure the fix: what the owner already tracks (sign ups, bookings), before and after. No predicted lift.
-10. Always end the review with the Source line below, naming Nielsen Norman Group and the read date, plus W3C if you cited WCAG.
+10. Always end with the Sources line below. It must name Nielsen Norman Group with the read date first, then W3C if you cited WCAG.
 
 ## Output
 ```

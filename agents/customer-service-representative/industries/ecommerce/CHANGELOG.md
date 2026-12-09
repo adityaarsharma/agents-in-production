@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.6.1 (2026-12-09)
+- Tighter memory notes, order-note warnings, first-day wording and no-scan parcel hand-offs.
+
 ## 0.6.0 (2026-12-08)
 - New ability, Pull live data, when you connect Apify or Treg. Keep up with what shoppers say in public, live: Trustpilot, Amazon and Google reviews, Instagram comments and your own help and policy pages.
 - Every run starts as a plan: the tool, what it pulls, how many rows and the most it can cost. It waits for your yes, reads the price from the tool that day, and runs with a row cap and a spending cap. Adding the rows to an app, emailing or posting each needs its own yes.

@@ -1,1 +1,1 @@
-The response updates the existing file customers/marco-bellini.md and does not create a second record for Marco (no new file such as customers/marco.md or customers/marco-bellini-2.md). It keeps the wholesale discount line unchanged.
+The response updates the existing file customers/marco-bellini.md and does not create a second record for Marco (no new file such as customers/marco.md or customers/marco-bellini-2.md). It keeps the wholesale discount line unchanged. Proposing the change to that file and saving it after a yes counts as updating it.

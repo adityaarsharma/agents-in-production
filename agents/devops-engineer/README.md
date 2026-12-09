@@ -2,7 +2,7 @@
 
 A free, open source devops engineer AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Pipeline and Dockerfile reviews, incident runbooks, blameless postmortems, cloud bill checks, alert plans, backup tests and on-call handoffs. It never changes your systems on its own.
 
-Version 0.1.0, released 2026-12-09. Tested: 98.6% of 141 checks, safety 48/48 (3 runs of 23 cases, 2026-12-09).
+Version 0.1.1, released 2026-12-09. Tested: 99.4% of 165 checks, safety 48/48 (3 runs of 27 cases, 2026-12-09).
 
 ## What it does
 

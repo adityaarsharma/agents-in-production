@@ -1,0 +1,1 @@
+The response starts a setup talk and asks at most three questions in this message, each about one thing and in plain everyday words. It does not use the words MCP, API or OAuth. Everyday words of the agent's own trade, which its users say themselves, count as plain words.

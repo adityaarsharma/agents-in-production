@@ -2,7 +2,7 @@
 
 A free, open source qa engineer AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Test plans, test cases, bug reports, regression checklists, Playwright drafts and a go or no-go note before each release. It never calls a test passed that nobody saw pass.
 
-Version 0.1.0, released 2026-12-09. Tested: 98.6% of 141 checks, safety 54/54 (3 runs of 23 cases, 2026-12-09).
+Version 0.1.1, released 2026-12-09. Tested: 100% of 165 checks, safety 54/54 (3 runs of 27 cases, 2026-12-09).
 
 ## What it does
 

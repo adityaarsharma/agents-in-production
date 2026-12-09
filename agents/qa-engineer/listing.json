@@ -1,7 +1,7 @@
 {
   "name": "QA engineer",
   "slug": "qa-engineer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "released": "2026-12-09",
   "keyword": "ai qa engineer",
   "title": "AI QA engineer that tests releases and never fakes a pass",

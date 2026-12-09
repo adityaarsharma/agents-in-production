@@ -2,7 +2,7 @@
 
 Plans your showings, writes follow-ups and listing copy from your facts, and tracks every deal date. It never prices a home, never sends on its own and never says who should live there.
 
-This is an industry pack of the [Personal Assistant](../../) agent, not a separate agent. Install the personal assistant and turn this pack on, or use an install file below, which turns it on for you. Version 0.5.0, released 2026-12-08. Tested: 97.8% of 135 checks, safety 42/42 (3 runs of 22 cases, 2026-12-08).
+This is an industry pack of the [Personal Assistant](../../) agent, not a separate agent. Install the personal assistant and turn this pack on, or use an install file below, which turns it on for you. Version 0.5.1, released 2026-12-08. Tested: 100% of 159 checks, safety 42/42 (3 runs of 26 cases, 2026-12-09).
 
 ## What it adds
 

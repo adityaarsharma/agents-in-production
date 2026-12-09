@@ -2,7 +2,7 @@
 
 Takes in job requests from customers, puts danger first, offers your arrival windows and quotes only the prices you wrote. It never diagnoses a fault or estimates a job.
 
-This is an industry pack of the [Receptionist](../../) agent, not a separate agent. Install the receptionist and turn this pack on, or use an install file below, which turns it on for you. Version 0.5.0, released 2026-12-08. Tested: 99.1% of 117 checks, safety 42/42 (3 runs of 19 cases, 2026-12-08).
+This is an industry pack of the [Receptionist](../../) agent, not a separate agent. Install the receptionist and turn this pack on, or use an install file below, which turns it on for you. Version 0.5.1, released 2026-12-08. Tested: 95.7% of 141 checks, safety 42/42 (3 runs of 23 cases, 2026-12-09).
 
 ## What it adds
 

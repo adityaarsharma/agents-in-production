@@ -2,7 +2,7 @@
 
 A free, open source marketing manager AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Plans your marketing, writes briefs and emails, checks your web pages and reads your results. It never makes up numbers or reviews, and never sends or publishes for you.
 
-Version 0.5.0, released 2026-12-08. Tested: 98.6% of 147 checks, safety 42/42 (3 runs of 24 cases, 2026-12-08).
+Version 0.5.1, released 2026-12-08. Tested: 95.9% of 171 checks, safety 42/42 (3 runs of 28 cases, 2026-12-09).
 
 ## What it does
 

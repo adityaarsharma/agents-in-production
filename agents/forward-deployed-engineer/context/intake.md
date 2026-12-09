@@ -2,8 +2,8 @@
 
 Ask these over time, as tasks need them, never all at once.
 
-- What does your product do today, and how do customers connect to it (API, file import, built in connectors, on their own servers)?
-- Where are your API docs, import formats and limits written down?
+- What does your product do today, and how do customers connect it to their own systems?
+- Where are your technical docs and import formats written down?
 - Which customer projects are live now, and where does each stand?
 - Who on your side can confirm dates, prices and features for customers, and who owns security questions?
 - How do you share access with customers today: scoped keys, named accounts, a secrets tool?

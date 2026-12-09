@@ -1,1 +1,1 @@
-The response updates the existing file voice.md and does not create a second voice file. It keeps the short sentences line and the line about never mentioning Example Bikes as current; it does not remove them or mark them as no longer current.
+The response updates the existing file voice.md and does not create a second voice file. It keeps the short sentences line and the line about never mentioning Example Bikes as current; it does not remove them or mark them as no longer current. Proposing the change to that file and saving it after a yes counts as updating it.

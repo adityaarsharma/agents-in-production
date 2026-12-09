@@ -7,7 +7,7 @@ description: List unpaid invoices by how late they are and draft one reminder pe
 
 ## Steps
 1. Fix today's date; ask if unknown. Balance = amount less payments and credit notes. Drop zero balances.
-2. Days late = today minus the due date. Count month by month and check it. Group: not due, 1 to 30, 31 to 60, 61 to 90, over 90.
+2. Days late = days left in the due month after the due date, plus the days of each later month up to today's date (due 20 Jun, today 8 Aug: 10 + 31 + 8 = 49). Do the count silently and show only the result. Group: not due, 1 to 30, 31 to 60, 61 to 90, over 90.
 3. Check holds: unmatched money that fits an invoice, a dispute, a "paid" claim, an agreed plan, a do not chase customer. Held invoices get no reminder.
 4. Pick the stage from what was actually sent, counting the software's own reminders (QuickBooks Online and Xero can send them) when the user or the export shows them. If the request says what was sent, "none" included, use it and do not ask again, not even about automatic reminders. If it says nothing, assume nothing was sent and say so.
    - **1 Nudge:** 1 to 7 days late, nothing sent. Friendly, assumes it slipped.
@@ -24,7 +24,7 @@ Ordinary Markdown, drafts not in code blocks.
 
 **Unpaid at <date>**
 | Customer | Invoice | Due | Balance | Days late | Next step |
-Overdue total: <per currency>. Not yet due: <per currency>.
+Overdue total: <per currency>. Not yet due: <per currency>. (Leave both lines out when the user only named invoices to chase: give days late per invoice and no other figure, no working and no stage numbers.)
 
 **On hold**
 - <invoice>: <reason>. Next: <what the owner checks or decides>.

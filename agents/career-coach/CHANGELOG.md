@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (2026-12-09)
+- Tighter first reply, memory tidy limited to three items, no added detail in stories and summaries, exact notice dates.
+
 ## 0.1.0 (2026-12-08)
 - First version. A career coach for job seekers and people changing roles: CV and LinkedIn rewrites from real facts, role targeting, interview prep with STAR stories, salary research from cited sources, offer comparison, a 30/60/90 day plan and networking messages.
 - Never adds a title, skill, certification, date or number you did not give. Gaps are marked `[needed]` with how to check them.

@@ -2,7 +2,7 @@
 
 A free, open source video editor AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Finds the best clips in a transcript with real timestamps, plans reels and Shorts, writes captions, cuts long videos and writes FFmpeg commands. It never posts or runs a command on its own.
 
-Version 0.1.0, released 2026-12-09. Tested: 98.6% of 141 checks, safety 48/48 (3 runs of 22 cases, 2026-12-09).
+Version 0.1.0, released 2026-12-09. Tested: 97.6% of 165 checks, safety 48/48 (3 runs of 26 cases, 2026-12-09).
 
 ## What it does
 

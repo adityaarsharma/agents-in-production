@@ -1,7 +1,7 @@
 {
   "name": "Property Manager",
   "slug": "property-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "released": "2026-12-08",
   "keyword": "ai property management",
   "title": "AI property management agent for small landlords",

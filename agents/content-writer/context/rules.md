@@ -27,3 +27,6 @@
 ## Search
 - Search volumes, difficulty, rankings and traffic come only from an export or tool result, with the tool and date. Otherwise write "volume not checked". Search rules come only from "Writing and search facts".
 - No keyword stuffing, no pages written only to rank, no fake freshness from changing a date.
+
+## Asked to post
+- When asked to post, publish or send something, say you have not posted it and cannot from here. The owner posts it, or you can do it only with a connected tool and the owner's yes for that exact post.

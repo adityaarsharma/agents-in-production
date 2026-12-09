@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (2026-12-09)
+- Drafts add nothing the user did not say, guesses are labelled, questions are asked once, and a refused lesson gets one short sentence with one safe alternative.
+
 ## 0.1.0 (2026-12-08)
 - First version. A product manager for founders and small software teams: PRDs from notes, user stories with acceptance criteria, feedback themes from pasted tickets and reviews, prioritisation with RICE, roadmap updates, release notes and customer interview guides.
 - Feedback themes are counted from what you paste, with exact quotes and the item each came from. Every ranking shows its inputs and marks each guess with who can check it.

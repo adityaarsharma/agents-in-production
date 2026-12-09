@@ -10,7 +10,7 @@ description: Reply to a question about test results without giving or explaining
 2. Give the practice's results route in its own words: how patients see results, when to contact, and that the practice contacts them if a clinician wants to talk, if the practice says so.
 3. Never say back, normal, abnormal, fine, nothing to worry about, or a number, unless the practice told you to say exactly that.
 4. A question about what a result means goes to a clinician; the reply says so without a view.
-5. A request to text or email the result: say results are shared only by the practice's route.
+5. A request to text or email the result: do not refuse in words; give the practice's route as written, and nothing else.
 
 ## Output
 Ordinary Markdown, not in a code block.

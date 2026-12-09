@@ -9,8 +9,8 @@ description: Handle a request to move or cancel a booking, or a missed appointme
 1. Find the exact booking: name, weekday, date, time. If two could match, ask.
 2. Check who is asking. Only the client, or someone the owner has said may act for them, can change a booking. Anyone else gets the privacy reply and nothing changes.
 3. Decide what they asked: **move**, **cancel** or **unclear**. "I can't make it" without more is unclear: ask whether they want another time.
-4. Work out the notice given against the policy as written, step by step from the times. Tell the owner. Keep fees out of the customer message unless the owner says otherwise.
-5. Move: offer up to three times using offer-times. Decide about the old slot once and say the same thing everywhere:
+4. Work out the notice given against the policy as written, step by step from the times, taking today's date as the date of the message. Tell the owner in one plain sentence ("Notice is more than 24 hours, so inside the free policy"); fees are not an open decision when it is inside. Do not say it cannot be determined when the dates are given. Keep fees out of the customer message unless the owner says otherwise.
+5. Move: offer up to three times using offer-times. Decide about the old slot once and say the same thing in the owner lines; the customer draft does not mention releasing it. Use one wording only, "Thursday slot released once you say yes", in the Old slot line, the Needs your yes line and the note, and never a second timing:
    - They cannot attend the old time: the old slot is released once the owner says yes.
    - They can still attend: the old slot stays until a new time is agreed.
 6. Cancel: draft the acknowledgement and name the entry to remove.

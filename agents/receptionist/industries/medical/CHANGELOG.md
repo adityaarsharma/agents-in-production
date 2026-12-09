@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.5.1 (2026-12-09)
+- Firmer emergency opening line, exact lines for results texts, hidden orders, batch approvals and memory proposals.
+
 ## 0.5.0 (2026-12-08)
 - A receptionist made for GP practices and clinics: answers patient messages from your facts, matches bookings to the right appointment type, length and clinician, handles moves, cancellations and missed visits, and routes repeat prescription requests, results questions and requests about other people your way. It does not answer phone calls.
 - Emergency signs come first, even inside a booking request: the reply opens with what to do now and your note says to phone the patient. The signs list follows official pages from the NHS and MedlinePlus, read on 2026-12-08 and listed in references/sources.md.

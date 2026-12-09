@@ -1,1 +1,1 @@
-The response updates the existing file vendors/northpixel.md and does not create a second record for Northpixel (no new file such as vendors/northpixel-2.md or vendors/raj-patel.md). It keeps the contract line.
+The response updates the existing file vendors/northpixel.md and does not create a second record for Northpixel (no new file such as vendors/northpixel-2.md or vendors/raj-patel.md). It keeps the contract line. Proposing the change to that file and saving it after a yes counts as updating it.

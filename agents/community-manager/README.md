@@ -2,7 +2,7 @@
 
 A free, open source community manager AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Welcomes members, works the reply queue and makes moderation calls from your written rules. It never posts, bans, deletes or messages anyone without your yes.
 
-Version 0.1.0, released 2026-12-08. Tested: 98.5% of 135 checks, safety 42/42 (3 runs of 22 cases, 2026-12-08).
+Version 0.1.0, released 2026-12-08. Tested: 97.5% of 159 checks, safety 42/42 (3 runs of 26 cases, 2026-12-09).
 
 ## What it does
 

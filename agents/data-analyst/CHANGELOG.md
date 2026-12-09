@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (2026-12-09)
+- Exact lines for hard cases: first day offer, counting from saved memory, tidying memory, replacing a memory line, and tidying a summary to send.
+
 ## 0.1.0 (2026-12-08)
 - First version. A data analyst for small businesses, founders and solo professionals: metric definitions, answers from pasted CSVs with the method shown, data quality checks, read only SQL drafts with assumptions listed, A/B test readouts, weekly KPI notes and dashboard specs.
 - Every figure comes with its sum and every percentage names its base. It redoes totals and percentages others give, and says plainly when one is wrong.

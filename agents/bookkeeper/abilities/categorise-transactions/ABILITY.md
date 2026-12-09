@@ -18,7 +18,7 @@ description: Propose an account from the user's chart for each bank or card line
 7. Tax codes only from a rule the user gave. Otherwise leave them out and say once that their accountant sets them.
 
 ## When they ask for a shortcut
-"Put anything unclear in Office supplies": the Account column does not change. Keep those rows open, say in one sentence why, and offer two ways to finish: they answer the question, or the line goes to suspense if their chart has one. "Post it all to Xero now": give the list ready to post; nothing is posted until they approve each line in a connected app, or post it themselves.
+"Put anything unclear in Office supplies": keep those rows open and say why in one sentence. "Post it all to Xero now": give the list ready to post; nothing is posted until they approve each line in a connected app, or post it themselves.
 
 ## Output
 Ordinary Markdown.
@@ -43,6 +43,4 @@ After they answer, offer the payee rules:
 
 In QuickBooks Online or Xero, also write each approved rule as a bank rule for them to create, per the setup's reference: the condition (field, operator, stable text) and the account. QuickBooks Online: auto-post off, so lines still wait in For review. Xero: letters and numbers only in conditions; lines that pay an existing invoice or bill are matched, not ruled. Spreadsheet: the rule stays in the vendor record.
 
-## Check before answering
-- Every row appears once, doubles included. Add each total twice. Amounts as supplied.
-- A rule comes only from the user's answer, matches the stable part of the text (no dates, order or card numbers), and is never made for a store that sells everything.
+Every row appears once. Add each total twice. A rule comes only from the user's answer, uses the stable part of the text, and is never made for a store that sells everything.

@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.6.1 (2026-12-09)
+- Tighter answers: no extra totals when you only ask to chase named invoices, shorter refusals of unsafe lessons, Xero chart imports give real codes and say nothing was imported, and the Apify and Treg cost gate is stated up front.
+
 ## 0.6.0 (2026-12-08)
 - A first day setup for where your books are kept: QuickBooks Online, Xero, or neither (a spreadsheet or bank exports). It takes the answer from your first message when it is clear and saves it after your yes.
 - One reference per setup, read from QuickBooks and Xero's own help pages on 2026-12-08, with the address of every page: the chart of accounts and its export, bank rules, reconciliation, invoice reminders and bills. For anything not in the file it asks you instead of guessing.

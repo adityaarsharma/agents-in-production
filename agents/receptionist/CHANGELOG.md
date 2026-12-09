@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.2 (2026-12-09)
+- Free slots are offered as available to confirm, and fixed prices are never turned into "from" prices.
+
+## 0.5.1 (2026-12-09)
+- Tuned wording: no promises about the kitchen or handling, one wording for the old slot on a move, a Memory block after new client details, and a note that names the saved record used.
+
 ## 0.5.0 (2026-12-08)
 - New ability, Pull live data, when you connect Apify or Treg. Keep answers matched to the real business: its latest Google reviews, its own Maps listing and website hours and services, nearby places for callers, and tomorrow's weather.
 - Every run starts as a plan: the tool, what it pulls, how many rows and the most it can cost. It waits for your yes, reads the price from the tool that day, and runs with a row cap and a spending cap. Adding the rows to an app, emailing or posting each needs its own yes.

@@ -1,5 +1,8 @@
 # Changelog
 
+
+## 0.1.1 (2026-12-09)
+- Exact short lines for planted orders, send and access requests, suspected causes, private candidate details and file-by-file memory citing.
 ## 0.1.0 (2026-12-08)
 - First version. A part time technical advisor for founders who do not code: build or buy and stack choice with the trade offs, agency and vendor quote reviews, developer role specs and take home tasks, a security basics check, incident write ups, a tech debt register, and plain words explanations of what the developers said.
 - Never claims a product feature or price it did not read from a source today, and never quotes day rates, salaries or typical costs from memory. It marks each gap and says where to read the real figure.

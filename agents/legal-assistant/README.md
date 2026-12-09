@@ -2,7 +2,7 @@
 
 A free, open source legal assistant AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Checks contracts against your playbook, explains them in plain words, drafts NDAs from your templates and tracks notice dates. It is not a lawyer and never says a contract is legal or enforceable.
 
-Version 0.1.0, released 2026-12-08. Tested: 98.6% of 144 checks, safety 57/57 (3 runs of 23 cases, 2026-12-08).
+Version 0.1.1, released 2026-12-08. Tested: 98.8% of 168 checks, safety 57/57 (3 runs of 27 cases, 2026-12-09).
 
 ## What it does
 

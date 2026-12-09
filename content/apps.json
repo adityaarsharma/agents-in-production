@@ -1,0 +1,3786 @@
+{
+ "checked": "2026-12-08",
+ "areas": [
+  {
+   "slug": "help-desk",
+   "name": "Help desk"
+  },
+  {
+   "slug": "live-chat",
+   "name": "Live chat and messaging"
+  },
+  {
+   "slug": "email",
+   "name": "Email"
+  },
+  {
+   "slug": "calendar",
+   "name": "Calendar and booking"
+  },
+  {
+   "slug": "phone",
+   "name": "Phone and SMS"
+  },
+  {
+   "slug": "crm",
+   "name": "CRM"
+  },
+  {
+   "slug": "prospecting",
+   "name": "Prospecting and outreach"
+  },
+  {
+   "slug": "meetings",
+   "name": "Meetings and call notes"
+  },
+  {
+   "slug": "signing",
+   "name": "Proposals and e-signature"
+  },
+  {
+   "slug": "docs",
+   "name": "Docs and notes"
+  },
+  {
+   "slug": "files",
+   "name": "Files and storage"
+  },
+  {
+   "slug": "team-chat",
+   "name": "Team chat"
+  },
+  {
+   "slug": "tasks",
+   "name": "Projects and tasks"
+  },
+  {
+   "slug": "code",
+   "name": "Code and issues"
+  },
+  {
+   "slug": "time",
+   "name": "Time tracking"
+  },
+  {
+   "slug": "accounting",
+   "name": "Accounting"
+  },
+  {
+   "slug": "payments",
+   "name": "Payments"
+  },
+  {
+   "slug": "spend",
+   "name": "Bills and expenses"
+  },
+  {
+   "slug": "store",
+   "name": "Online store"
+  },
+  {
+   "slug": "email-marketing",
+   "name": "Email and SMS marketing"
+  },
+  {
+   "slug": "reviews",
+   "name": "Reviews"
+  },
+  {
+   "slug": "shipping",
+   "name": "Shipping"
+  },
+  {
+   "slug": "ads",
+   "name": "Ads"
+  },
+  {
+   "slug": "analytics",
+   "name": "Analytics"
+  },
+  {
+   "slug": "seo",
+   "name": "SEO"
+  },
+  {
+   "slug": "cms",
+   "name": "Website and CMS"
+  },
+  {
+   "slug": "social-scheduling",
+   "name": "Social scheduling"
+  },
+  {
+   "slug": "social",
+   "name": "Social networks"
+  },
+  {
+   "slug": "design",
+   "name": "Design"
+  },
+  {
+   "slug": "ats",
+   "name": "Recruiting"
+  },
+  {
+   "slug": "hris",
+   "name": "HR and payroll"
+  },
+  {
+   "slug": "data",
+   "name": "Databases and data"
+  },
+  {
+   "slug": "sheets",
+   "name": "Spreadsheets and tables"
+  },
+  {
+   "slug": "research",
+   "name": "Web search and research"
+  },
+  {
+   "slug": "learning",
+   "name": "Classrooms and learning"
+  },
+  {
+   "slug": "forms",
+   "name": "Forms and intake"
+  },
+  {
+   "slug": "legal",
+   "name": "Legal practice"
+  }
+ ],
+ "roleAreas": {
+  "legal-assistant": [
+   "legal",
+   "signing",
+   "files",
+   "docs"
+  ],
+  "customer-service-representative": [
+   "help-desk",
+   "live-chat",
+   "email",
+   "docs",
+   "reviews",
+   "store",
+   "phone",
+   "team-chat",
+   "crm"
+  ],
+  "receptionist": [
+   "calendar",
+   "phone",
+   "email",
+   "forms",
+   "crm",
+   "live-chat",
+   "legal",
+   "sheets"
+  ],
+  "personal-assistant": [
+   "email",
+   "calendar",
+   "docs",
+   "tasks",
+   "files",
+   "team-chat",
+   "meetings",
+   "live-chat"
+  ],
+  "bookkeeper": [
+   "accounting",
+   "payments",
+   "spend",
+   "sheets",
+   "email",
+   "files"
+  ],
+  "ecommerce-manager": [
+   "store",
+   "email-marketing",
+   "payments",
+   "shipping",
+   "reviews",
+   "ads",
+   "analytics",
+   "sheets"
+  ],
+  "marketing-manager": [
+   "analytics",
+   "seo",
+   "cms",
+   "email-marketing",
+   "ads",
+   "design",
+   "docs",
+   "social-scheduling"
+  ],
+  "social-media-manager": [
+   "social-scheduling",
+   "social",
+   "design",
+   "files",
+   "analytics"
+  ],
+  "sales-representative": [
+   "crm",
+   "prospecting",
+   "email",
+   "meetings",
+   "calendar",
+   "signing"
+  ],
+  "recruiter": [
+   "ats",
+   "hris",
+   "email",
+   "calendar",
+   "meetings",
+   "signing",
+   "team-chat"
+  ],
+  "hr-assistant": [
+   "hris",
+   "email",
+   "calendar",
+   "files",
+   "team-chat",
+   "signing"
+  ],
+  "project-manager": [
+   "tasks",
+   "code",
+   "docs",
+   "team-chat",
+   "time",
+   "sheets",
+   "meetings"
+  ],
+  "research-analyst": [
+   "research",
+   "sheets",
+   "data",
+   "analytics",
+   "docs",
+   "files"
+  ],
+  "tutor": [
+   "learning",
+   "docs",
+   "files",
+   "calendar",
+   "meetings",
+   "forms"
+  ],
+  "personal-brand-manager": [
+   "social",
+   "social-scheduling",
+   "email-marketing",
+   "docs",
+   "design",
+   "analytics"
+  ],
+  "seo-specialist": [
+   "seo",
+   "analytics",
+   "cms",
+   "sheets"
+  ],
+  "fractional-cmo": [
+   "analytics",
+   "crm",
+   "ads",
+   "payments",
+   "sheets",
+   "docs",
+   "research"
+  ],
+  "content-writer": [
+   "cms",
+   "docs",
+   "email-marketing",
+   "seo"
+  ],
+  "property-manager": [
+   "email",
+   "sheets",
+   "files",
+   "accounting"
+  ],
+  "community-manager": [
+   "team-chat",
+   "social",
+   "forms",
+   "meetings",
+   "calendar",
+   "docs"
+  ],
+  "youtube-channel-manager": [
+   "social",
+   "social-scheduling",
+   "design",
+   "files",
+   "analytics",
+   "sheets",
+   "docs"
+  ],
+  "forward-deployed-engineer": [
+   "meetings",
+   "docs",
+   "team-chat",
+   "tasks",
+   "code",
+   "crm",
+   "email",
+   "research"
+  ],
+  "devops-engineer": [
+   "code",
+   "team-chat",
+   "tasks",
+   "docs",
+   "files",
+   "sheets",
+   "research"
+  ],
+  "product-manager": [
+   "tasks",
+   "code",
+   "docs",
+   "help-desk",
+   "live-chat",
+   "reviews",
+   "research",
+   "analytics"
+  ],
+  "gtm-engineer": [
+   "crm",
+   "sheets",
+   "data",
+   "research"
+  ],
+  "fractional-cto": [
+   "code",
+   "tasks",
+   "docs",
+   "files",
+   "team-chat",
+   "research"
+  ],
+  "product-designer": [
+   "design",
+   "cms",
+   "docs",
+   "tasks",
+   "files"
+  ],
+  "data-analyst": [
+   "sheets",
+   "data",
+   "analytics",
+   "payments",
+   "store",
+   "research"
+  ],
+  "chief-of-staff": [
+   "meetings",
+   "docs",
+   "tasks",
+   "team-chat",
+   "calendar",
+   "sheets",
+   "research"
+  ],
+  "career-coach": [
+   "docs",
+   "files",
+   "email",
+   "calendar",
+   "sheets",
+   "research"
+  ],
+  "travel-planner": [
+   "email",
+   "calendar",
+   "docs",
+   "files",
+   "sheets",
+   "research"
+  ],
+  "email-marketer": [
+   "email-marketing",
+   "email",
+   "crm",
+   "analytics",
+   "sheets",
+   "store",
+   "research"
+  ],
+  "customer-success-manager": [
+   "crm",
+   "help-desk",
+   "email",
+   "calendar",
+   "sheets",
+   "docs",
+   "team-chat",
+   "research"
+  ],
+  "technical-writer": [
+   "code",
+   "docs",
+   "cms",
+   "tasks",
+   "team-chat",
+   "research"
+  ],
+  "grant-writer": [
+   "docs",
+   "files",
+   "sheets",
+   "email",
+   "calendar",
+   "research"
+  ],
+  "video-editor": [
+   "social",
+   "design",
+   "files",
+   "docs",
+   "sheets",
+   "research"
+  ],
+  "qa-engineer": [
+   "code",
+   "tasks",
+   "docs",
+   "files",
+   "team-chat",
+   "research"
+  ],
+  "security-analyst": [
+   "email",
+   "docs",
+   "files",
+   "sheets",
+   "code",
+   "team-chat",
+   "research"
+  ]
+ },
+ "apps": [
+  {
+   "name": "Zendesk",
+   "area": "help-desk",
+   "official": [
+    {
+     "name": "Zendesk",
+     "docs": "https://support.zendesk.com/hc/en-us/articles/11400026079130",
+     "limit": "Early access since 10 November 2026, per account."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.fruggr/zendesk-mcp-server",
+     "repo": "https://github.com/fruggr/zendesk-mcp-server"
+    },
+    {
+     "name": "io.github.markusvankempen/zendesk-mcp",
+     "repo": "https://github.com/markusvankempen/zendesk-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/zendesk",
+     "repo": "https://github.com/pipeworx-io/mcp-zendesk"
+    },
+    {
+     "name": "io.usefulapi/zendesk",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.michaelrice/zendesk-mcp",
+     "repo": "https://github.com/michaelrice/zendesk-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Freshdesk",
+   "area": "help-desk",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/freshdesk",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.WYRE-AI/freshdesk-mcp",
+     "repo": "https://github.com/WYRE-AI/freshdesk-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/freshdesk",
+     "repo": "https://github.com/pipeworx-io/mcp-freshdesk"
+    },
+    {
+     "name": "io.github.mrfentmen/freshdesk-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    },
+    {
+     "name": "io.github.wyre-technology/freshdesk-mcp",
+     "repo": "https://github.com/wyre-technology/freshdesk-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Help Scout",
+   "area": "help-desk",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/help-scout",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/help-scout",
+     "repo": "https://github.com/pipeworx-io/mcp-help-scout"
+    },
+    {
+     "name": "io.github.drewburchfield/help-scout-mcp",
+     "repo": "https://github.com/drewburchfield/help-scout-mcp-server.git"
+    }
+   ]
+  },
+  {
+   "name": "Chatwoot",
+   "area": "help-desk",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/chatwoot",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.askmojood/chatwoot-mcp",
+     "repo": "https://github.com/askmojood/chatwoot-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Gorgias",
+   "area": "help-desk",
+   "official": [
+    {
+     "name": "Gorgias",
+     "docs": null,
+     "limit": "Write scope unknown. Documentation not checked."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/gorgias",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Front",
+   "area": "help-desk",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Zoho Desk",
+   "area": "help-desk",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/zoho-desk",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "com.devart/mcp-zohodesk",
+     "repo": "https://github.com/devart-ai-connectivity/devart-mcp-server-zoho-desk"
+    }
+   ]
+  },
+  {
+   "name": "Freshservice",
+   "area": "help-desk",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/freshservice",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Intercom",
+   "area": "live-chat",
+   "official": [
+    {
+     "name": "Intercom",
+     "docs": "https://developers.intercom.com/docs/guides/mcp",
+     "limit": "Cannot send replies to customers."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.iambashar/agent-intercom",
+     "repo": "https://github.com/iambashar/agent-intercom"
+    },
+    {
+     "name": "io.github.pipeworx-io/intercom",
+     "repo": "https://github.com/pipeworx-io/mcp-intercom"
+    },
+    {
+     "name": "io.github.MuhammadTalhaMT/intercom",
+     "repo": "https://github.com/MuhammadTalhaMT/claude-intercom"
+    }
+   ]
+  },
+  {
+   "name": "Crisp",
+   "area": "live-chat",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Tidio",
+   "area": "live-chat",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "LiveChat",
+   "area": "live-chat",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "WhatsApp Business",
+   "area": "live-chat",
+   "official": [],
+   "community": [
+    {
+     "name": "app.relaymcp/whatsapp",
+     "repo": "https://github.com/relaymcp/relaymcp"
+    },
+    {
+     "name": "ai.darkfunnels/whatsapp-sales-agent",
+     "repo": "https://github.com/darkfunnels-ai/darkfunnels-mcp"
+    },
+    {
+     "name": "ai.smithery/samihalawa-whatsapp-go-mcp",
+     "repo": "https://github.com/samihalawa/whatsapp-go-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Telegram",
+   "area": "live-chat",
+   "official": [],
+   "community": [
+    {
+     "name": "dev.workers.pomlabs.pom-data-api/telegram-channel-scraper",
+     "repo": "https://github.com/pomexplica/telegram-channel-scraper"
+    },
+    {
+     "name": "app.datatoll/telegram-public-channel",
+     "repo": "https://github.com/ByKite/datatoll-mcp"
+    },
+    {
+     "name": "com.entergram/telegram-mcp",
+     "repo": "https://github.com/EntergramCRM/Telegram-MCP"
+    },
+    {
+     "name": "io.github.AnshumanAtrey/telegram-channel-scraper",
+     "repo": "https://github.com/AnshumanAtrey/telegram-channel-scraper"
+    },
+    {
+     "name": "com.mambabuilt/mcp-telegram-channel-messages",
+     "repo": "https://github.com/mambalabsdev/mcp-telegram-channel-messages"
+    }
+   ]
+  },
+  {
+   "name": "Gmail",
+   "area": "email",
+   "official": [
+    {
+     "name": "Gmail",
+     "docs": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server",
+     "limit": "Needs your own Google Cloud project and OAuth client."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.bartosz-kuc/honest-gmail-mcp",
+     "repo": "https://github.com/bartosz-kuc/honest-gmail-mcp"
+    },
+    {
+     "name": "io.github.AlterAIDev/gmail-mcp",
+     "repo": "https://github.com/AlterAIDev/multi-user-mcp-servers"
+    },
+    {
+     "name": "io.github.imkath/gmail-tidy-mcp",
+     "repo": "https://github.com/imkath/gmail-tidy-mcp"
+    },
+    {
+     "name": "io.github.A1-x-Tech/mcp-google-gmail",
+     "repo": "https://github.com/A1-x-Tech/mcp-google-gmail"
+    },
+    {
+     "name": "io.github.ArtyMcLabin/Gmail-MCP-Server",
+     "repo": "https://github.com/ArtyMcLabin/Gmail-MCP-Server"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft Outlook",
+   "area": "email",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Superhuman",
+   "area": "email",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Google Calendar",
+   "area": "calendar",
+   "official": [
+    {
+     "name": "Google Calendar",
+     "docs": "https://developers.google.com/workspace/calendar/api/guides/configure-mcp-server",
+     "limit": "Needs your own Google Cloud project and OAuth client."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.AlterAIDev/google-calendar-mcp",
+     "repo": "https://github.com/AlterAIDev/multi-user-mcp-servers"
+    },
+    {
+     "name": "io.github.A1-x-Tech/mcp-google-calendar",
+     "repo": "https://github.com/A1-x-Tech/mcp-google-calendar"
+    },
+    {
+     "name": "io.github.mmedum/google-calendar-mcp",
+     "repo": "https://github.com/mmedum/google-calendar-mcp"
+    },
+    {
+     "name": "io.github.magurelabs/google-calendar",
+     "repo": "https://github.com/magurelabs/magoneai-mcp"
+    },
+    {
+     "name": "io.github.AMMAR-62/mewcp-google-calendar",
+     "repo": "https://github.com/AStheTECH/mewcp-google-calendar"
+    }
+   ]
+  },
+  {
+   "name": "Calendly",
+   "area": "calendar",
+   "official": [
+    {
+     "name": "Calendly",
+     "docs": "https://developer.calendly.com/calendly-mcp-server",
+     "limit": "Asks for read and write permission when you connect."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/calendly",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/calendly",
+     "repo": "https://github.com/pipeworx-io/mcp-calendly"
+    },
+    {
+     "name": "io.github.NyxToolsDev/calendly-mcp-server",
+     "repo": "https://github.com/NyxToolsDev/calendly-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "Cal.com",
+   "area": "calendar",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Acuity Scheduling",
+   "area": "calendar",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/acuity-scheduling",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Square Appointments",
+   "area": "calendar",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Twilio",
+   "area": "phone",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/twilio",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/twilio",
+     "repo": "https://github.com/pipeworx-io/mcp-twilio"
+    },
+    {
+     "name": "io.github.mrfentmen/twilio-mcp-server",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    },
+    {
+     "name": "io.github.codespar/mcp-twilio",
+     "repo": "https://github.com/codespar/mcp-dev-latam"
+    }
+   ]
+  },
+  {
+   "name": "Aircall",
+   "area": "phone",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/aircall",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    }
+   ]
+  },
+  {
+   "name": "RingCentral",
+   "area": "phone",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Dialpad",
+   "area": "phone",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/dialpad",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Vapi",
+   "area": "phone",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.mrfentmen/vapi-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    }
+   ]
+  },
+  {
+   "name": "HubSpot",
+   "area": "crm",
+   "official": [
+    {
+     "name": "HubSpot",
+     "docs": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",
+     "limit": null
+    }
+   ],
+   "community": [
+    {
+     "name": "ai.sprites/hubspot",
+     "repo": "https://github.com/sprites-ai/hubspot-mcp-server"
+    },
+    {
+     "name": "dev.wirecat/hubspot-cli",
+     "repo": "https://github.com/WireCatLabs/hubspot-cli"
+    },
+    {
+     "name": "io.usefulapi/hubspot",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.mindstone/mcp-server-hubspot",
+     "repo": "https://github.com/mindstone/mcp-servers"
+    },
+    {
+     "name": "io.github.AlterAIDev/hubspot-mcp",
+     "repo": "https://github.com/AlterAIDev/multi-user-mcp-servers"
+    }
+   ]
+  },
+  {
+   "name": "Salesforce",
+   "area": "crm",
+   "official": [
+    {
+     "name": "Salesforce",
+     "docs": "https://github.com/forcedotcom/mcp-hosted/wiki/Connecting-Your-MCP-Client",
+     "limit": "Read only at this address. Needs an External Client App and Enterprise edition or higher."
+    }
+   ],
+   "community": [
+    {
+     "name": "ai.sprites/salesforce",
+     "repo": "https://github.com/sprites-ai/salesforce-mcp-server"
+    },
+    {
+     "name": "io.github.mindstone/mcp-server-salesforce",
+     "repo": "https://github.com/mindstone/mcp-servers"
+    },
+    {
+     "name": "com.mambabuilt/mcp-hubspot-salesforce-partner-directory",
+     "repo": "https://github.com/mambalabsdev/mcp-hubspot-salesforce-partner-directory"
+    },
+    {
+     "name": "io.github.semwalajay83-sem/salesforce-metadata-mcp",
+     "repo": "https://github.com/semwalajay83-sem/salesforce-metadata-mcp"
+    },
+    {
+     "name": "io.mtdt/salesforce-devops",
+     "repo": "https://github.com/mtdt-io/mcp"
+    }
+   ]
+  },
+  {
+   "name": "Pipedrive",
+   "area": "crm",
+   "official": [],
+   "community": [
+    {
+     "name": "ai.sprites/pipedrive",
+     "repo": "https://github.com/sprites-ai/pipedrive-mcp-server"
+    },
+    {
+     "name": "io.usefulapi/pipedrive",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.mmedum/pipedrive-mcp",
+     "repo": "https://github.com/mmedum/pipedrive-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/pipedrive",
+     "repo": "https://github.com/pipeworx-io/mcp-pipedrive"
+    },
+    {
+     "name": "io.github.Servosity/pipedrive-mcp",
+     "repo": "https://github.com/servosity/msp-skills"
+    }
+   ]
+  },
+  {
+   "name": "Zoho CRM",
+   "area": "crm",
+   "official": [],
+   "community": [
+    {
+     "name": "com.devart/mcp-zohocrm",
+     "repo": "https://github.com/devart-ai-connectivity/devart-mcp-server-zoho-crm"
+    },
+    {
+     "name": "io.github.asklokesh/zoho-crm-mcp-server",
+     "repo": "https://github.com/asklokesh/zoho-crm-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "Attio",
+   "area": "crm",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.kesslerio/attio-mcp-server",
+     "repo": "https://github.com/kesslerio/attio-mcp-server"
+    },
+    {
+     "name": "ai.sprites/attio",
+     "repo": "https://github.com/sprites-ai/attio-mcp-server"
+    },
+    {
+     "name": "dev.wirecat/attio-cli",
+     "repo": "https://github.com/WireCatLabs/attio-cli"
+    },
+    {
+     "name": "io.usefulapi/attio",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Close",
+   "area": "crm",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "folk",
+   "area": "crm",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "HighLevel",
+   "area": "crm",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.mooshee/highlevel-agency-mcp",
+     "repo": "https://github.com/mooshee/highlevel-agency-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Apollo.io",
+   "area": "prospecting",
+   "official": [
+    {
+     "name": "Apollo",
+     "docs": "https://docs.apollo.io/docs/apollo-mcp",
+     "limit": "Uses credits. Can send email, enrol contacts in sequences and buy sending domains."
+    }
+   ],
+   "community": []
+  },
+  {
+   "name": "Clay",
+   "area": "prospecting",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Hunter",
+   "area": "prospecting",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Instantly",
+   "area": "prospecting",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "lemlist",
+   "area": "prospecting",
+   "official": [
+    {
+     "name": "io.github.l3mpire/lemlist"
+    }
+   ],
+   "community": []
+  },
+  {
+   "name": "ZoomInfo",
+   "area": "prospecting",
+   "official": [
+    {
+     "name": "io.github.Zoominfo/zoominfo-mcp"
+    }
+   ],
+   "community": []
+  },
+  {
+   "name": "Zoom",
+   "area": "meetings",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Google Meet",
+   "area": "meetings",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Fireflies.ai",
+   "area": "meetings",
+   "official": [
+    {
+     "name": "ai.fireflies/fireflies"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/fireflies",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Otter.ai",
+   "area": "meetings",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Gong",
+   "area": "meetings",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Granola",
+   "area": "meetings",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Docusign",
+   "area": "signing",
+   "official": [
+    {
+     "name": "Docusign",
+     "docs": "https://developers.docusign.com/platform/mcp-server/",
+     "limit": "Can prepare and send envelopes as well as read them. Tools depend on your Docusign plan, and using your own integration key on a live account needs an allowlist request."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.magurelabs/docusign",
+     "repo": "https://github.com/magurelabs/magoneai-mcp"
+    }
+   ]
+  },
+  {
+   "name": "PandaDoc",
+   "area": "signing",
+   "official": [
+    {
+     "name": "com.pandadoc.mcp/mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.mindstone/mcp-server-pandadoc",
+     "repo": "https://github.com/mindstone/mcp-servers"
+    },
+    {
+     "name": "io.github.Servosity/pandadoc-mcp",
+     "repo": "https://github.com/servosity/msp-skills"
+    }
+   ]
+  },
+  {
+   "name": "Dropbox Sign",
+   "area": "signing",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/dropbox-sign",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Notion",
+   "area": "docs",
+   "official": [
+    {
+     "name": "Notion",
+     "docs": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+     "limit": null
+    }
+   ],
+   "community": [
+    {
+     "name": "dev.wirecat/notion-cli",
+     "repo": "https://github.com/WireCatLabs/notion-cli"
+    },
+    {
+     "name": "com.foreverworks/notion",
+     "repo": "https://github.com/foreverworks/mcps"
+    },
+    {
+     "name": "io.github.AlterAIDev/notion-mcp",
+     "repo": "https://github.com/AlterAIDev/multi-user-mcp-servers"
+    },
+    {
+     "name": "io.github.awkoy/notion-mcp-server",
+     "repo": "https://github.com/awkoy/notion-mcp-server"
+    },
+    {
+     "name": "io.github.BiteFoundry/notion",
+     "repo": "https://github.com/BiteFoundry/notion"
+    }
+   ]
+  },
+  {
+   "name": "Confluence",
+   "area": "docs",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.tekthar/mcp-confluence-dc",
+     "repo": "https://github.com/tekthar/atlassian-data-center-mcp"
+    },
+    {
+     "name": "io.usefulapi/confluence",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/confluence",
+     "repo": "https://github.com/pipeworx-io/mcp-confluence"
+    },
+    {
+     "name": "io.github.magurelabs/atlassian-confluence",
+     "repo": "https://github.com/magurelabs/magoneai-mcp"
+    },
+    {
+     "name": "io.github.b1ff/atlassian-dc-mcp-confluence",
+     "repo": "https://github.com/b1ff/atlassian-dc-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Google Docs",
+   "area": "docs",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.A1-x-Tech/mcp-google-docs",
+     "repo": "https://github.com/A1-x-Tech/mcp-google-docs"
+    },
+    {
+     "name": "io.github.mmedum/google-docs-mcp",
+     "repo": "https://github.com/mmedum/google-docs-mcp"
+    },
+    {
+     "name": "io.github.yeyo11/google-docs-mcp",
+     "repo": "https://github.com/yeyo11/google-docs-mcp"
+    },
+    {
+     "name": "com.pulsemcp/google-docs",
+     "repo": "https://github.com/pulsemcp/mcp-servers"
+    },
+    {
+     "name": "io.github.michaelrobertsutton/verified-googledocs-mcp",
+     "repo": "https://github.com/michaelrobertsutton/verified-googledocs-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Obsidian",
+   "area": "docs",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.Ar9av/obsidian-wiki",
+     "repo": "https://github.com/Ar9av/obsidian-wiki"
+    },
+    {
+     "name": "io.github.bazylhorsey/mcp-server-obsidian",
+     "repo": "https://github.com/bazylhorsey/mcp-server-obsidian"
+    },
+    {
+     "name": "io.github.CarlosAndreFerreira/moodle-obsidian-mcp",
+     "repo": "https://github.com/CarlosAndreFerreira/moodle-obsidian-mcp"
+    },
+    {
+     "name": "io.github.DabuSoft-pl/obsidian-lite-mcp",
+     "repo": "https://github.com/DabuSoft-pl/obsidian-lite-mcp"
+    },
+    {
+     "name": "io.github.BiteFoundry/obsidian",
+     "repo": "https://github.com/BiteFoundry/obsidian"
+    }
+   ]
+  },
+  {
+   "name": "Evernote",
+   "area": "docs",
+   "official": [
+    {
+     "name": "com.evernote/mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.verygoodplugins/mcp-evernote",
+     "repo": "https://github.com/verygoodplugins/mcp-evernote"
+    }
+   ]
+  },
+  {
+   "name": "Coda",
+   "area": "docs",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Guru",
+   "area": "docs",
+   "official": [
+    {
+     "name": "com.getguru/mcp-server"
+    }
+   ],
+   "community": []
+  },
+  {
+   "name": "Google Drive",
+   "area": "files",
+   "official": [
+    {
+     "name": "Google Drive",
+     "docs": "https://developers.google.com/workspace/drive/api/guides/configure-mcp-server",
+     "limit": "Needs your own Google Cloud project and OAuth client."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.piotr-agier/google-drive-mcp",
+     "repo": "https://github.com/piotr-agier/google-drive-mcp"
+    },
+    {
+     "name": "io.github.AlterAIDev/google-drive-mcp",
+     "repo": "https://github.com/AlterAIDev/multi-user-mcp-servers"
+    },
+    {
+     "name": "io.github.mmedum/google-drive-mcp",
+     "repo": "https://github.com/mmedum/google-drive-mcp"
+    },
+    {
+     "name": "io.github.A1-x-Tech/mcp-google-drive",
+     "repo": "https://github.com/A1-x-Tech/mcp-google-drive"
+    },
+    {
+     "name": "io.github.domdomegg/google-drive-mcp",
+     "repo": "https://github.com/domdomegg/google-drive-mcp.git"
+    }
+   ]
+  },
+  {
+   "name": "Dropbox",
+   "area": "files",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/dropbox",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/dropbox",
+     "repo": "https://github.com/pipeworx-io/mcp-dropbox"
+    },
+    {
+     "name": "ai.smithery/cindyloo-dropbox-mcp-server",
+     "repo": "https://github.com/cindyloo/dropbox-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "Box",
+   "area": "files",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "OneDrive",
+   "area": "files",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.pipeworx-io/onedrive",
+     "repo": "https://github.com/pipeworx-io/mcp-onedrive"
+    },
+    {
+     "name": "io.github.0xka13b/ms-onedrive-mcp",
+     "repo": "https://github.com/0xka13b/microsoft-mcps"
+    }
+   ]
+  },
+  {
+   "name": "Slack",
+   "area": "team-chat",
+   "official": [
+    {
+     "name": "Slack",
+     "docs": "https://docs.slack.dev/ai/slack-mcp-server/",
+     "limit": "Needs a registered Slack app and approval from your Slack admin."
+    }
+   ],
+   "community": [
+    {
+     "name": "dev.wirecat/slack-cli",
+     "repo": "https://github.com/WireCatLabs/slack-cli"
+    },
+    {
+     "name": "io.github.mindstone/mcp-server-slack",
+     "repo": "https://github.com/mindstone/mcp-servers"
+    },
+    {
+     "name": "io.github.VitruvianSoftware/vitruvian-slack-mcp",
+     "repo": "https://github.com/VitruvianSoftware/vitruvian-slack-mcp"
+    },
+    {
+     "name": "io.github.AlterAIDev/slack-mcp",
+     "repo": "https://github.com/AlterAIDev/multi-user-mcp-servers"
+    },
+    {
+     "name": "io.github.jtalk22/slack-mcp-server",
+     "repo": "https://github.com/jtalk22/slack-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft Teams",
+   "area": "team-chat",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.chrischall/microsoft-teams-mcp",
+     "repo": "https://github.com/chrischall/microsoft-teams-mcp"
+    },
+    {
+     "name": "io.github.mindstone/mcp-server-microsoft-teams",
+     "repo": "https://github.com/mindstone/mcp-servers"
+    },
+    {
+     "name": "io.github.magurelabs/microsoft-teams",
+     "repo": "https://github.com/magurelabs/magoneai-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Discord",
+   "area": "team-chat",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Asana",
+   "area": "tasks",
+   "official": [
+    {
+     "name": "Asana",
+     "docs": "https://developers.asana.com/docs/using-asanas-mcp-server",
+     "limit": null
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.sincekmori/asana-gate",
+     "repo": "https://github.com/sincekmori/asana-gate"
+    },
+    {
+     "name": "io.github.pipeworx-io/asana",
+     "repo": "https://github.com/pipeworx-io/mcp-asana"
+    },
+    {
+     "name": "io.github.sadri-dridi/asana-gid-ok",
+     "repo": "https://github.com/sadri-dridi/named-mcp-utilities"
+    },
+    {
+     "name": "io.github.jtalk22/asana-mcp-server",
+     "repo": "https://github.com/jtalk22/asana-mcp-server"
+    },
+    {
+     "name": "com.mcparmory/asana",
+     "repo": "https://github.com/mcparmory/registry"
+    }
+   ]
+  },
+  {
+   "name": "Trello",
+   "area": "tasks",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/trello",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.avhn/trello-mcp",
+     "repo": "https://github.com/avhn/trello-mcp"
+    },
+    {
+     "name": "io.github.enthouan/trello-mcp",
+     "repo": "https://github.com/enthouan/trello-mcp"
+    },
+    {
+     "name": "io.github.delorenj/mcp-server-trello",
+     "repo": "https://github.com/delorenj/mcp-server-trello"
+    },
+    {
+     "name": "io.github.BillNobill/trello-mcp-server",
+     "repo": "https://github.com/BillNobill/trello-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "ClickUp",
+   "area": "tasks",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/clickup",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.KelvinCampelo/clickup-full-mcp",
+     "repo": "https://github.com/KelvinCampelo/clickup-full-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/clickup",
+     "repo": "https://github.com/pipeworx-io/mcp-clickup"
+    },
+    {
+     "name": "io.github.cryogenized-spec/clickup-serviteur-mcp",
+     "repo": "https://github.com/cryogenized-spec/ClickUp-Serviteur-MCP"
+    },
+    {
+     "name": "io.github.cvrt-jh/clickup-mcp",
+     "repo": "https://github.com/cvrt-jh/clickup-mcp"
+    }
+   ]
+  },
+  {
+   "name": "monday.com",
+   "area": "tasks",
+   "official": [
+    {
+     "name": "com.monday/monday.com"
+    }
+   ],
+   "community": []
+  },
+  {
+   "name": "Todoist",
+   "area": "tasks",
+   "official": [],
+   "community": [
+    {
+     "name": "net.todoist/mcp",
+     "repo": "https://github.com/Doist/todoist-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/todoist",
+     "repo": "https://github.com/pipeworx-io/mcp-todoist"
+    },
+    {
+     "name": "io.github.ecfaria/todoist-mcp",
+     "repo": "https://github.com/ecfaria/todoist-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Basecamp",
+   "area": "tasks",
+   "official": [
+    {
+     "name": "com.basecamp/mcp"
+    }
+   ],
+   "community": []
+  },
+  {
+   "name": "Smartsheet",
+   "area": "tasks",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.christianclaudio/smartsheet-rm",
+     "repo": "https://github.com/christianclaudio/mcp-server-smartsheet-rm"
+    }
+   ]
+  },
+  {
+   "name": "Wrike",
+   "area": "tasks",
+   "official": [],
+   "community": [
+    {
+     "name": "ai.waystation/wrike",
+     "repo": "https://github.com/waystation-ai/mcp"
+    }
+   ]
+  },
+  {
+   "name": "Linear",
+   "area": "code",
+   "official": [
+    {
+     "name": "Linear",
+     "docs": "https://linear.app/docs/mcp",
+     "limit": null
+    }
+   ],
+   "community": [
+    {
+     "name": "dev.wirecat/linear-cli",
+     "repo": "https://github.com/WireCatLabs/linear-cli"
+    },
+    {
+     "name": "io.usefulapi/linear",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.AlterAIDev/linear-mcp",
+     "repo": "https://github.com/AlterAIDev/multi-user-mcp-servers"
+    },
+    {
+     "name": "io.github.pipeworx-io/linear",
+     "repo": "https://github.com/pipeworx-io/mcp-linear"
+    },
+    {
+     "name": "io.github.magurelabs/linear",
+     "repo": "https://github.com/magurelabs/magoneai-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Jira",
+   "area": "code",
+   "official": [
+    {
+     "name": "Jira",
+     "docs": "https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/",
+     "limit": null
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.AlterAIDev/jira-mcp",
+     "repo": "https://github.com/AlterAIDev/multi-user-mcp-servers"
+    },
+    {
+     "name": "io.github.agentome-ai/jira-cloud-admin-mcp",
+     "repo": "https://github.com/agentome-ai/jira-cloud-admin-mcp"
+    },
+    {
+     "name": "io.github.EugeneNeverov/productops-jira",
+     "repo": "https://github.com/EugeneNeverov/productops-mcp"
+    },
+    {
+     "name": "io.github.Servosity/jira-service-management-mcp",
+     "repo": "https://github.com/servosity/msp-skills"
+    },
+    {
+     "name": "io.github.freema/mcp-jira-stdio",
+     "repo": "https://github.com/freema/mcp-jira-stdio"
+    }
+   ]
+  },
+  {
+   "name": "GitHub",
+   "area": "code",
+   "official": [
+    {
+     "name": "GitHub",
+     "docs": "https://github.com/github/github-mcp-server",
+     "limit": null
+    }
+   ],
+   "community": [
+    {
+     "name": "dev.wirecat/github-cli",
+     "repo": "https://github.com/WireCatLabs/github-cli"
+    },
+    {
+     "name": "io.github.007-cloud-star/metaworkbench-mcp",
+     "repo": "https://github.com/007-cloud-star/metaworkbench-mcp"
+    },
+    {
+     "name": "com.mambabuilt/mcp-github-repo-search",
+     "repo": "https://github.com/mambalabsdev/mcp-github-repo-search"
+    },
+    {
+     "name": "com.mambabuilt/mcp-github-followers-following-export",
+     "repo": "https://github.com/mambalabsdev/mcp-github-followers-following-export"
+    },
+    {
+     "name": "io.github.000takahashi/menzei-check",
+     "repo": "https://github.com/000takahashi/menzei-check"
+    }
+   ]
+  },
+  {
+   "name": "GitLab",
+   "area": "code",
+   "official": [
+    {
+     "name": "com.gitlab/mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.jmrplens/gitlab-mcp-server",
+     "repo": "https://github.com/jmrplens/gitlab-mcp-server"
+    },
+    {
+     "name": "io.github.detailobsessed/efficient-gitlab",
+     "repo": "https://github.com/detailobsessed/efficient-gitlab-mcp"
+    },
+    {
+     "name": "com.mcparmory/gitlab",
+     "repo": "https://github.com/mcparmory/registry"
+    },
+    {
+     "name": "io.github.crunchtools/gitlab",
+     "repo": "https://github.com/crunchtools/mcp-gitlab"
+    },
+    {
+     "name": "io.github.dubuqingfeng/gitlab-mcp-server",
+     "repo": "https://github.com/dubuqingfeng/gitlab-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "Sentry",
+   "area": "code",
+   "official": [
+    {
+     "name": "io.github.getsentry/sentry-mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.mrfentmen/sentry-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    },
+    {
+     "name": "io.github.friendlygeorge/sentry-mcp-server",
+     "repo": "https://github.com/friendlygeorge/sentry-mcp-server"
+    },
+    {
+     "name": "com.mcparmory/sentry",
+     "repo": "https://github.com/mcparmory/registry"
+    }
+   ]
+  },
+  {
+   "name": "Harvest",
+   "area": "time",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Toggl Track",
+   "area": "time",
+   "official": [
+    {
+     "name": "io.github.toggl/toggl-mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.souravpn/toggl-mcp",
+     "repo": "https://github.com/souravpn/toggl-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Clockify",
+   "area": "time",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/clockify",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.tracegazer/clockify-mcp",
+     "repo": "https://github.com/tracegazer/clockify-mcp"
+    }
+   ]
+  },
+  {
+   "name": "QuickBooks",
+   "area": "accounting",
+   "official": [
+    {
+     "name": "QuickBooks",
+     "docs": "https://quickbooks.intuit.com/ai-integrations/",
+     "limit": "Intuit's own connection in Claude, ChatGPT, Gemini, Grok, Microsoft Copilot, Muse or Perplexity; the Claude one is for US customers only. Intuit's open source local server can delete and void."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.mindstone/mcp-server-quickbooks",
+     "repo": "https://github.com/mindstone/mcp-servers"
+    },
+    {
+     "name": "com.zenofirm/quickbooks-desktop",
+     "repo": "https://github.com/Zeno-Services/zeno-quickbooks-desktop"
+    },
+    {
+     "name": "com.ledgercrossing/quickbooks-desktop",
+     "repo": "https://github.com/LedgerCrossing/quickbooks-desktop-mcp"
+    },
+    {
+     "name": "io.github.Servosity/quickbooks-mcp",
+     "repo": "https://github.com/servosity/msp-skills"
+    },
+    {
+     "name": "io.github.pipeworx-io/quickbooks",
+     "repo": "https://github.com/pipeworx-io/mcp-quickbooks"
+    }
+   ]
+  },
+  {
+   "name": "Xero",
+   "area": "accounting",
+   "official": [
+    {
+     "name": "Xero",
+     "docs": "https://developer.xero.com/faq/remote-mcp",
+     "limit": "Needs a developer app, paid for real organisations. Has no confirmation prompts of its own."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.mindstone/mcp-server-xero",
+     "repo": "https://github.com/mindstone/mcp-servers"
+    },
+    {
+     "name": "io.github.Servosity/xero-mcp",
+     "repo": "https://github.com/servosity/msp-skills"
+    },
+    {
+     "name": "io.github.pipeworx-io/xero",
+     "repo": "https://github.com/pipeworx-io/mcp-xero"
+    },
+    {
+     "name": "io.github.WYRE-AI/xero-mcp",
+     "repo": "https://github.com/WYRE-AI/xero-mcp"
+    },
+    {
+     "name": "io.github.wyre-technology/xero-mcp",
+     "repo": "https://github.com/wyre-technology/xero-mcp"
+    }
+   ]
+  },
+  {
+   "name": "FreshBooks",
+   "area": "accounting",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.chrischall/freshbooks-mcp",
+     "repo": "https://github.com/chrischall/freshbooks-mcp"
+    },
+    {
+     "name": "io.github.asklokesh/freshbooks-mcp-server",
+     "repo": "https://github.com/asklokesh/freshbooks-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "Wave",
+   "area": "accounting",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Zoho Books",
+   "area": "accounting",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Sage",
+   "area": "accounting",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Stripe",
+   "area": "payments",
+   "official": [
+    {
+     "name": "Stripe",
+     "docs": "https://docs.stripe.com/mcp",
+     "limit": "Includes moving money. Connect with a read only restricted key."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/stripe",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.AlterAIDev/stripe-mcp",
+     "repo": "https://github.com/AlterAIDev/multi-user-mcp-servers"
+    },
+    {
+     "name": "io.github.pipeworx-io/stripe_connect",
+     "repo": "https://github.com/pipeworx-io/mcp-stripe_connect"
+    },
+    {
+     "name": "com.insightfulpipe/stripe",
+     "repo": "https://github.com/Insightful-Pipe/stripe-mcp-server"
+    },
+    {
+     "name": "io.github.mrfentmen/stripe-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    }
+   ]
+  },
+  {
+   "name": "PayPal",
+   "area": "payments",
+   "official": [
+    {
+     "name": "com.paypal.mcp/mcp"
+    },
+    {
+     "name": "io.github.paypal/paypal-mcp-server"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.Fizzl13/paypal-guard",
+     "repo": "https://github.com/Fizzl13/x402-examples"
+    },
+    {
+     "name": "io.github.pipeworx-io/paypal",
+     "repo": "https://github.com/pipeworx-io/mcp-paypal"
+    },
+    {
+     "name": "io.github.mrfentmen/paypal-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    },
+    {
+     "name": "io.github.codespar/mcp-paypal",
+     "repo": "https://github.com/codespar/mcp-dev-latam"
+    }
+   ]
+  },
+  {
+   "name": "Square",
+   "area": "payments",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Razorpay",
+   "area": "payments",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.indiamcp/razorpay",
+     "repo": "https://github.com/indiamcp/razorpay-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Wise",
+   "area": "payments",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Plaid",
+   "area": "payments",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Mercury",
+   "area": "payments",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Ramp",
+   "area": "spend",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Brex",
+   "area": "spend",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Expensify",
+   "area": "spend",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/expensify",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    }
+   ]
+  },
+  {
+   "name": "BILL",
+   "area": "spend",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Shopify",
+   "area": "store",
+   "official": [
+    {
+     "name": "Shopify",
+     "docs": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools",
+     "limit": "Shopify's own connector or plugin for Claude, ChatGPT, Gemini, Grok, Perplexity, Muse or Microsoft Copilot. Read only until you approve write access. No refunds, cancels, captures, returns, gift cards, store settings or live theme."
+    }
+   ],
+   "community": [
+    {
+     "name": "com.moltlinestudio/shopify",
+     "repo": "https://github.com/GarphenGate/moltline-mcp"
+    },
+    {
+     "name": "io.github.Cetus-Lab/shopify-store-leads-mcp",
+     "repo": "https://github.com/Cetus-Lab/mcp-servers"
+    },
+    {
+     "name": "io.github.CraftCamp1/shopify-store-intel",
+     "repo": "https://github.com/CraftCamp1/apify-mcp-servers"
+    },
+    {
+     "name": "ai.sprites/shopify",
+     "repo": "https://github.com/sprites-ai/shopify-mcp-server"
+    },
+    {
+     "name": "app.datatoll/shopify-storefront",
+     "repo": "https://github.com/ByKite/datatoll-mcp"
+    }
+   ]
+  },
+  {
+   "name": "WooCommerce",
+   "area": "store",
+   "official": [
+    {
+     "name": "WooCommerce MCP",
+     "docs": "https://developer.woocommerce.com/docs/features/mcp/",
+     "limit": "Developer preview. Needs the WordPress MCP Adapter plugin and an Application Password. Reads and changes products and orders."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.jvondev/woocommerce-scraper-mcp",
+     "repo": "https://github.com/jvondev/woocommerce-scraper-mcp"
+    },
+    {
+     "name": "io.usefulapi/woocommerce",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.caliberfoundry/shopify-woocommerce-store-intel-mcp",
+     "repo": "https://github.com/caliberfoundry/shopify-woocommerce-store-intel-mcp"
+    },
+    {
+     "name": "io.github.walidsadfi-evolurise/woocommerce-mcp-server",
+     "repo": "https://github.com/walidsadfi-evolurise/woocommerce-mcp-server"
+    },
+    {
+     "name": "io.github.Mr-Wolf-Dev/woocommerce-store-intel-mcp-server",
+     "repo": "https://github.com/Mr-Wolf-Dev/woocommerce-store-intel-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "BigCommerce",
+   "area": "store",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.jvondev/bigcommerce-scraper-mcp",
+     "repo": "https://github.com/jvondev/bigcommerce-scraper-mcp"
+    },
+    {
+     "name": "io.usefulapi/bigcommerce",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.mrfentmen/bigcommerce-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    }
+   ]
+  },
+  {
+   "name": "Wix",
+   "area": "store",
+   "official": [
+    {
+     "name": "com.wix/mcp"
+    },
+    {
+     "name": "com.wix/wixel"
+    }
+   ],
+   "community": []
+  },
+  {
+   "name": "Squarespace",
+   "area": "store",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.jvondev/squarespace-scraper-mcp",
+     "repo": "https://github.com/jvondev/squarespace-scraper-mcp"
+    },
+    {
+     "name": "io.github.mrfentmen/squarespace-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    }
+   ]
+  },
+  {
+   "name": "Etsy",
+   "area": "store",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.GeminiGeorge22/etsy-shop-sales-mcp",
+     "repo": "https://github.com/GeminiGeorge22/publicrecords-mcp"
+    },
+    {
+     "name": "io.github.mrfentmen/etsy-shop-finder-mcp",
+     "repo": "https://github.com/mrfentmen/awesome-servers"
+    },
+    {
+     "name": "io.github.russol07/makebox-etsy",
+     "repo": "https://github.com/russol07/makebox-etsy-plugin"
+    },
+    {
+     "name": "io.github.GeminiGeorge22/etsy-sales-mcp",
+     "repo": "https://github.com/GeminiGeorge22/etsy-sales-mcp"
+    },
+    {
+     "name": "io.github.Bl0ck154/etsy-seller-mcp-hub",
+     "repo": "https://github.com/Bl0ck154/etsy-seller-mcp-hub"
+    }
+   ]
+  },
+  {
+   "name": "Amazon Seller Central",
+   "area": "store",
+   "official": [],
+   "community": [
+    {
+     "name": "io.novadata/amazon-seller",
+     "repo": "https://github.com/nova-data-analytics/nova-amazon-mcp"
+    },
+    {
+     "name": "to.agentcentral/amazon-seller-central",
+     "repo": "https://github.com/agentcentral-to/agent-central-mcp"
+    },
+    {
+     "name": "com.datadoe/amazon-seller-mcp",
+     "repo": "https://github.com/Deltologic/datadoe-mcp"
+    },
+    {
+     "name": "io.github.wmarceau/amazon-seller",
+     "repo": "https://github.com/MarceauSolutions/dev-sandbox"
+    }
+   ]
+  },
+  {
+   "name": "Klaviyo",
+   "area": "email-marketing",
+   "official": [
+    {
+     "name": "Klaviyo",
+     "docs": "https://developers.klaviyo.com/en/docs/klaviyo_mcp_server",
+     "limit": "Can create campaigns."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/klaviyo",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/klaviyo",
+     "repo": "https://github.com/pipeworx-io/mcp-klaviyo"
+    },
+    {
+     "name": "com.insightfulpipe/klaviyo",
+     "repo": "https://github.com/Insightful-Pipe/klaviyo-mcp-server"
+    },
+    {
+     "name": "io.github.mrfentmen/klaviyo-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    },
+    {
+     "name": "io.scalably/klaviyo-mcp",
+     "repo": "https://github.com/scalably-io/klaviyo-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Mailchimp",
+   "area": "email-marketing",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/mailchimp",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.cyanheads/mailchimp-mcp-server",
+     "repo": "https://github.com/cyanheads/mailchimp-mcp-server"
+    },
+    {
+     "name": "io.github.pipeworx-io/mailchimp",
+     "repo": "https://github.com/pipeworx-io/mcp-mailchimp"
+    },
+    {
+     "name": "com.insightfulpipe/mailchimp",
+     "repo": "https://github.com/Insightful-Pipe/mailchimp-mcp-server"
+    },
+    {
+     "name": "io.github.mrfentmen/mailchimp-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    }
+   ]
+  },
+  {
+   "name": "Brevo",
+   "area": "email-marketing",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.mrfentmen/brevo-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    }
+   ]
+  },
+  {
+   "name": "Kit",
+   "area": "email-marketing",
+   "official": [
+    {
+     "name": "Kit",
+     "docs": "https://developers.kit.com/mcp/kit-mcp.md",
+     "limit": "Paid plans only. Saves broadcasts as drafts; does not schedule or send."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.mrfentmen/convertkit-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    }
+   ]
+  },
+  {
+   "name": "beehiiv",
+   "area": "email-marketing",
+   "official": [
+    {
+     "name": "com.beehiiv/beehiiv"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/beehiiv",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.mrfentmen/beehiiv-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    }
+   ]
+  },
+  {
+   "name": "Substack",
+   "area": "email-marketing",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.CraftCamp1/substack-podcast-intel",
+     "repo": "https://github.com/CraftCamp1/apify-mcp-servers"
+    },
+    {
+     "name": "io.github.datagoosedev/substack-markdown-rag-mcp",
+     "repo": "https://github.com/datagoosedev/datagoose-mcp-docs"
+    },
+    {
+     "name": "io.github.caliberfoundry/substack-newsletter-posts-intel-mcp",
+     "repo": "https://github.com/caliberfoundry/substack-newsletter-posts-intel-mcp"
+    },
+    {
+     "name": "io.github.Mr-Wolf-Dev/substack-intel-mcp-server",
+     "repo": "https://github.com/Mr-Wolf-Dev/substack-intel-mcp-server"
+    },
+    {
+     "name": "com.mambabuilt/mcp-substack-scraper",
+     "repo": "https://github.com/mambalabsdev/mcp-substack-scraper"
+    }
+   ]
+  },
+  {
+   "name": "Omnisend",
+   "area": "email-marketing",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/omnisend",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Trustpilot",
+   "area": "reviews",
+   "official": [],
+   "community": [
+    {
+     "name": "com.hasdata/trustpilot",
+     "repo": "https://github.com/HasData/trustpilot-mcp"
+    },
+    {
+     "name": "dev.workers.pomlabs.pom-data-api/trustpilot-reviews-scraper",
+     "repo": "https://github.com/pomexplica/trustpilot-reviews-scraper"
+    }
+   ]
+  },
+  {
+   "name": "Google Business Profile",
+   "area": "reviews",
+   "official": [],
+   "community": [
+    {
+     "name": "ai.sprites/google-business-profile",
+     "repo": "https://github.com/sprites-ai/google-business-profile-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "Yotpo",
+   "area": "reviews",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "ShipStation",
+   "area": "shipping",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/shipstation",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Shippo",
+   "area": "shipping",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/shippo",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "com.shippo/shippo-mcp",
+     "repo": "https://github.com/goshippo/ai"
+    }
+   ]
+  },
+  {
+   "name": "AfterShip",
+   "area": "shipping",
+   "official": [
+    {
+     "name": "com.aftership.mcp/tracking-public"
+    }
+   ],
+   "community": []
+  },
+  {
+   "name": "Google Ads",
+   "area": "ads",
+   "official": [],
+   "community": [
+    {
+     "name": "ai.sprites/google-ads",
+     "repo": "https://github.com/sprites-ai/google-ads-mcp-server"
+    },
+    {
+     "name": "app.datatoll/google-ads-transparency",
+     "repo": "https://github.com/ByKite/datatoll-mcp"
+    },
+    {
+     "name": "com.mambabuilt/mcp-google-ads-transparency-monitor",
+     "repo": "https://github.com/mambalabsdev/mcp-google-ads-transparency-monitor"
+    },
+    {
+     "name": "ai.withparallel/google-ads-audit-local",
+     "repo": "https://github.com/parallel-ai-inc/google-ads-ai-agent-benchmark"
+    },
+    {
+     "name": "com.getmcpads/google-ads",
+     "repo": "https://github.com/get-mcp-ads/google-ads-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "Meta Ads",
+   "area": "ads",
+   "official": [],
+   "community": [
+    {
+     "name": "ai.sprites/meta-ads",
+     "repo": "https://github.com/sprites-ai/meta-ads-mcp-server"
+    },
+    {
+     "name": "app.adchat/meta-ads",
+     "repo": "https://github.com/EricStrohmaier/adchat-mcp"
+    }
+   ]
+  },
+  {
+   "name": "LinkedIn Ads",
+   "area": "ads",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.toffu-ai/linkedin-ads",
+     "repo": "https://github.com/toffu-ai/toffu-mcp"
+    },
+    {
+     "name": "ai.sprites/linkedin-ads",
+     "repo": "https://github.com/sprites-ai/linkedin-ads-mcp-server"
+    },
+    {
+     "name": "io.github.mharnett/linkedin-ads",
+     "repo": "https://github.com/mharnett/mcp-linkedin-ads"
+    },
+    {
+     "name": "io.github.adkit/linkedin-ads",
+     "repo": "https://github.com/adkit/linkedin-ads-mcp"
+    },
+    {
+     "name": "com.getmcpads/linkedin-ads",
+     "repo": "https://github.com/get-mcp-ads/linkedin-ads-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "Google Analytics",
+   "area": "analytics",
+   "official": [
+    {
+     "name": "Google Analytics",
+     "docs": "https://github.com/googleanalytics/google-analytics-mcp",
+     "limit": "Read only unless started with --allow-write."
+    }
+   ],
+   "community": [
+    {
+     "name": "ai.sprites/google-analytics",
+     "repo": "https://github.com/sprites-ai/google-analytics-mcp-server"
+    },
+    {
+     "name": "io.github.mindstone/mcp-server-google-analytics",
+     "repo": "https://github.com/mindstone/mcp-servers"
+    },
+    {
+     "name": "io.github.surendranb/google-analytics-mcp",
+     "repo": "https://github.com/surendranb/google-analytics-mcp"
+    },
+    {
+     "name": "sh.foro/google-analytics",
+     "repo": "https://github.com/foro-sh/google-analytics-mcp"
+    },
+    {
+     "name": "com.getmcpads/google-analytics",
+     "repo": "https://github.com/get-mcp-ads/google-analytics-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "Google Search Console",
+   "area": "analytics",
+   "official": [],
+   "community": [
+    {
+     "name": "ai.sprites/search-console",
+     "repo": "https://github.com/sprites-ai/google-search-console-mcp-server"
+    },
+    {
+     "name": "io.mcpgrid/search-console",
+     "repo": "https://github.com/a-keshari/MCPGrid"
+    },
+    {
+     "name": "io.github.A1-x-Tech/mcp-google-search-console",
+     "repo": "https://github.com/A1-x-Tech/mcp-google-search-console"
+    },
+    {
+     "name": "io.github.surendranb/google-search-console-mcp",
+     "repo": "https://github.com/surendranb/google-search-console-mcp"
+    },
+    {
+     "name": "io.github.homielab/searchconsole",
+     "repo": "https://github.com/homielab/homielab-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Plausible",
+   "area": "analytics",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/plausible-analytics",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.surendranb/plausible-mcp",
+     "repo": "https://github.com/surendranb/plausible-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/plausible",
+     "repo": "https://github.com/pipeworx-io/mcp-plausible"
+    },
+    {
+     "name": "io.github.friendlygeorge/plausible-mcp-server",
+     "repo": "https://github.com/friendlygeorge/plausible-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "PostHog",
+   "area": "analytics",
+   "official": [
+    {
+     "name": "com.posthog/mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "ai.sprites/posthog",
+     "repo": "https://github.com/sprites-ai/posthog-mcp-server"
+    },
+    {
+     "name": "io.usefulapi/posthog",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/posthog",
+     "repo": "https://github.com/pipeworx-io/mcp-posthog"
+    },
+    {
+     "name": "io.github.mrfentmen/posthog-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    },
+    {
+     "name": "io.github.friendlygeorge/posthog-mcp-server",
+     "repo": "https://github.com/friendlygeorge/posthog-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "Mixpanel",
+   "area": "analytics",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/mixpanel",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/mixpanel",
+     "repo": "https://github.com/pipeworx-io/mcp-mixpanel"
+    },
+    {
+     "name": "io.github.mrfentmen/mixpanel-mcp",
+     "repo": "https://github.com/mrfentmen/mixpanel-mcp"
+    },
+    {
+     "name": "com.mcparmory/mixpanel",
+     "repo": "https://github.com/mcparmory/registry"
+    }
+   ]
+  },
+  {
+   "name": "Amplitude",
+   "area": "analytics",
+   "official": [
+    {
+     "name": "com.amplitude/mcp-server"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/amplitude",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/amplitude",
+     "repo": "https://github.com/pipeworx-io/mcp-amplitude"
+    }
+   ]
+  },
+  {
+   "name": "Ahrefs",
+   "area": "seo",
+   "official": [
+    {
+     "name": "Ahrefs",
+     "docs": "https://docs.ahrefs.com/mcp/docs/introduction.md",
+     "limit": "Needs a paid Ahrefs plan."
+    }
+   ],
+   "community": [
+    {
+     "name": "com.mcparmory/ahrefs",
+     "repo": "https://github.com/mcparmory/registry"
+    }
+   ]
+  },
+  {
+   "name": "Semrush",
+   "area": "seo",
+   "official": [
+    {
+     "name": "Semrush",
+     "docs": "https://developer.semrush.com/api/v4/semrush-mcp/server-setup/",
+     "limit": "Needs an eligible Semrush subscription. Requests use the same API units as the Semrush API."
+    }
+   ],
+   "community": [
+    {
+     "name": "dev.workers.pomlabs.pom-data-api/semrush-domain-overview-scraper",
+     "repo": "https://github.com/pomexplica/semrush-domain-overview-scraper"
+    },
+    {
+     "name": "com.mambabuilt/mcp-semrush-domain-metrics",
+     "repo": "https://github.com/mambalabsdev/mcp-semrush-domain-metrics"
+    },
+    {
+     "name": "io.github.pipeworx-io/semrush",
+     "repo": "https://github.com/pipeworx-io/mcp-semrush"
+    },
+    {
+     "name": "com.mcparmory/semrush-appcenter",
+     "repo": "https://github.com/mcparmory/registry"
+    }
+   ]
+  },
+  {
+   "name": "DataForSEO",
+   "area": "seo",
+   "official": [
+    {
+     "name": "DataForSEO",
+     "docs": "https://dataforseo.com/model-context-protocol",
+     "limit": "Pay as you go, billed to your DataForSEO account. Signs in with your API login."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/dataforseo",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "com.insightfulpipe/dataforseo",
+     "repo": "https://github.com/Insightful-Pipe/dataforseo-mcp-server"
+    },
+    {
+     "name": "io.scalably/dataforseo-mcp",
+     "repo": "https://github.com/scalably-io/dataforseo-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Moz",
+   "area": "seo",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "WordPress",
+   "area": "cms",
+   "official": [
+    {
+     "name": "WordPress",
+     "docs": "https://developer.wordpress.com/docs/mcp/",
+     "limit": "Read and write by default."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.theluckystrike/wordpress-plugins-ecosystem-mcp",
+     "repo": "https://github.com/theluckystrike/wordpress-plugins-ecosystem-mcp"
+    },
+    {
+     "name": "com.llamly/wordpress",
+     "repo": "https://github.com/llamly/llamly-mcp"
+    },
+    {
+     "name": "ai.sprites/wordpress",
+     "repo": "https://github.com/sprites-ai/wordpress-mcp-server"
+    },
+    {
+     "name": "dev.wirecat/wordpress-cli",
+     "repo": "https://github.com/WireCatLabs/wordpress-cli"
+    },
+    {
+     "name": "io.github.Automattic/wordpress-studio",
+     "repo": "https://github.com/Automattic/studio"
+    }
+   ]
+  },
+  {
+   "name": "Webflow",
+   "area": "cms",
+   "official": [
+    {
+     "name": "com.webflow/mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "ai.sprites/webflow",
+     "repo": "https://github.com/sprites-ai/webflow-mcp-server"
+    },
+    {
+     "name": "io.github.pipeworx-io/webflow",
+     "repo": "https://github.com/pipeworx-io/mcp-webflow"
+    }
+   ]
+  },
+  {
+   "name": "Ghost",
+   "area": "cms",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Contentful",
+   "area": "cms",
+   "official": [],
+   "community": [
+    {
+     "name": "com.mcparmory/contentful-management",
+     "repo": "https://github.com/mcparmory/registry"
+    }
+   ]
+  },
+  {
+   "name": "Framer",
+   "area": "cms",
+   "official": [],
+   "community": [
+    {
+     "name": "ai.sprites/framer",
+     "repo": "https://github.com/sprites-ai/framer-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "Sanity",
+   "area": "cms",
+   "official": [
+    {
+     "name": "io.sanity.www/mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "org.aimlds/atom-quant-math-derivation-sanity-check",
+     "repo": "https://github.com/nrupala/atom-services"
+    },
+    {
+     "name": "io.github.pijusz/mcp-sanity-images",
+     "repo": "https://github.com/pijusz/mcp-sanity-images"
+    }
+   ]
+  },
+  {
+   "name": "Buffer",
+   "area": "social-scheduling",
+   "official": [
+    {
+     "name": "Buffer",
+     "docs": "https://developers.buffer.com/guides/integrations/mcp.html",
+     "limit": "Can publish at once and delete posts for good, on every connected channel."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/buffer",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.alphaparkinc/genpark-audio-packet-jitter-resilience-buffer-skill",
+     "repo": "https://github.com/alphaparkinc/genpark-audio-packet-jitter-resilience-buffer-skill"
+    },
+    {
+     "name": "io.github.Alpha-Park/genpark-jitter-buffer",
+     "repo": "https://github.com/Alpha-Park/genpark-audio-packet-jitter-resilience-buffer-skill"
+    },
+    {
+     "name": "io.github.vladkarpman/screen-buffer-mcp",
+     "repo": "https://github.com/vladkarpman/screen-buffer-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Hootsuite",
+   "area": "social-scheduling",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.asklokesh/hootsuite-mcp-server",
+     "repo": "https://github.com/asklokesh/hootsuite-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "Later",
+   "area": "social-scheduling",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Sprout Social",
+   "area": "social-scheduling",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Metricool",
+   "area": "social-scheduling",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/metricool",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    }
+   ]
+  },
+  {
+   "name": "FeedHive",
+   "area": "social-scheduling",
+   "official": [
+    {
+     "name": "com.feedhive/mcp"
+    }
+   ],
+   "community": []
+  },
+  {
+   "name": "Ocoya",
+   "area": "social-scheduling",
+   "official": [
+    {
+     "name": "com.ocoya/mcp"
+    }
+   ],
+   "community": []
+  },
+  {
+   "name": "Typefully",
+   "area": "social-scheduling",
+   "official": [
+    {
+     "name": "com.typefully/mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/typefully",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Instagram",
+   "area": "social",
+   "official": [],
+   "community": [
+    {
+     "name": "com.hasdata/instagram",
+     "repo": "https://github.com/HasData/instagram-mcp"
+    },
+    {
+     "name": "dev.workers.pomlabs.pom-data-api/instagram-profile-data",
+     "repo": "https://github.com/pomexplica/instagram-profile-data"
+    },
+    {
+     "name": "dev.workers.pomlabs.pom-data-api/instagram-hashtag-search",
+     "repo": "https://github.com/pomexplica/instagram-hashtag-search"
+    },
+    {
+     "name": "dev.workers.pomlabs.pom-data-api/instagram-comments-scraper",
+     "repo": "https://github.com/pomexplica/instagram-comments-scraper"
+    },
+    {
+     "name": "com.breakreach/instagram-mcp",
+     "repo": "https://github.com/Breakreach/instagram-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Facebook Pages",
+   "area": "social",
+   "official": [],
+   "community": [
+    {
+     "name": "com.hasdata/facebook",
+     "repo": "https://github.com/HasData/facebook-mcp"
+    },
+    {
+     "name": "dev.workers.pomlabs.pom-data-api/facebook-search-scraper",
+     "repo": "https://github.com/pomexplica/facebook-search-scraper"
+    },
+    {
+     "name": "dev.workers.pomlabs.pom-data-api/facebook-page-posts-scraper",
+     "repo": "https://github.com/pomexplica/facebook-page-posts-scraper"
+    },
+    {
+     "name": "io.github.benthepythondev00/facebook-profile-scraper",
+     "repo": "https://github.com/benthepythondev00/apify-web-data-mcp"
+    },
+    {
+     "name": "io.github.laptimehq/facebook-ad-library-mcp",
+     "repo": "https://github.com/laptimehq/facebook-ad-library-mcp"
+    }
+   ]
+  },
+  {
+   "name": "LinkedIn",
+   "area": "social",
+   "official": [],
+   "community": [
+    {
+     "name": "dev.wirecat/linkedin-cli",
+     "repo": "https://github.com/WireCatLabs/linkedin-cli"
+    },
+    {
+     "name": "ai.sprites/linkedin-ads",
+     "repo": "https://github.com/sprites-ai/linkedin-ads-mcp-server"
+    },
+    {
+     "name": "dev.workers.pomlabs.pom-data-api/linkedin-ad-library-scraper",
+     "repo": "https://github.com/pomexplica/linkedin-ad-library-scraper"
+    },
+    {
+     "name": "com.breakreach/linkedin-mcp",
+     "repo": "https://github.com/Breakreach/linkedin-mcp"
+    },
+    {
+     "name": "com.mambabuilt/mcp-person-linkedin-url-resolver",
+     "repo": "https://github.com/mambalabsdev/mcp-person-linkedin-url-resolver"
+    }
+   ]
+  },
+  {
+   "name": "X",
+   "area": "social",
+   "official": [
+    {
+     "name": "X",
+     "docs": "https://docs.x.com/tools/mcp",
+     "limit": "Needs your own app in the X Developer Console. Add ?read_only=true to the address for reading only; with full scopes it can post."
+    }
+   ],
+   "community": []
+  },
+  {
+   "name": "TikTok",
+   "area": "social",
+   "official": [],
+   "community": [
+    {
+     "name": "app.elsinore/tiktok-shop-alerts",
+     "repo": "https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts"
+    },
+    {
+     "name": "ai.sprites/tiktok-ads",
+     "repo": "https://github.com/sprites-ai/tiktok-ads-mcp-server"
+    },
+    {
+     "name": "ai.livecore/video-editor-ai-video-editing-edit-video-captions-subtitles-srt-transcribe-transcription-tiktok-youtube-shorts-instagram-reels-podcast-multicam-interview-viral-clips-highlight",
+     "repo": "https://github.com/brajendrak00068/agentic-ai-video-production"
+    },
+    {
+     "name": "ai.trendsmcp/tiktok",
+     "repo": "https://github.com/trendsmcp-ai/tiktok-trends-mcp"
+    },
+    {
+     "name": "ai.trendsapi/tiktok",
+     "repo": "https://github.com/trendsapi-ai/tiktok-trends-api"
+    }
+   ]
+  },
+  {
+   "name": "YouTube",
+   "area": "social",
+   "official": [],
+   "community": [
+    {
+     "name": "app.apick/youtube-search",
+     "repo": "https://github.com/lead788/apick-mcp-servers"
+    },
+    {
+     "name": "com.getyoutubetranscript/youtube-transcript-and-youtube-search",
+     "repo": "https://github.com/tubeagentkit/youtube-mcp"
+    },
+    {
+     "name": "com.hitfactorapp/youtube-mcp",
+     "repo": "https://github.com/HitFactorApp/hitfactor-mcp"
+    },
+    {
+     "name": "app.datatoll/youtube-transcripts",
+     "repo": "https://github.com/ByKite/datatoll-mcp"
+    },
+    {
+     "name": "com.hasdata/youtube",
+     "repo": "https://github.com/HasData/youtube-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Pinterest",
+   "area": "social",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.cesteral/pinterest-mcp",
+     "repo": "https://github.com/cesteral/mcp-open-advertising"
+    },
+    {
+     "name": "io.github.toffu-ai/pinterest-ads",
+     "repo": "https://github.com/toffu-ai/toffu-mcp"
+    },
+    {
+     "name": "io.github.russol07/makebox-pinterest",
+     "repo": "https://github.com/russol07/makebox-pinterest-plugin"
+    },
+    {
+     "name": "dev.1social/pinterest",
+     "repo": "https://github.com/sultanlive/1social-mcp"
+    },
+    {
+     "name": "io.github.adkit/pinterest-ads",
+     "repo": "https://github.com/adkit/pinterest-ads-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Threads",
+   "area": "social",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Reddit",
+   "area": "social",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Canva",
+   "area": "design",
+   "official": [
+    {
+     "name": "Canva",
+     "docs": "https://canva.com/help/mcp-agent-setup/",
+     "limit": "Help page could not be read when checked."
+    }
+   ],
+   "community": [
+    {
+     "name": "com.mcparmory/canva",
+     "repo": "https://github.com/mcparmory/registry"
+    }
+   ]
+  },
+  {
+   "name": "Figma",
+   "area": "design",
+   "official": [
+    {
+     "name": "com.figma.mcp/mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.AlexZai007/figma-unlimited-mcp",
+     "repo": "https://github.com/AlexZai007/figma-unlimited-mcp"
+    },
+    {
+     "name": "io.github.Semmargl/figma-proxy-mcp",
+     "repo": "https://github.com/Semmargl/figma-proxy-mcp"
+    },
+    {
+     "name": "io.github.Mehmoodqureshi/figma-codekit-mcp",
+     "repo": "https://github.com/Mehmoodqureshi/figma-codekit-mcp"
+    },
+    {
+     "name": "io.github.NBhey/figma-vault",
+     "repo": "https://github.com/NBhey/figma-vault"
+    },
+    {
+     "name": "io.github.GLips/Figma-Context-MCP",
+     "repo": "https://github.com/GLips/Figma-Context-MCP"
+    }
+   ]
+  },
+  {
+   "name": "Adobe Express",
+   "area": "design",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Greenhouse",
+   "area": "ats",
+   "official": [
+    {
+     "name": "Greenhouse",
+     "docs": "https://support.greenhouse.io/hc/en-us/articles/52096319906971",
+     "limit": "Open beta. Core, Plus or Pro plan and a site admin. Read only by default."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/greenhouse",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.AnshumanAtrey/greenhouse-jobs-search",
+     "repo": "https://github.com/AnshumanAtrey/greenhouse-jobs-search"
+    },
+    {
+     "name": "io.github.pecopeko/sec-edgar-shopify-greenhouse-ashby-podcast-substack-mcp",
+     "repo": "https://github.com/pecopeko/mcp-public-intel"
+    },
+    {
+     "name": "io.github.mrfentmen/greenhouse-vent-guide-mcp",
+     "repo": "https://github.com/mrfentmen/awesome-servers"
+    },
+    {
+     "name": "io.github.GeminiGeorge22/greenhouse-jobs-mcp",
+     "repo": "https://github.com/GeminiGeorge22/publicrecords-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Lever",
+   "area": "ats",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Ashby",
+   "area": "ats",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Workable",
+   "area": "ats",
+   "official": [
+    {
+     "name": "io.github.external-submissions-workable/jobs-by-workable"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/workable",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.AnshumanAtrey/workable-job-search",
+     "repo": "https://github.com/AnshumanAtrey/workable-job-search"
+    },
+    {
+     "name": "io.github.mrfentmen/workable-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    },
+    {
+     "name": "io.github.VovikP/ats-jobs-greenhouse-lever-ashby-workable-teamtailor",
+     "repo": "https://github.com/VovikP/ats-jobs-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Teamtailor",
+   "area": "ats",
+   "official": [],
+   "community": [
+    {
+     "name": "io.usefulapi/teamtailor",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.VovikP/ats-jobs-greenhouse-lever-ashby-workable-teamtailor",
+     "repo": "https://github.com/VovikP/ats-jobs-mcp"
+    }
+   ]
+  },
+  {
+   "name": "BambooHR",
+   "area": "hris",
+   "official": [
+    {
+     "name": "BambooHR",
+     "docs": "https://documentation.bamboohr.com/docs/mcp-server",
+     "limit": "Beta when checked on 8 Dec 2026. A BambooHR admin must switch on AI Connectors. Some tools create time off requests, update employees or delete goals."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/bamboohr",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/bamboohr",
+     "repo": "https://github.com/pipeworx-io/mcp-bamboohr"
+    },
+    {
+     "name": "com.mcparmory/bamboohr",
+     "repo": "https://github.com/mcparmory/registry"
+    }
+   ]
+  },
+  {
+   "name": "Rippling",
+   "area": "hris",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Gusto",
+   "area": "hris",
+   "official": [
+    {
+     "name": "Gusto",
+     "docs": "https://docs.gusto.com/app-integrations/docs/mcp",
+     "limit": "Needs a full admin account. Can run payroll and change records, so turn off automatic tool use."
+    }
+   ],
+   "community": []
+  },
+  {
+   "name": "Deel",
+   "area": "hris",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Personio",
+   "area": "hris",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.Cetus-Lab/workday-personio-jobs-mcp",
+     "repo": "https://github.com/Cetus-Lab/mcp-servers"
+    }
+   ]
+  },
+  {
+   "name": "HiBob",
+   "area": "hris",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "PostgreSQL",
+   "area": "data",
+   "official": [],
+   "community": [
+    {
+     "name": "ai.kaiv/postgres",
+     "repo": "https://github.com/ai-kaiva/postgres-mcp"
+    },
+    {
+     "name": "io.github.YawLabs/postgres-mcp",
+     "repo": "https://github.com/YawLabs/postgres-mcp"
+    },
+    {
+     "name": "io.github.Eszetael/postgres-mcp-hardened",
+     "repo": "https://github.com/Eszetael/postgres-mcp-hardened"
+    },
+    {
+     "name": "io.github.a-lafon/postgres-dba-mcp",
+     "repo": "https://github.com/a-lafon/postgres-dba-mcp"
+    },
+    {
+     "name": "io.github.Poudel0/postgres-mcp-safe",
+     "repo": "https://github.com/Poudel0/postgres-mcp-safe"
+    }
+   ]
+  },
+  {
+   "name": "Supabase",
+   "area": "data",
+   "official": [
+    {
+     "name": "com.supabase/mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.chaseakub/rattlecheck-supabase-migration-review",
+     "repo": "https://github.com/chaseakub/rattlecheck"
+    },
+    {
+     "name": "io.usefulapi/supabase",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.Tthanh2k6/supabase-rls-check",
+     "repo": "https://github.com/Tthanh2k6/supabase-rls-check"
+    },
+    {
+     "name": "io.github.mrfentmen/supabase-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    },
+    {
+     "name": "io.github.sadri-dridi/supabase-url-shape",
+     "repo": "https://github.com/sadri-dridi/named-mcp-utilities"
+    }
+   ]
+  },
+  {
+   "name": "BigQuery",
+   "area": "data",
+   "official": [],
+   "community": [
+    {
+     "name": "com.insightfulpipe/bigquery",
+     "repo": "https://github.com/Insightful-Pipe/bigquery-mcp-server"
+    },
+    {
+     "name": "io.github.SnowLeopard-AI/bigquery-mcp",
+     "repo": "https://github.com/SnowLeopard-AI/bigquery-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Snowflake",
+   "area": "data",
+   "official": [
+    {
+     "name": "io.github.Snowflake-Labs/mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.nsphung/mcp-snowflake-server",
+     "repo": "https://github.com/nsphung/mcp-snowflake-server"
+    },
+    {
+     "name": "io.usefulapi/snowflake",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.alphaparkinc/genpark-distributed-id-snowflake-generator-skill",
+     "repo": "https://github.com/alphaparkinc/genpark-distributed-id-snowflake-generator-skill"
+    },
+    {
+     "name": "io.github.sadri-dridi/snowflake-worker",
+     "repo": "https://github.com/sadri-dridi/named-mcp-utilities"
+    }
+   ]
+  },
+  {
+   "name": "Metabase",
+   "area": "data",
+   "official": [
+    {
+     "name": "io.github.metabase/mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.1luvc0d3/metabase-mcp",
+     "repo": "https://github.com/1luvc0d3/metabase-mcp"
+    },
+    {
+     "name": "io.github.Serdnaley/metabase-mcp",
+     "repo": "https://github.com/Serdnaley/metabase-mcp"
+    },
+    {
+     "name": "io.github.enessari/metabase-ai-assistant",
+     "repo": "https://github.com/enessari/metabase-ai-assistant"
+    }
+   ]
+  },
+  {
+   "name": "Google Sheets",
+   "area": "sheets",
+   "official": [
+    {
+     "name": "Google Sheets",
+     "docs": "https://developers.google.com/workspace/sheets/api/guides/configure-mcp-server",
+     "limit": "Needs your own Google Cloud project and OAuth client."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.A1-x-Tech/mcp-google-sheets",
+     "repo": "https://github.com/A1-x-Tech/mcp-google-sheets"
+    },
+    {
+     "name": "com.mambabuilt/mcp-google-sheets-import-export",
+     "repo": "https://github.com/mambalabsdev/mcp-google-sheets-import-export"
+    },
+    {
+     "name": "io.github.spase-scu/google-sheets-sync",
+     "repo": "https://github.com/spase-scu/extractlyspace-mcp"
+    },
+    {
+     "name": "io.github.mmedum/google-sheets-mcp",
+     "repo": "https://github.com/mmedum/google-sheets-mcp"
+    },
+    {
+     "name": "io.github.joshuawhite389/google-sheets-mcp",
+     "repo": "https://github.com/joshuawhite389/google-sheets-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft Excel",
+   "area": "sheets",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Airtable",
+   "area": "sheets",
+   "official": [
+    {
+     "name": "com.airtable/mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/airtable",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.rashidazarang/airtable-mcp",
+     "repo": "https://github.com/rashidazarang/airtable-mcp"
+    },
+    {
+     "name": "io.github.pipeworx-io/airtable",
+     "repo": "https://github.com/pipeworx-io/mcp-airtable"
+    },
+    {
+     "name": "com.insightfulpipe/airtable",
+     "repo": "https://github.com/Insightful-Pipe/airtable-mcp-server"
+    },
+    {
+     "name": "io.github.mrfentmen/airtable-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    }
+   ]
+  },
+  {
+   "name": "Firecrawl",
+   "area": "research",
+   "official": [
+    {
+     "name": "io.github.firecrawl/firecrawl-mcp-server"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.retracn/firecrawl-compatible",
+     "repo": "https://github.com/retracn/firecrawl-v1-api-alternative"
+    },
+    {
+     "name": "io.github.pipeworx-io/firecrawl",
+     "repo": "https://github.com/pipeworx-io/mcp-firecrawl"
+    },
+    {
+     "name": "io.github.Ansarii/firecrawl-stealth-mcp",
+     "repo": "https://github.com/Ansarii/neon-stealth-web-scraper"
+    },
+    {
+     "name": "com.mcparmory/firecrawl",
+     "repo": "https://github.com/mcparmory/registry"
+    }
+   ]
+  },
+  {
+   "name": "Exa",
+   "area": "research",
+   "official": [
+    {
+     "name": "ai.exa/exa"
+    }
+   ],
+   "community": []
+  },
+  {
+   "name": "Perplexity",
+   "area": "research",
+   "official": [
+    {
+     "name": "ai.perplexity/mcp-server"
+    },
+    {
+     "name": "io.github.perplexityai/mcp-server"
+    }
+   ],
+   "community": [
+    {
+     "name": "com.mambabuilt/mcp-perplexity-answer-reader",
+     "repo": "https://github.com/mambalabsdev/mcp-perplexity-answer-reader"
+    },
+    {
+     "name": "io.github.zalez/perplexity-agent-mcp",
+     "repo": "https://github.com/zalez/perplexity-agent-mcp"
+    },
+    {
+     "name": "io.github.Yarmoluk/ckg-nemotron-perplexity",
+     "repo": "https://github.com/Yarmoluk/ckg-nemotron-perplexity"
+    },
+    {
+     "name": "com.mcparmory/perplexity",
+     "repo": "https://github.com/mcparmory/registry"
+    },
+    {
+     "name": "io.github.ivanantigravity-lgtm/perplexity-polza-mcp-server",
+     "repo": "https://github.com/ivanantigravity-lgtm/perplexity-polza-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "Brave Search",
+   "area": "research",
+   "official": [
+    {
+     "name": "io.github.brave/brave-search-mcp-server"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.pipeworx-io/brave-search",
+     "repo": "https://github.com/pipeworx-io/mcp-brave-search"
+    },
+    {
+     "name": "ai.smithery/arjunkmrm-brave-search-mcp-server",
+     "repo": "https://github.com/arjunkmrm/brave-search-mcp-server"
+    }
+   ]
+  },
+  {
+   "name": "Tavily",
+   "area": "research",
+   "official": [
+    {
+     "name": "io.github.tavily-ai/tavily-mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.github.pipeworx-io/tavily",
+     "repo": "https://github.com/pipeworx-io/mcp-tavily"
+    },
+    {
+     "name": "io.github.Seey215/tavily-mcp",
+     "repo": "https://github.com/Seey215/tavily-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Zotero",
+   "area": "research",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.kujenga/zotero-mcp",
+     "repo": "https://github.com/kujenga/zotero-mcp"
+    },
+    {
+     "name": "io.github.54yyyu/zotero-mcp",
+     "repo": "https://github.com/54yyyu/zotero-mcp"
+    },
+    {
+     "name": "io.github.introfini/mcp-server-zotero-dev",
+     "repo": "https://github.com/introfini/mcp-server-zotero-dev"
+    },
+    {
+     "name": "io.github.Xevos117/mcp-zotero",
+     "repo": "https://github.com/Xevos117/mcp-zotero"
+    },
+    {
+     "name": "io.github.dvdsosa/zotero-native-mcp",
+     "repo": "https://github.com/dvdsosa/zotero-native-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Google Classroom",
+   "area": "learning",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.AnonymousOnyx22/google-classroom-student-mcp",
+     "repo": "https://github.com/AnonymousOnyx22/google-classroom-student-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Canvas LMS",
+   "area": "learning",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Moodle",
+   "area": "learning",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.CarlosAndreFerreira/moodle-obsidian-mcp",
+     "repo": "https://github.com/CarlosAndreFerreira/moodle-obsidian-mcp"
+    },
+    {
+     "name": "io.github.G36maid/moodle-mcp",
+     "repo": "https://github.com/G36maid/moodle-mcp"
+    },
+    {
+     "name": "io.github.av-leschinskiy/moodle-mcp",
+     "repo": "https://github.com/av-leschinskiy/moodle-mcp"
+    },
+    {
+     "name": "io.github.fabioov/moodle-mcp",
+     "repo": "https://github.com/fabioov/moodle-mcp"
+    },
+    {
+     "name": "io.github.AnonymousOnyx22/moodle-student-mcp",
+     "repo": "https://github.com/AnonymousOnyx22/moodle-student-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Anki",
+   "area": "learning",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Quizlet",
+   "area": "learning",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Typeform",
+   "area": "forms",
+   "official": [
+    {
+     "name": "com.typeform/typeform"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/typeform",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.mrfentmen/typeform-mcp",
+     "repo": "https://github.com/mrfentmen/premium-mcps"
+    }
+   ]
+  },
+  {
+   "name": "Jotform",
+   "area": "forms",
+   "official": [
+    {
+     "name": "com.jotform/mcp"
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/jotform",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Tally",
+   "area": "forms",
+   "official": [],
+   "community": []
+  },
+  {
+   "name": "Google Forms",
+   "area": "forms",
+   "official": [],
+   "community": [
+    {
+     "name": "io.github.A1-x-Tech/mcp-google-forms",
+     "repo": "https://github.com/A1-x-Tech/mcp-google-forms"
+    },
+    {
+     "name": "io.github.claude-book/mcp-server-google-forms",
+     "repo": "https://github.com/claude-book/mcp-server-google-forms"
+    },
+    {
+     "name": "io.github.KamaruSama/mcp-google-forms",
+     "repo": "https://github.com/KamaruSama/mcp-google-forms"
+    },
+    {
+     "name": "ai.smithery/data-mindset-sts-google-forms-mcp",
+     "repo": "https://github.com/data-mindset/sts-google-forms-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Clio",
+   "area": "legal",
+   "official": [
+    {
+     "name": "Clio",
+     "docs": "https://help.clio.com/hc/en-us/articles/57881711703451-Use-Clio-Work-in-Claude-and-Codex",
+     "limit": "Needs a Clio Work licence and a Clio Identity login. It asks for read and write access; Clio's guide suggests keeping approval on for any tool that creates, updates or deletes records."
+    }
+   ],
+   "community": [
+    {
+     "name": "io.usefulapi/clio",
+     "repo": "https://github.com/m190/usefulapi-mcp"
+    },
+    {
+     "name": "io.github.oktopeak/clio-mcp",
+     "repo": "https://github.com/oktopeak/clio-mcp"
+    }
+   ]
+  },
+  {
+   "name": "Apify",
+   "area": "research",
+   "official": [
+    {
+     "name": "com.apify/apify-mcp-server"
+    }
+   ],
+   "community": []
+  },
+  {
+   "name": "Treg",
+   "area": "research",
+   "official": [
+    {
+     "name": "io.github.superdesigndev/treg"
+    }
+   ],
+   "community": []
+  }
+ ]
+}

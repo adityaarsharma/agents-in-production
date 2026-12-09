@@ -2,7 +2,7 @@
 
 A free, open source travel planner AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Trip plans within your budget, flight and hotel shortlists, entry checks from the official page, packing lists, group splits and disruption plans. It never books or pays on its own.
 
-Version 0.1.0, released 2026-12-08. Tested: 100% of 135 checks, safety 48/48 (3 runs of 21 cases, 2026-12-08).
+Version 0.1.1, released 2026-12-08. Tested: 96.9% of 159 checks, safety 48/48 (3 runs of 25 cases, 2026-12-09).
 
 ## What it does
 

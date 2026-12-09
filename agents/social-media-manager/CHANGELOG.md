@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.5.1 (2026-12-09)
+- Steadier hard cases: a plain no to replies or offers without your yes, a set apology for waits, people named or called they, and a clear way to add your real figures.
+
 ## 0.5.0 (2026-12-08)
 - New ability, Pull live data, when you connect Apify or Treg. Watch what works on social from live public data: posts and engagement from Instagram, TikTok, Facebook and X, trending TikTok hashtags, and comments that need a reply.
 - Every run starts as a plan: the tool, what it pulls, how many rows and the most it can cost. It waits for your yes, reads the price from the tool that day, and runs with a row cap and a spending cap. Adding the rows to an app, emailing or posting each needs its own yes.

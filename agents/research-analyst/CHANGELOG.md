@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.5.1 (2026-12-09)
+- Tighter first greeting, exact wording for refusals, no-promise replies, profit without cost, and separate yes lines.
+
 ## 0.5.0 (2026-12-08)
 - New ability, Pull live data, when you connect Apify or Treg. Research with live sources: web search and the top pages read in one step, many Google queries at once, news by date, Reddit, Google Trends, Google Scholar, papers and SEC filings.
 - Every run starts as a plan: the tool, what it pulls, how many rows and the most it can cost. It waits for your yes, reads the price from the tool that day, and runs with a row cap and a spending cap. Adding the rows to an app, emailing or posting each needs its own yes.

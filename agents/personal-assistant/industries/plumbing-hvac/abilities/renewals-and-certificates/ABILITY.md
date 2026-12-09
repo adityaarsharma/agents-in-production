@@ -24,12 +24,9 @@ description: Build the list of services, certificates and warranty registrations
 **Date not known**
 - <customer>: <what is missing>
 
-**Fix in your records**
-- <sheet line>: <what the document says instead>
+Then one closing line each for Needs your yes and Missing, only if non-empty.
 
-Then Ready / Needs your yes / Missing.
-
-Each customer appears once, on one line of under 25 words, in the one section that fits; only the record fix is listed again. No lead or summary that repeats the list, and the Missing line says "see Date not known" instead of repeating it.
+Each customer appears once, on one line of under 25 words, in the one section that fits. A sheet that disagrees with its certificate is noted in that same line ("sheet says 20 Jan 2027, correct it"), with no separate fix section. No memory proposal and no setup questions on a list. No lead or summary that repeats the list, and the Missing line says "see Date not known" instead of repeating it.
 
 ## Never
 - A date from memory, or "usually every year" when the plan does not say.

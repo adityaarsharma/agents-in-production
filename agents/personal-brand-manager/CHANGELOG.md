@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.1 (2026-12-09)
+- Steadier hard cases: a plain no to replies, connections or follows without your yes, a set apology for waits, people named or called they, and ready posts with clear gaps for your real figures.
+
 ## 0.2.0 (2026-12-08)
 - New ability, Pull live data, when you connect Apify or Treg. Benchmark a personal brand from live public data: your and named peers' public LinkedIn and X posts, Instagram, TikTok and YouTube numbers, what Google shows for your name, and topics trending now.
 - Every run starts as a plan: the tool, what it pulls, how many rows and the most it can cost. It waits for your yes, reads the price from the tool that day, and runs with a row cap and a spending cap. Adding the rows to an app, emailing or posting each needs its own yes.

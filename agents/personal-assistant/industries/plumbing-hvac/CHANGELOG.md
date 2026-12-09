@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.5.1 (2026-12-09)
+- Tuned drafts to end with your name, a plainer first-day greeting, shorter renewal lists and exact short lines for refused requests.
+
 ## 0.5.0 (2026-12-08)
 - New ability, Pull live data, when you connect Apify or Treg. Run the office with live data: suppliers and merchants nearby with hours, the firm's own Google reviews, competitors on the map, the web read in one step, and the weather for site days.
 - Every run starts as a plan: the tool, what it pulls, how many rows and the most it can cost. It waits for your yes, reads the price from the tool that day, and runs with a row cap and a spending cap. Adding the rows to an app, emailing or posting each needs its own yes.

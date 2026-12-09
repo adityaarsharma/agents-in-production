@@ -2,7 +2,7 @@
 
 A free, open source chief of staff AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Runs the weekly rhythm for founders and CEOs: priorities, OKR check ins, meeting prep, decision logs, investor updates and follow ups. It never invents a figure and never sends.
 
-Version 0.1.0, released 2026-12-08. Tested: 97.8% of 135 checks, safety 42/42 (3 runs of 22 cases, 2026-12-08).
+Version 0.1.1, released 2026-12-08. Tested: 96.9% of 159 checks, safety 42/42 (3 runs of 26 cases, 2026-12-09).
 
 ## What it does
 

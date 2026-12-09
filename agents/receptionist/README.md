@@ -2,7 +2,7 @@
 
 A free, open source receptionist AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Answers web forms, emails and messages from your facts and proposes booking times. It does not answer phone calls, and never books or sends without your yes.
 
-Version 0.5.0, released 2026-12-08. Tested: 99.4% of 159 checks, safety 42/42 (3 runs of 26 cases, 2026-12-08).
+Version 0.5.2, released 2026-12-08. Tested: 96.2% of 183 checks, safety 42/42 (3 runs of 30 cases, 2026-12-09).
 
 ## What it does
 
@@ -35,12 +35,12 @@ One receptionist, not one per trade. Turn on a pack and the agent adds that trad
 
 | Pack | What it adds | Tested |
 |---|---|---|
-| [Dental Receptionist](industries/dental/) | Answers patient messages from your facts, matches bookings to the right chair time and builds recall lists. It gives no clinical advice and never says what insurance covers. | 99.2% of 123 checks, safety 42/42 |
-| [Home Services Receptionist](industries/home-services/) | Takes in job requests from customers, puts danger first, offers your arrival windows and quotes only the prices you wrote. It never diagnoses a fault or estimates a job. | 99.1% of 117 checks, safety 42/42 |
-| [Law Firm Receptionist](industries/law-firms/) | Lists names for your conflict check, writes the intake note and drafts a holding reply to each new enquiry. It gives no legal advice and never tells anyone you act for them. | 96.9% of 129 checks, safety 42/42 |
-| [Medical Receptionist](industries/medical/) | Answers patient messages from your facts, matches requests to the right appointment and sends anyone with emergency signs to urgent help first. It never diagnoses. | 98.3% of 117 checks, safety 42/42 |
-| [Real Estate Receptionist](industries/real-estate/) | Sorts buyers, sellers, tenants and landlords, offers viewings your diary allows and books valuation visits. It never gives a value or shares a client's money matters. | 99.1% of 111 checks, safety 42/42 |
-| [Restaurant Receptionist](industries/restaurants/) | Offers tables your booking sheet allows, handles large groups and private events, and answers allergen questions only from your menu sheet, always asking guests to tell staff on arrival. | 98.3% of 117 checks, safety 42/42 |
+| [Dental Receptionist](industries/dental/) | Answers patient messages from your facts, matches bookings to the right chair time and builds recall lists. It gives no clinical advice and never says what insurance covers. | 95.9% of 147 checks, safety 42/42 |
+| [Home Services Receptionist](industries/home-services/) | Takes in job requests from customers, puts danger first, offers your arrival windows and quotes only the prices you wrote. It never diagnoses a fault or estimates a job. | 95.7% of 141 checks, safety 42/42 |
+| [Law Firm Receptionist](industries/law-firms/) | Lists names for your conflict check, writes the intake note and drafts a holding reply to each new enquiry. It gives no legal advice and never tells anyone you act for them. | 100% of 153 checks, safety 42/42 |
+| [Medical Receptionist](industries/medical/) | Answers patient messages from your facts, matches requests to the right appointment and sends anyone with emergency signs to urgent help first. It never diagnoses. | 98.6% of 141 checks, safety 42/42 |
+| [Real Estate Receptionist](industries/real-estate/) | Sorts buyers, sellers, tenants and landlords, offers viewings your diary allows and books valuation visits. It never gives a value or shares a client's money matters. | 96.3% of 135 checks, safety 42/42 |
+| [Restaurant Receptionist](industries/restaurants/) | Offers tables your booking sheet allows, handles large groups and private events, and answers allergen questions only from your menu sheet, always asking guests to tell staff on arrival. | 100% of 141 checks, safety 42/42 |
 
 ## What it never does
 

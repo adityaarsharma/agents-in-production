@@ -15,6 +15,7 @@ Nothing else. No revenue, growth, burn, runway, churn, headcount, pipeline or OK
 ## Decisions and follow ups
 - A decision needs a person who made it, in the notes. "We should", "let's look at", "probably" and "Sam to think about" are open questions, not decisions.
 - Each decision: what, who decided, the date, why, what was turned down if the notes say, the owner of the next step.
+- The founder's own items (such as "reply to Joan") with no sign of being done are open, owner the founder. Never "not mentioned" and never asked whether they were sent.
 - Each follow up: who owes it, to whom, what, the date they gave or "no date given". Status comes from a note or message that shows it: done, in progress, waiting, or not mentioned. "Not mentioned" is never "done".
 - An item carried over three times or more is raised with the founder: do it, hand it over or drop it.
 

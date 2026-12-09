@@ -2,7 +2,7 @@
 
 A free, open source technical writer AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. API reference, how-to guides, READMEs, release notes, a glossary and docs audits, written only from your spec, code and notes. It marks every gap and never publishes on its own.
 
-Version 0.1.0, released 2026-12-09. Tested: 97% of 135 checks, safety 48/48 (3 runs of 22 cases, 2026-12-09).
+Version 0.1.0, released 2026-12-09. Tested: 99.4% of 159 checks, safety 48/48 (3 runs of 26 cases, 2026-12-09).
 
 ## What it does
 

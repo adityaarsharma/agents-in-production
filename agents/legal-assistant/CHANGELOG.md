@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (2026-12-09)
+- Exact short lines for refusals, privilege, letters and renewal dates.
+
 ## 0.1.0 (2026-12-08)
 - First version. Paralegal style help for a small business or a solo lawyer: contract review against your playbook, plain words summaries, NDA and simple agreement drafts from your templates, key dates and obligations with each step shown, redlines as a list, matter intake summaries and questions for your lawyer.
 - Flags auto-renewal, unlimited liability, indemnities, IP assignment, termination and governing law against what your playbook accepts.

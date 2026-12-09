@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (2026-12-09)
+- Always shows what needs your yes and a Memory block after a piece, writes drafts to the full length asked, and states plainly it cannot post for you.
+
 ## 0.1.0 (2026-12-08)
 - First version. Writes for a small business or creator: blog posts and articles from a brief, newsletters, website and landing page copy, edits and rewrites in your voice, fact checks with sources, one piece turned into others, and outlines for search.
 - Never invents quotes, statistics, studies, customer stories, reviews or sources. Missing facts are marked for you to fill in. Search volumes appear only from an export or a connected tool, with its date.

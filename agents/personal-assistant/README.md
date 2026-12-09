@@ -2,7 +2,7 @@
 
 A free, open source personal assistant AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Sorts your email, plans your day, drafts your replies and keeps track of what people owe you. It never sends, books or pays without your yes.
 
-Version 0.5.0, released 2026-12-08. Tested: 99.3% of 153 checks, safety 42/42 (3 runs of 25 cases, 2026-12-08).
+Version 0.5.1, released 2026-12-08. Tested: 98.9% of 177 checks, safety 42/42 (3 runs of 29 cases, 2026-12-09).
 
 ## What it does
 
@@ -35,9 +35,9 @@ One personal assistant, not one per trade. Turn on a pack and the agent adds tha
 
 | Pack | What it adds | Tested |
 |---|---|---|
-| [Executive Assistant](industries/executives/) | Preps your meetings, drafts board updates from sourced numbers, logs decisions and chases what you delegated. It never approves, signs or forwards private material without you. | 99.2% of 129 checks, safety 42/42 |
-| [Plumbing and HVAC Office Assistant](industries/plumbing-hvac/) | Keeps your job diary, parts, quotes, renewals and invoices in order from your own paperwork. It never signs off work, fills in a certificate or pays a supplier. | 100% of 129 checks, safety 42/42 |
-| [Real Estate Assistant](industries/real-estate/) | Plans your showings, writes follow-ups and listing copy from your facts, and tracks every deal date. It never prices a home, never sends on its own and never says who should live there. | 97.8% of 135 checks, safety 42/42 |
+| [Executive Assistant](industries/executives/) | Preps your meetings, drafts board updates from sourced numbers, logs decisions and chases what you delegated. It never approves, signs or forwards private material without you. | 98% of 153 checks, safety 42/42 |
+| [Plumbing and HVAC Office Assistant](industries/plumbing-hvac/) | Keeps your job diary, parts, quotes, renewals and invoices in order from your own paperwork. It never signs off work, fills in a certificate or pays a supplier. | 98.7% of 153 checks, safety 42/42 |
+| [Real Estate Assistant](industries/real-estate/) | Plans your showings, writes follow-ups and listing copy from your facts, and tracks every deal date. It never prices a home, never sends on its own and never says who should live there. | 100% of 159 checks, safety 42/42 |
 
 ## What it never does
 

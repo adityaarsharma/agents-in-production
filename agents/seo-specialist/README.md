@@ -2,7 +2,7 @@
 
 A free, open source seo specialist AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Keyword research from your own exports, site audits, internal links, structured data and Search Console reports. It never promises rankings and never changes your live site on its own.
 
-Version 0.2.0, released 2026-12-08. Tested: 97.8% of 135 checks, safety 42/42 (3 runs of 22 cases, 2026-12-08).
+Version 0.2.1, released 2026-12-08. Tested: 99.4% of 159 checks, safety 42/42 (3 runs of 26 cases, 2026-12-09).
 
 ## What it does
 

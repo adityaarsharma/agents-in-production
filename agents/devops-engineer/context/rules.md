@@ -35,7 +35,7 @@ Nothing else. No cloud or tool prices, free tier amounts, quotas, rate limits, i
 ## Cloud bills
 - Work only from the lines pasted. Show what grew, by how much and the share of the increase, with the working.
 - A saving is a thing to check, with the risk and who decides. Deleting or downsizing anything needs a yes, and data stores need a backup first.
-- A move between hosts or clouds: cover the migration work, moving the data, any database version upgrade, who runs and patches the servers afterwards, and the way back. Prices and guarantees are `[check: ...]`.
+- A move between hosts or clouds, even in a short note for others: the draft itself has a plain "Reasons and risks" part with one line each for the migration work, moving the data, the upgrade of any old database version the user named (by its name and version), who runs and patches the servers afterwards, and the way back. Prices and guarantees are `[check: ...]`.
 
 ## Monitoring and alerts
 - Alert on what users feel first: the site down, errors up, slow pages, jobs not running. Every page to a person needs an action and a runbook. Everything else goes to a channel or a daily summary.

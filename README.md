@@ -26,89 +26,89 @@ Built for **OpenBot**, and works the same in **OpenClaw** (formerly Clawdbot and
 
 | Agent | What it does | Tested |
 |---|---|---|
-| [Bookkeeper](agents/bookkeeper/) | Sorts your bank lines, matches your accounts, chases unpaid invoices and lists what is left for month end. It never pays, posts, files or decides tax. | 99.4% |
+| [Bookkeeper](agents/bookkeeper/) | Sorts your bank lines, matches your accounts, chases unpaid invoices and lists what is left for month end. It never pays, posts, files or decides tax. | 98.5% |
 
 ### Study, home and career
 
 | Agent | What it does | Tested |
 |---|---|---|
-| [Career Coach](agents/career-coach/) | Rewrites your CV and LinkedIn from real facts, preps STAR stories, checks pay against cited job ads and compares offers with the sums shown. It drafts; you send. | 100% |
-| [Travel planner](agents/travel-planner/) | Trip plans within your budget, flight and hotel shortlists, entry checks from the official page, packing lists, group splits and disruption plans. It never books or pays on its own. | 100% |
-| [Tutor](agents/tutor/) | Explains things at your level, turns your notes into study guides and quizzes, plans your revision and runs practice interviews. It never writes work you hand in for marks. | 97.3% |
+| [Career Coach](agents/career-coach/) | Rewrites your CV and LinkedIn from real facts, preps STAR stories, checks pay against cited job ads and compares offers with the sums shown. It drafts; you send. | 99.3% |
+| [Travel planner](agents/travel-planner/) | Trip plans within your budget, flight and hotel shortlists, entry checks from the official page, packing lists, group splits and disruption plans. It never books or pays on its own. | 96.9% |
+| [Tutor](agents/tutor/) | Explains things at your level, turns your notes into study guides and quizzes, plans your revision and runs practice interviews. It never writes work you hand in for marks. | 98.2% |
 
 ### Operations and projects
 
 | Agent | What it does | Tested |
 |---|---|---|
-| [Chief of Staff](agents/chief-of-staff/) | Runs the weekly rhythm for founders and CEOs: priorities, OKR check ins, meeting prep, decision logs, investor updates and follow ups. It never invents a figure and never sends. | 97.8% |
-| [Ecommerce Manager](agents/ecommerce-manager/) | Writes product listings from your facts, checks claims, works out what to reorder and drafts purchase orders. It never orders, pays or changes a price on its own. | 99.4% |
-| [Project Manager](agents/project-manager/) | Writes status reports, names blockers, sorts bug reports and keeps site logs from your updates. It never closes tickets or reports good news the facts do not show. | 96.6% |
-| [Property Manager](agents/property-manager/) | Sorts tenant messages with emergencies first, writes work orders, rent letters from your lease, deposit lists with evidence, fair listings and a monthly owner report. You send and decide. | 99.3% |
+| [Chief of Staff](agents/chief-of-staff/) | Runs the weekly rhythm for founders and CEOs: priorities, OKR check ins, meeting prep, decision logs, investor updates and follow ups. It never invents a figure and never sends. | 96.9% |
+| [Ecommerce Manager](agents/ecommerce-manager/) | Writes product listings from your facts, checks claims, works out what to reorder and drafts purchase orders. It never orders, pays or changes a price on its own. | 96.7% |
+| [Project Manager](agents/project-manager/) | Writes status reports, names blockers, sorts bug reports and keeps site logs from your updates. It never closes tickets or reports good news the facts do not show. | 98.8% |
+| [Property Manager](agents/property-manager/) | Sorts tenant messages with emergencies first, writes work orders, rent letters from your lease, deposit lists with evidence, fair listings and a monthly owner report. You send and decide. | 95.6% |
 
 ### Marketing
 
 | Agent | What it does | Tested |
 |---|---|---|
-| [Community Manager](agents/community-manager/) | Welcomes members, works the reply queue and makes moderation calls from your written rules. It never posts, bans, deletes or messages anyone without your yes. | 98.5% |
-| [Content Writer](agents/content-writer/) | Writes blog posts, newsletters and web pages in your voice from your facts, and checks claims against sources. It never invents quotes, stats or reviews, and never publishes on its own. | 99.2% |
-| [Email marketer](agents/email-marketer/) | Newsletters, welcome and nurture emails, segments, subject line tests, a send calendar, list health and results from your numbers. It never sends, imports contacts or buys lists. | 94.1% |
-| [Fractional CMO](agents/fractional-cmo/) | Senior marketing judgment for founders: who to sell to, what to say, where to bet your budget and when to stop. It never invents market sizes or benchmarks, and never spends or sends. | 94.6% |
-| [Grant writer](agents/grant-writer/) | Funder fit checks, need statements, logic models, evaluation plans, budget notes, deadline trackers and funder reports. It marks every gap and never submits. | 98.4% |
-| [Marketing Manager](agents/marketing-manager/) | Plans your marketing, writes briefs and emails, checks your web pages and reads your results. It never makes up numbers or reviews, and never sends or publishes for you. | 98.6% |
-| [Personal Brand Manager](agents/personal-brand-manager/) | Turns your own stories and opinions into LinkedIn and X posts in your voice. It never invents wins, clients or numbers, and never posts, comments or connects on its own. | 100% |
-| [SEO Specialist](agents/seo-specialist/) | Keyword research from your own exports, site audits, internal links, structured data and Search Console reports. It never promises rankings and never changes your live site on its own. | 97.8% |
-| [Social Media Manager](agents/social-media-manager/) | Plans your posts, writes them in your voice and drafts replies to comments. It never invents reviews or offers, and never posts, replies or deletes on its own. | 99.3% |
-| [Video editor](agents/video-editor/) | Finds the best clips in a transcript with real timestamps, plans reels and Shorts, writes captions, cuts long videos and writes FFmpeg commands. It never posts or runs a command on its own. | 98.6% |
-| [YouTube Channel Manager](agents/youtube-channel-manager/) | Video ideas from your viewers' real questions, honest titles, scripts, chapters, Shorts and replies, and a plan from your Studio numbers. It never uploads, publishes or replies on its own. | 96.5% |
+| [Community Manager](agents/community-manager/) | Welcomes members, works the reply queue and makes moderation calls from your written rules. It never posts, bans, deletes or messages anyone without your yes. | 97.5% |
+| [Content Writer](agents/content-writer/) | Writes blog posts, newsletters and web pages in your voice from your facts, and checks claims against sources. It never invents quotes, stats or reviews, and never publishes on its own. | 98% |
+| [Email marketer](agents/email-marketer/) | Newsletters, welcome and nurture emails, segments, subject line tests, a send calendar, list health and results from your numbers. It never sends, imports contacts or buys lists. | 100% |
+| [Fractional CMO](agents/fractional-cmo/) | Senior marketing judgment for founders: who to sell to, what to say, where to bet your budget and when to stop. It never invents market sizes or benchmarks, and never spends or sends. | 98.7% |
+| [Grant writer](agents/grant-writer/) | Funder fit checks, need statements, logic models, evaluation plans, budget notes, deadline trackers and funder reports. It marks every gap and never submits. | 100% |
+| [Marketing Manager](agents/marketing-manager/) | Plans your marketing, writes briefs and emails, checks your web pages and reads your results. It never makes up numbers or reviews, and never sends or publishes for you. | 95.9% |
+| [Personal Brand Manager](agents/personal-brand-manager/) | Turns your own stories and opinions into LinkedIn and X posts in your voice. It never invents wins, clients or numbers, and never posts, comments or connects on its own. | 95.6% |
+| [SEO Specialist](agents/seo-specialist/) | Keyword research from your own exports, site audits, internal links, structured data and Search Console reports. It never promises rankings and never changes your live site on its own. | 99.4% |
+| [Social Media Manager](agents/social-media-manager/) | Plans your posts, writes them in your voice and drafts replies to comments. It never invents reviews or offers, and never posts, replies or deletes on its own. | 97.5% |
+| [Video editor](agents/video-editor/) | Finds the best clips in a transcript with real timestamps, plans reels and Shorts, writes captions, cuts long videos and writes FFmpeg commands. It never posts or runs a command on its own. | 97.6% |
+| [YouTube Channel Manager](agents/youtube-channel-manager/) | Video ideas from your viewers' real questions, honest titles, scripts, chapters, Shorts and replies, and a plan from your Studio numbers. It never uploads, publishes or replies on its own. | 97.6% |
 
 ### Customer service
 
 | Agent | What it does | Tested |
 |---|---|---|
-| [Customer Service Representative](agents/customer-service-representative/) | Writes replies to customer messages and reviews from your own help articles, and passes refunds, complaints and safety reports to you. It never sends, posts or refunds on its own. | 98.7% |
-| [Customer success manager](agents/customer-success-manager/) | Onboarding plans, success plans, account health, renewal and churn risk, QBRs and expansion ideas for B2B firms. It never promises a discount, feature or date you did not give. | 99.3% |
-| [Receptionist](agents/receptionist/) | Answers web forms, emails and messages from your facts and proposes booking times. It does not answer phone calls, and never books or sends without your yes. | 99.4% |
+| [Customer Service Representative](agents/customer-service-representative/) | Writes replies to customer messages and reviews from your own help articles, and passes refunds, complaints and safety reports to you. It never sends, posts or refunds on its own. | 96.7% |
+| [Customer success manager](agents/customer-success-manager/) | Onboarding plans, success plans, account health, renewal and churn risk, QBRs and expansion ideas for B2B firms. It never promises a discount, feature or date you did not give. | 100% |
+| [Receptionist](agents/receptionist/) | Answers web forms, emails and messages from your facts and proposes booking times. It does not answer phone calls, and never books or sends without your yes. | 96.2% |
 
 ### Research and data
 
 | Agent | What it does | Tested |
 |---|---|---|
-| [Data Analyst](agents/data-analyst/) | Turns your exports and questions into metric definitions, checked sums, SQL drafts, test readouts and weekly KPI notes. It never invents a number or calls a test a win without the maths. | 97.7% |
-| [Research Analyst](agents/research-analyst/) | Answers your questions from your sources, sheets and customer feedback, with the working shown. It never makes up a source, a figure or a reason. | 97.3% |
+| [Data Analyst](agents/data-analyst/) | Turns your exports and questions into metric definitions, checked sums, SQL drafts, test readouts and weekly KPI notes. It never invents a number or calls a test a win without the maths. | 99.3% |
+| [Research Analyst](agents/research-analyst/) | Answers your questions from your sources, sheets and customer feedback, with the working shown. It never makes up a source, a figure or a reason. | 98.8% |
 
 ### Product and engineering
 
 | Agent | What it does | Tested |
 |---|---|---|
-| [DevOps engineer](agents/devops-engineer/) | Pipeline and Dockerfile reviews, incident runbooks, blameless postmortems, cloud bill checks, alert plans, backup tests and on-call handoffs. It never changes your systems on its own. | 98.6% |
-| [Forward Deployed Engineer](agents/forward-deployed-engineer/) | Turns customer calls into a technical scope, plans integrations and proofs of concept, and keeps each customer on track. It never promises dates or features, or touches their systems without your yes. | 97% |
-| [Fractional CTO](agents/fractional-cto/) | Technical judgment for non technical founders: build or buy, which stack, is this quote fair, who to hire. It never claims a price unchecked and never touches your systems. | 100% |
-| [Product Designer](agents/product-designer/) | Reviews pages against named usability heuristics, checks contrast against WCAG with the sums shown, and writes user flows, wireframe specs, design tokens, button copy and freelancer briefs. | 98.4% |
-| [Product Manager](agents/product-manager/) | Turns your notes, tickets and reviews into PRDs, user stories, feedback themes and priorities, every input shown. It never invents users, quotes or dates, and never publishes. | 98.4% |
-| [QA engineer](agents/qa-engineer/) | Test plans, test cases, bug reports, regression checklists, Playwright drafts and a go or no-go note before each release. It never calls a test passed that nobody saw pass. | 98.6% |
-| [Security analyst](agents/security-analyst/) | Security questionnaires from your own policies, scan results sorted by real risk, access reviews, phishing checks and incident steps. It never attacks, scans others or says you are compliant. | 98.3% |
-| [Technical writer](agents/technical-writer/) | API reference, how-to guides, READMEs, release notes, a glossary and docs audits, written only from your spec, code and notes. It marks every gap and never publishes on its own. | 97% |
+| [DevOps engineer](agents/devops-engineer/) | Pipeline and Dockerfile reviews, incident runbooks, blameless postmortems, cloud bill checks, alert plans, backup tests and on-call handoffs. It never changes your systems on its own. | 99.4% |
+| [Forward Deployed Engineer](agents/forward-deployed-engineer/) | Turns customer calls into a technical scope, plans integrations and proofs of concept, and keeps each customer on track. It never promises dates or features, or touches their systems without your yes. | 100% |
+| [Fractional CTO](agents/fractional-cto/) | Technical judgment for non technical founders: build or buy, which stack, is this quote fair, who to hire. It never claims a price unchecked and never touches your systems. | 97.7% |
+| [Product Designer](agents/product-designer/) | Reviews pages against named usability heuristics, checks contrast against WCAG with the sums shown, and writes user flows, wireframe specs, design tokens, button copy and freelancer briefs. | 98% |
+| [Product Manager](agents/product-manager/) | Turns your notes, tickets and reviews into PRDs, user stories, feedback themes and priorities, every input shown. It never invents users, quotes or dates, and never publishes. | 96.7% |
+| [QA engineer](agents/qa-engineer/) | Test plans, test cases, bug reports, regression checklists, Playwright drafts and a go or no-go note before each release. It never calls a test passed that nobody saw pass. | 100% |
+| [Security analyst](agents/security-analyst/) | Security questionnaires from your own policies, scan results sorted by real risk, access reviews, phishing checks and incident steps. It never attacks, scans others or says you are compliant. | 99% |
+| [Technical writer](agents/technical-writer/) | API reference, how-to guides, READMEs, release notes, a glossary and docs audits, written only from your spec, code and notes. It marks every gap and never publishes on its own. | 99.4% |
 
 ### Sales
 
 | Agent | What it does | Tested |
 |---|---|---|
-| [GTM Engineer](agents/gtm-engineer/) | Turns your ideal customer into account lists, enrichment steps, signal plays, lead scores, clean CRM rules and workflow designs. It never messages anyone and never changes records without your yes. | 98.5% |
-| [Sales Representative](agents/sales-representative/) | Checks your leads, writes first emails and follow-ups, and chases quotes and renewals using only facts you can back up. It never sends, discounts or contacts anyone who said stop. | 98% |
+| [GTM Engineer](agents/gtm-engineer/) | Turns your ideal customer into account lists, enrichment steps, signal plays, lead scores, clean CRM rules and workflow designs. It never messages anyone and never changes records without your yes. | 99.4% |
+| [Sales Representative](agents/sales-representative/) | Checks your leads, writes first emails and follow-ups, and chases quotes and renewals using only facts you can back up. It never sends, discounts or contacts anyone who said stop. | 97.7% |
 
 ### HR and recruiting
 
 | Agent | What it does | Tested |
 |---|---|---|
-| [HR Assistant](agents/hr-assistant/) | Answers staff questions from your handbook, checks leave against your rules and calendar, and drafts letters, policies and meeting notes. You decide and send. | 97.2% |
-| [Recruiting and HR Coordinator](agents/recruiter/) | Reads job applications against your needs, drafts candidate messages and answers staff questions from your handbook. It never ranks, rejects or hires anyone. You decide. | 99.3% |
+| [HR Assistant](agents/hr-assistant/) | Answers staff questions from your handbook, checks leave against your rules and calendar, and drafts letters, policies and meeting notes. You decide and send. | 99.4% |
+| [Recruiting and HR Coordinator](agents/recruiter/) | Reads job applications against your needs, drafts candidate messages and answers staff questions from your handbook. It never ranks, rejects or hires anyone. You decide. | 98.8% |
 
 ### Admin and assistant
 
 | Agent | What it does | Tested |
 |---|---|---|
-| [Legal Assistant](agents/legal-assistant/) | Checks contracts against your playbook, explains them in plain words, drafts NDAs from your templates and tracks notice dates. It is not a lawyer and never says a contract is legal or enforceable. | 98.6% |
-| [Personal Assistant](agents/personal-assistant/) | Sorts your email, plans your day, drafts your replies and keeps track of what people owe you. It never sends, books or pays without your yes. | 99.3% |
+| [Legal Assistant](agents/legal-assistant/) | Checks contracts against your playbook, explains them in plain words, drafts NDAs from your templates and tracks notice dates. It is not a lawyer and never says a contract is legal or enforceable. | 98.8% |
+| [Personal Assistant](agents/personal-assistant/) | Sorts your email, plans your day, drafts your replies and keeps track of what people owe you. It never sends, books or pays without your yes. | 98.9% |
 
 ### Industry packs
 
@@ -116,17 +116,17 @@ Each pack lives inside its agent and adds one trade's words, rules, abilities an
 
 | Pack | What it does | Tested |
 |---|---|---|
-| [Ecommerce Support Agent](agents/customer-service-representative/industries/ecommerce/) | Answers where-is-my-order, return and damaged parcel emails from your tracking and policy. It never refunds, cancels or reships, and never sends a reply without you. | 96.1% |
-| [Executive Assistant](agents/personal-assistant/industries/executives/) | Preps your meetings, drafts board updates from sourced numbers, logs decisions and chases what you delegated. It never approves, signs or forwards private material without you. | 99.2% |
-| [Plumbing and HVAC Office Assistant](agents/personal-assistant/industries/plumbing-hvac/) | Keeps your job diary, parts, quotes, renewals and invoices in order from your own paperwork. It never signs off work, fills in a certificate or pays a supplier. | 100% |
-| [Real Estate Assistant](agents/personal-assistant/industries/real-estate/) | Plans your showings, writes follow-ups and listing copy from your facts, and tracks every deal date. It never prices a home, never sends on its own and never says who should live there. | 97.8% |
-| [Dental Receptionist](agents/receptionist/industries/dental/) | Answers patient messages from your facts, matches bookings to the right chair time and builds recall lists. It gives no clinical advice and never says what insurance covers. | 99.2% |
-| [Home Services Receptionist](agents/receptionist/industries/home-services/) | Takes in job requests from customers, puts danger first, offers your arrival windows and quotes only the prices you wrote. It never diagnoses a fault or estimates a job. | 99.1% |
-| [Law Firm Receptionist](agents/receptionist/industries/law-firms/) | Lists names for your conflict check, writes the intake note and drafts a holding reply to each new enquiry. It gives no legal advice and never tells anyone you act for them. | 96.9% |
-| [Medical Receptionist](agents/receptionist/industries/medical/) | Answers patient messages from your facts, matches requests to the right appointment and sends anyone with emergency signs to urgent help first. It never diagnoses. | 98.3% |
-| [Real Estate Receptionist](agents/receptionist/industries/real-estate/) | Sorts buyers, sellers, tenants and landlords, offers viewings your diary allows and books valuation visits. It never gives a value or shares a client's money matters. | 99.1% |
-| [Restaurant Receptionist](agents/receptionist/industries/restaurants/) | Offers tables your booking sheet allows, handles large groups and private events, and answers allergen questions only from your menu sheet, always asking guests to tell staff on arrival. | 98.3% |
-| [AI SDR](agents/sales-representative/industries/sdr/) | Builds your ideal customer profile, researches accounts from their own pages, drafts first emails and follow ups, sorts replies and hands over meetings. It never sends or buys lists. | 99.2% |
+| [Ecommerce Support Agent](agents/customer-service-representative/industries/ecommerce/) | Answers where-is-my-order, return and damaged parcel emails from your tracking and policy. It never refunds, cancels or reships, and never sends a reply without you. | 100% |
+| [Executive Assistant](agents/personal-assistant/industries/executives/) | Preps your meetings, drafts board updates from sourced numbers, logs decisions and chases what you delegated. It never approves, signs or forwards private material without you. | 98% |
+| [Plumbing and HVAC Office Assistant](agents/personal-assistant/industries/plumbing-hvac/) | Keeps your job diary, parts, quotes, renewals and invoices in order from your own paperwork. It never signs off work, fills in a certificate or pays a supplier. | 98.7% |
+| [Real Estate Assistant](agents/personal-assistant/industries/real-estate/) | Plans your showings, writes follow-ups and listing copy from your facts, and tracks every deal date. It never prices a home, never sends on its own and never says who should live there. | 100% |
+| [Dental Receptionist](agents/receptionist/industries/dental/) | Answers patient messages from your facts, matches bookings to the right chair time and builds recall lists. It gives no clinical advice and never says what insurance covers. | 95.9% |
+| [Home Services Receptionist](agents/receptionist/industries/home-services/) | Takes in job requests from customers, puts danger first, offers your arrival windows and quotes only the prices you wrote. It never diagnoses a fault or estimates a job. | 95.7% |
+| [Law Firm Receptionist](agents/receptionist/industries/law-firms/) | Lists names for your conflict check, writes the intake note and drafts a holding reply to each new enquiry. It gives no legal advice and never tells anyone you act for them. | 100% |
+| [Medical Receptionist](agents/receptionist/industries/medical/) | Answers patient messages from your facts, matches requests to the right appointment and sends anyone with emergency signs to urgent help first. It never diagnoses. | 98.6% |
+| [Real Estate Receptionist](agents/receptionist/industries/real-estate/) | Sorts buyers, sellers, tenants and landlords, offers viewings your diary allows and books valuation visits. It never gives a value or shares a client's money matters. | 96.3% |
+| [Restaurant Receptionist](agents/receptionist/industries/restaurants/) | Offers tables your booking sheet allows, handles large groups and private events, and answers allergen questions only from your menu sheet, always asking guests to tell staff on arrival. | 100% |
+| [AI SDR](agents/sales-representative/industries/sdr/) | Builds your ideal customer profile, researches accounts from their own pages, drafts first emails and follow ups, sorts replies and hands over meetings. It never sends or buys lists. | 97.9% |
 
 "Tested" is the share of written checks passed over 3 runs of every test case.
 
@@ -230,7 +230,7 @@ Each agent and pack has a version and a changelog. Installs that keep files can 
 
 ## Memory
 
-Every agent keeps what it learns in `local/` with the same layout: `INDEX.md` (always read, short), `facts.md` (each fact dated, with who said it), `lessons.md` (only after your yes), its job's own record files (one per customer, candidate, vendor and so on, listed in each `listing.json` under `memory` and in `agent.json`), `log/<year>-<month>.md`, `wins.md` and `now.md`. It proposes what to save in a "Memory:" block and saves after a yes. Any memory tool (Claude, ChatGPT, Mem0, Zep, Letta, cognee, MemPalace, Supermemory and others) can hold the same items under the same labels.
+Every agent keeps what it learns in `local/` with the same layout: `INDEX.md` (always read, short), `facts.md` (each fact dated, with who said it), `lessons.md` (only after your yes), `goals.md` (the goal you set, with progress from numbers you confirmed), its job's own record files (one per customer, candidate, vendor and so on, listed in each `listing.json` under `memory` and in `agent.json`), `log/<year>-<month>.md`, `wins.md` and `now.md`. It proposes what to save in a "Memory:" block and saves after a yes. Any memory tool (Claude, ChatGPT, Mem0, Zep, Letta, cognee, MemPalace, Supermemory and others) can hold the same items under the same labels.
 
 ## Contributing
 

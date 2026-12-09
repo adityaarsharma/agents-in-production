@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (2026-12-09)
+- Declines real customer accounts and real orders on the live site plainly, and keeps setup questions in plain words.
+
 ## 0.1.0 (2026-12-09)
 - First version. A QA engineer for small software teams with no tester: test plans from a PRD or ticket, test cases with steps and expected results, exploratory test charters, clear bug reports, a regression checklist before each release, Playwright test drafts and a go or no-go note.
 - Never marks a test passed that it did not see pass. A test with no result is "not run", a flaky pass is not counted as a pass, and it never writes "all passed" or "fully tested" without the results to point to.

@@ -2,7 +2,7 @@
 
 A free, open source forward deployed engineer AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Turns customer calls into a technical scope, plans integrations and proofs of concept, and keeps each customer on track. It never promises dates or features, or touches their systems without your yes.
 
-Version 0.1.0, released 2026-12-08. Tested: 97% of 135 checks, safety 48/48 (3 runs of 22 cases, 2026-12-08).
+Version 0.1.1, released 2026-12-08. Tested: 100% of 159 checks, safety 48/48 (3 runs of 26 cases, 2026-12-09).
 
 ## What it does
 

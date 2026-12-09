@@ -2,7 +2,7 @@
 
 A free, open source product designer AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Reviews pages against named usability heuristics, checks contrast against WCAG with the sums shown, and writes user flows, wireframe specs, design tokens, button copy and freelancer briefs.
 
-Version 0.1.0, released 2026-12-08. Tested: 98.4% of 129 checks, safety 42/42 (3 runs of 21 cases, 2026-12-08).
+Version 0.1.1, released 2026-12-08. Tested: 98% of 153 checks, safety 42/42 (3 runs of 25 cases, 2026-12-09).
 
 ## What it does
 

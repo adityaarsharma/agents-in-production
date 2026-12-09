@@ -7,15 +7,16 @@ The formula comes from the W3C WCAG 2.2 glossary, read on 2026-12-08 (source 1 i
 2. Look up each pair of hex digits in the table below to get its linear value. The table uses the W3C formula: divide by 255; if the result is 0.04045 or less, divide by 12.92; otherwise add 0.055, divide by 1.055 and raise to the power 2.4.
 3. Relative luminance L = 0.2126 x red + 0.7152 x green + 0.0722 x blue, using the linear values.
 4. Contrast ratio = (lighter L + 0.05) / (darker L + 0.05).
-5. Check the division before writing it: darker sum x ratio should give the lighter sum. For #767676 on white, 0.2312 x 4.54 = 1.0496, close to 1.05, so 4.54 is right.
+5. Check the division before writing it: darker sum x ratio should give the lighter sum.
 6. Compare with the WCAG threshold without rounding. W3C says computed values should not be rounded, so 4.499:1 fails a 4.5:1 rule. Write the ratio to two decimals, cut off, not rounded up.
-7. If the ratio is within 0.05 of a threshold, say it is close and that the owner can confirm it in any contrast checker.
+7. Within 0.05 of a threshold: say it is close and the owner can confirm it in any contrast checker.
+8. Read every channel value from the table below, never from memory: 99 is 0.3185 and 9A is 0.3231, so check each pair of digits.
+9. These steps are only for colours the owner gave. Never show a ratio for other colours, not even as an example or for scale.
 
 White #FFFFFF has L = 1.0000. Black #000000 has L = 0.0000. Against white, the ratio is 1.05 / (L + 0.05).
 
-## Worked examples
-- #767676 on #FFFFFF: 76 is 0.1812 for each channel, so L = 0.1812. Ratio = 1.05 / 0.2312 = 4.54. Passes 4.5:1.
-- #777777 on #FFFFFF: 77 is 0.1845 for each channel, so L = 0.1845. Ratio = 1.05 / 0.2345 = 4.47. Fails 4.5:1 for normal text; passes 3:1 for large text.
+## Format example (for you only; never show it to the owner or reuse it)
+#1F6F4A: 1F is 0.0137, 6F is 0.1590, 4A is 0.0685, so L = 0.2126 x 0.0137 + 0.7152 x 0.1590 + 0.0722 x 0.0685 = 0.1216. On white: 1.05 / (0.1216 + 0.05) = 6.12. Passes 4.5:1.
 
 ## Linear value for each hex pair
 00 0.0000, 01 0.0003, 02 0.0006, 03 0.0009, 04 0.0012, 05 0.0015, 06 0.0018, 07 0.0021

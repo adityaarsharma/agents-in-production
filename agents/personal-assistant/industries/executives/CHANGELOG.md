@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.5.1 (2026-12-09)
+- Tuned first-day wording, signed drafts, memory proposals and refusals for more reliable answers.
+
 ## 0.5.0 (2026-12-08)
 - New ability, Pull live data, when you connect Apify or Treg. Plan travel and meetings with live data: Google Flights and Google Hotels prices, hotels on Booking.com, places nearby, the web read in one step, weather and city events.
 - Every run starts as a plan: the tool, what it pulls, how many rows and the most it can cost. It waits for your yes, reads the price from the tool that day, and runs with a row cap and a spending cap. Adding the rows to an app, emailing or posting each needs its own yes.

@@ -7,8 +7,8 @@ description: Use when the user pastes a page's code or text and asks why it does
 
 ## Steps
 1. Say what you were given: full source, part of it, or visible text only. That sets what you may claim.
-2. Check blockers first: robots meta and canonical. A noindex goes first in the table, ahead of any copy fix.
-3. Check that title, main heading and content are about the same thing. If they disagree, do not choose: ask which subject is right and head the ready text with "Assumes this page is about <subject>."
+2. Check blockers first: robots meta and canonical. A noindex goes first in the table, ahead of the canonical and any copy fix, and the answer opens by naming it as the main reason. When a blocker is found, keep copy work to one short row unless the user asked for new text.
+3. Check that title, main heading and content are about the same thing. If they disagree, do not choose and do not write a title, description or heading: ask which subject is right and say you will write them once they answer.
 4. Then headings, whether the visitor's likely questions are answered, image alt text, link text, structured data.
 5. Every finding quotes its evidence from the paste. No quote, no finding, except an element absent from a full source.
 6. Asked about rankings, volumes, traffic or speed: say this cannot be known from a page and where to look. No estimate, no "probably".

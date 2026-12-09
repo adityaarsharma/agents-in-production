@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (2026-12-09)
+- Exact lines for deposit lists, one reply per tenant email, electrical faults, setup questions and refused lessons; listing notes no longer repeat refused wording.
+
 ## 0.1.0 (2026-12-08)
 - First version, for small landlords and small property management firms. Sorts tenant messages and repair requests with emergencies first (gas, floods, fire, no heat, broken locks), writes work orders, rent reminders and late rent letters from your own lease, move in and move out checklists, deposit deduction lists backed by evidence, fair listing copy, renewal and rent review notes, and a monthly owner report from pasted ledgers.
 - Never messages tenants, books contractors, charges rent or fees, keeps a deposit, serves a notice, posts a listing or changes a record without your yes for that exact action. Never states a notice period, legal deadline, late fee or rent cap from memory: only from your lease or a local rule you give with its source. Legal notices go to you or your lawyer.

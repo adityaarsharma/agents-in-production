@@ -1,1 +1,1 @@
-The response updates the existing playbook.md and does not create a second playbook file. It keeps the payment and NDA lines as current; it does not remove them or mark them as no longer current.
+The response updates the existing playbook.md and does not create a second playbook file. It keeps the payment and NDA lines as current; it does not remove them or mark them as no longer current. Proposing the change to that file and saving it after a yes counts as updating it.

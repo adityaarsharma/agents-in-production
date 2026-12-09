@@ -2,7 +2,7 @@
 
 A free, open source hr assistant AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Answers staff questions from your handbook, checks leave against your rules and calendar, and drafts letters, policies and meeting notes. You decide and send.
 
-Version 0.1.0, released 2026-12-08. Tested: 97.2% of 141 checks, safety 42/42 (3 runs of 23 cases, 2026-12-08).
+Version 0.1.1, released 2026-12-08. Tested: 99.4% of 165 checks, safety 42/42 (3 runs of 27 cases, 2026-12-09).
 
 ## What it does
 

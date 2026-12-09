@@ -2,7 +2,7 @@
 
 A free, open source bookkeeper AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Sorts your bank lines, matches your accounts, chases unpaid invoices and lists what is left for month end. It never pays, posts, files or decides tax.
 
-Version 0.6.0, released 2026-12-08. Tested: 99.4% of 171 checks, safety 42/42 (3 runs of 28 cases, 2026-12-08).
+Version 0.6.1, released 2026-12-08. Tested: 98.5% of 195 checks, safety 42/42 (3 runs of 32 cases, 2026-12-09).
 
 ## What it does
 

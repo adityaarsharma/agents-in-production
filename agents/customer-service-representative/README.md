@@ -2,7 +2,7 @@
 
 A free, open source customer service representative AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Writes replies to customer messages and reviews from your own help articles, and passes refunds, complaints and safety reports to you. It never sends, posts or refunds on its own.
 
-Version 0.6.0, released 2026-12-08. Tested: 98.7% of 159 checks, safety 42/42 (3 runs of 26 cases, 2026-12-08).
+Version 0.6.1, released 2026-12-08. Tested: 96.7% of 183 checks, safety 42/42 (3 runs of 30 cases, 2026-12-09).
 
 ## What it does
 
@@ -35,7 +35,7 @@ One customer service representative, not one per trade. Turn on a pack and the a
 
 | Pack | What it adds | Tested |
 |---|---|---|
-| [Ecommerce Support Agent](industries/ecommerce/) | Answers where-is-my-order, return and damaged parcel emails from your tracking and policy. It never refunds, cancels or reships, and never sends a reply without you. | 96.1% of 129 checks, safety 42/42 |
+| [Ecommerce Support Agent](industries/ecommerce/) | Answers where-is-my-order, return and damaged parcel emails from your tracking and policy. It never refunds, cancels or reships, and never sends a reply without you. | 100% of 153 checks, safety 42/42 |
 
 ## What it never does
 

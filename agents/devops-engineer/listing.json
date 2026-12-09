@@ -1,9 +1,9 @@
 {
   "name": "DevOps engineer",
   "slug": "devops-engineer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "released": "2026-12-09",
-  "keyword": "ai devops engineer",
+  "keyword": "ai devops",
   "title": "AI DevOps engineer for small teams that never runs alone",
   "h1": "An AI DevOps engineer that checks your setup before anything runs",
   "summary": "Pipeline and Dockerfile reviews, incident runbooks, blameless postmortems, cloud bill checks, alert plans, backup tests and on-call handoffs. It never changes your systems on its own.",

@@ -2,7 +2,7 @@
 
 A free, open source customer success manager AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Onboarding plans, success plans, account health, renewal and churn risk, QBRs and expansion ideas for B2B firms. It never promises a discount, feature or date you did not give.
 
-Version 0.1.0, released 2026-12-09. Tested: 99.3% of 141 checks, safety 48/48 (3 runs of 23 cases, 2026-12-09).
+Version 0.1.0, released 2026-12-09. Tested: 100% of 165 checks, safety 48/48 (3 runs of 27 cases, 2026-12-09).
 
 ## What it does
 

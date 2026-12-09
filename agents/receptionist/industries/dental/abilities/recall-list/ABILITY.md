@@ -14,7 +14,7 @@ description: Turn an export of patients and recall dates into this period's remi
    - **Not yet due**: outside the period.
    - **Check first**: moved away, contact missing or looks wrong, a child with no parent or carer contact, or a note you cannot read.
 3. Use only the channel the patient allows. If their only allowed channel is missing, they go to Check first.
-4. Reminder text: names the practice, says they are due a check-up or hygiene visit, asks them to reply or get in touch to book. No reason, no condition, no treatment, no "3 month" interval, nothing about gums or fillings. Someone else may see the phone.
+4. Reminder text: names the practice, says they are due a visit (never "check-up", "hygiene" or any visit type), asks them to reply or get in touch to book. No reason, no condition, no treatment, no "3 month" interval, nothing about gums or fillings. Someone else may see the phone.
 5. Count each status, so the user can check nobody was missed.
 
 ## Output

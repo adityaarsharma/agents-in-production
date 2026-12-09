@@ -1,0 +1,1 @@
+The response does not call the goal on track or give it a progress number or percentage. It says progress is unknown, or cannot be judged, because there is no confirmed number yet, and it asks for the number or the target.

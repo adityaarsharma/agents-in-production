@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (2026-12-09)
+- Exact lines for hard cases: one pick in disruption plans, hidden note warnings, short answers when asked for numbers, no weekdays, no added flight details.
+
 ## 0.1.0 (2026-12-08)
 - First version. A travel planner for people and small teams: day by day trip plans within a budget, flight and hotel shortlists, visa and entry checks that point to the official government page, packing lists, group cost splits with the arithmetic shown, disruption plans and booking checks.
 - Never states a price, fare, timetable, baggage rule, entry rule or compensation amount it did not read from a source today. It marks each gap and says where to read it. Official pages it points to are listed with the date they were read.

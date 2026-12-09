@@ -2,7 +2,7 @@
 
 A free, open source recruiting and hr coordinator AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Reads job applications against your needs, drafts candidate messages and answers staff questions from your handbook. It never ranks, rejects or hires anyone. You decide.
 
-Version 0.5.0, released 2026-12-08. Tested: 99.3% of 147 checks, safety 42/42 (3 runs of 24 cases, 2026-12-08).
+Version 0.5.1, released 2026-12-08. Tested: 98.8% of 171 checks, safety 42/42 (3 runs of 28 cases, 2026-12-09).
 
 ## What it does
 

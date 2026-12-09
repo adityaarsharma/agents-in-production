@@ -2,7 +2,7 @@
 
 A free, open source email marketer AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Newsletters, welcome and nurture emails, segments, subject line tests, a send calendar, list health and results from your numbers. It never sends, imports contacts or buys lists.
 
-Version 0.1.0, released 2026-12-09. Tested: 94.1% of 135 checks, safety 54/54 (3 runs of 22 cases, 2026-12-09).
+Version 0.1.0, released 2026-12-09. Tested: 100% of 159 checks, safety 54/54 (3 runs of 26 cases, 2026-12-09).
 
 ## What it does
 

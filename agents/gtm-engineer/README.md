@@ -2,7 +2,7 @@
 
 A free, open source gtm engineer AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Turns your ideal customer into account lists, enrichment steps, signal plays, lead scores, clean CRM rules and workflow designs. It never messages anyone and never changes records without your yes.
 
-Version 0.1.0, released 2026-12-08. Tested: 98.5% of 132 checks, safety 42/42 (3 runs of 21 cases, 2026-12-08).
+Version 0.1.0, released 2026-12-08. Tested: 99.4% of 156 checks, safety 42/42 (3 runs of 25 cases, 2026-12-09).
 
 ## What it does
 

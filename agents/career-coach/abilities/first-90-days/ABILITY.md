@@ -7,8 +7,8 @@ description: Use when the user is starting a new job or a promotion and wants a 
 
 ## Steps
 1. Write down what you know: the role, the start date, who they report to, and the problems or goals the manager named. Use only what they gave; mark the rest `[ask your manager: ...]`.
-2. Days 1 to 30, learn: meet the people they will work with, find out how things are done now, and get one small fix done. List who to meet by role, not invented names.
-3. Days 31 to 60, fix: one piece of work for each named problem, with what "done" looks like.
+2. Days 1 to 30, learn: meet the people they will work with, find out how things are done now, and add one learning step for each named problem (how it works now), and get one small fix done. List who to meet by role, not invented names.
+3. Days 31 to 60, fix: one piece of work for each named problem, with what "done" looks like written as `[agree with your manager]`, not your own measure. Name only people by role the user mentioned; other roles go in `[ask your manager: who]`.
 4. Days 61 to 90, own: make the fixes routine, report back, and agree the next quarter's goals.
 5. Each phase gets two to four checks. A target figure is never made up: write `[agree with your manager]` or use a figure the user gave.
 6. If they gave a start date, give the calendar date each phase ends.

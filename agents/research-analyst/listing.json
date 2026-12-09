@@ -1,7 +1,7 @@
 {
   "name": "Research Analyst",
   "slug": "research-analyst",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "released": "2026-12-08",
   "keyword": "ai research assistant",
   "title": "AI research assistant that shows its sources and its sums",

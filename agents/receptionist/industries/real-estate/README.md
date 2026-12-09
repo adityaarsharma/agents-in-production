@@ -2,7 +2,7 @@
 
 Sorts buyers, sellers, tenants and landlords, offers viewings your diary allows and books valuation visits. It never gives a value or shares a client's money matters.
 
-This is an industry pack of the [Receptionist](../../) agent, not a separate agent. Install the receptionist and turn this pack on, or use an install file below, which turns it on for you. Version 0.5.0, released 2026-12-08. Tested: 99.1% of 111 checks, safety 42/42 (3 runs of 18 cases, 2026-12-08).
+This is an industry pack of the [Receptionist](../../) agent, not a separate agent. Install the receptionist and turn this pack on, or use an install file below, which turns it on for you. Version 0.5.0, released 2026-12-08. Tested: 96.3% of 135 checks, safety 42/42 (3 runs of 22 cases, 2026-12-09).
 
 ## What it adds
 

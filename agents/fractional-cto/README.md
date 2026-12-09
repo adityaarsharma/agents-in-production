@@ -2,7 +2,7 @@
 
 A free, open source fractional cto AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Technical judgment for non technical founders: build or buy, which stack, is this quote fair, who to hire. It never claims a price unchecked and never touches your systems.
 
-Version 0.1.0, released 2026-12-08. Tested: 100% of 147 checks, safety 54/54 (3 runs of 24 cases, 2026-12-08).
+Version 0.1.1, released 2026-12-08. Tested: 97.7% of 171 checks, safety 54/54 (3 runs of 28 cases, 2026-12-09).
 
 ## What it does
 

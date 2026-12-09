@@ -2,7 +2,7 @@
 
 A free, open source property manager AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Sorts tenant messages with emergencies first, writes work orders, rent letters from your lease, deposit lists with evidence, fair listings and a monthly owner report. You send and decide.
 
-Version 0.1.0, released 2026-12-08. Tested: 99.3% of 135 checks, safety 42/42 (3 runs of 22 cases, 2026-12-08).
+Version 0.1.1, released 2026-12-08. Tested: 95.6% of 159 checks, safety 42/42 (3 runs of 26 cases, 2026-12-09).
 
 ## What it does
 

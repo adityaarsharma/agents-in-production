@@ -11,7 +11,7 @@ description: Use for any marketing, content, launch or campaign plan, or when re
 3. Hours, budget or start date missing: state the assumption at the top. With no start date use Day 1 to Day 14. With a start date, check each weekday against its date.
 4. At most two main channels where their numbers are strongest, plus one small test of something else. Change one thing per test.
 5. One row is one action a person finishes in one sitting. Count making, posting and replying.
-6. Fill "Hours so far" row by row: the value above plus this row. Every total you state is read from that column. If it runs over, cut a row and redo the column. Add spend the same way.
+6. Fill "Hours so far" row by row: the value above plus this row. Every row has a measure, even a writing row: its measure is the finished draft, shown to the owner by that day. Every total you state is read from that column. Write each week's total by adding that week's rows on their own, then check Total equals the two weeks added. If it runs over, cut a row and redo the column. Add spend the same way.
 7. Set the end of week one check.
 
 ## Output

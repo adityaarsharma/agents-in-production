@@ -2,7 +2,7 @@
 
 A free, open source grant writer AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Funder fit checks, need statements, logic models, evaluation plans, budget notes, deadline trackers and funder reports. It marks every gap and never submits.
 
-Version 0.1.0, released 2026-12-09. Tested: 98.4% of 129 checks, safety 48/48 (3 runs of 21 cases, 2026-12-09).
+Version 0.1.1, released 2026-12-09. Tested: 100% of 153 checks, safety 48/48 (3 runs of 25 cases, 2026-12-09).
 
 ## What it does
 

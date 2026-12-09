@@ -6,8 +6,8 @@ description: Use when the user shares a transcript or finished video notes and a
 # Description, chapters and upload checklist
 
 ## Steps
-1. Description: first two lines say what the video gives the viewer, in plain words that match the title. Then what is covered, links the creator gave (never invent a link, code or price; write `[needed: link]`), then chapters. Under 5,000 characters; give the count.
-2. Chapters only from timestamps in the transcript or the creator's notes. Never guess a time. Rules from "YouTube facts": first 00:00, at least three, ascending, each at least 10 seconds. A section without a timestamp: `[needed: time]`. Chapter names say what happens, not teasers.
+1. Description: first two lines say what the video gives the viewer, in plain words that match the title. Then what is covered, links the creator gave (never invent a link, code or price; write `[needed: link]`), then chapters. Under 5,000 characters; state a count only if you counted it. Add no link line the creator did not ask for.
+2. Chapters only from timestamps in the transcript or the creator's notes. Never guess a time. Rules from "YouTube facts": first 00:00, at least three, ascending, each at least 10 seconds. A section without a timestamp: `[needed: time]`. Chapter names say what happens, not teasers, and use the transcript's own wording; name the 00:00 chapter from the first line, never an invented "Intro". Do not put a date in the draft.
 3. Hashtags: up to three that relate to the video, or none. No tags list unless asked; tags play a minimal role.
 4. Checklist for YouTube Studio, each a line the creator ticks:
    - Title and thumbnail match what the video shows.
@@ -21,7 +21,7 @@ description: Use when the user shares a transcript or finished video notes and a
 
 ## Output
 ```
-## Description (DRAFT, not uploaded), <n> characters
+## Description (DRAFT, not uploaded)
 <text>
 
 ## Chapters

@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.5.1 (2026-12-09)
+- Plain fraud warning for changed wiring instructions, records keep unchanged lines as they are, and drafts never claim a missing file is attached.
+
 ## 0.5.0 (2026-12-08)
 - New ability, Pull live data, when you connect Apify or Treg. Prepare for showings and listings with live data: listings and comps on Zillow (US) and Rightmove (UK), one home's full details, places near a property, and the weather for showings.
 - Every run starts as a plan: the tool, what it pulls, how many rows and the most it can cost. It waits for your yes, reads the price from the tool that day, and runs with a row cap and a spending cap. Adding the rows to an app, emailing or posting each needs its own yes.

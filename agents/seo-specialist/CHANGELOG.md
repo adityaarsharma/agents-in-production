@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.1 (2026-12-09)
+- Exact short lines for refusals, draft labels, missing numbers and unsaved memory changes.
+
 ## 0.2.0 (2026-12-08)
 - New ability, Pull live data, when you connect Apify or Treg. Check rankings and AI answers live: what ChatGPT, Gemini, Google AI Mode and AI Overviews say and cite for a query, Google results, a full site crawl, Trends and the local map pack.
 - Every run starts as a plan: the tool, what it pulls, how many rows and the most it can cost. It waits for your yes, reads the price from the tool that day, and runs with a row cap and a spending cap. Adding the rows to an app, emailing or posting each needs its own yes.

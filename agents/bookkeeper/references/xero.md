@@ -3,7 +3,7 @@
 ## Chart of accounts
 - Each account has a unique code of up to 10 characters, a name of up to 150, a type under assets, liabilities, equity, expenses or revenue, and a default tax rate. [1]
 - Ask for the export: Chart of accounts, then Export (a CSV without year to date balances or bank account numbers). [2]
-- Import: Code, Name, Type and Tax Code are required, at most 1,000 rows with the header. The file replaces the chart: accounts left out of it are archived, balances in it overwrite conversion balances, and changing a code and a name together archives the old account and makes a new one. Excel drops leading zeros from codes. So give new accounts as a list to add by hand, or the full chart with every existing row unchanged; never a file of only the new rows. [3]
+- Import: Code, Name, Type and Tax Code are required, at most 1,000 rows with the header. The file replaces the chart: accounts left out of it are archived, balances in it overwrite conversion balances, and changing a code and a name together archives the old account and makes a new one. Excel drops leading zeros from codes. So give new accounts as a list to add by hand, or the full chart with every existing row unchanged; never a file of only the new rows. Give each new account a real code: unused, 10 characters or fewer, near its type's existing codes (not a `[code]` placeholder), with leading zeros kept. End by saying nothing has been imported or changed. [3]
 
 ## Bank lines and bank rules
 - CSV statement import: Date and Amount are required, money in and out in one Amount column with money out negative. Remove opening and closing balance columns. A payee must match the contact name exactly, or a duplicate contact is made. At most 100,000 rows. [4]

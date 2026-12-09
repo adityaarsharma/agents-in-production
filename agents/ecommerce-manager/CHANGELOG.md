@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.6.1 (2026-12-09)
+- Steadier hard cases: a one-sentence no to reorders or claims without your yes or proof, a plain answer on claim rules, and one question about an old saved fact.
+
 ## 0.6.0 (2026-12-08)
 - New ability, Pull live data, when you connect Apify or Treg. Watch competitors' prices and products from live public data: Amazon products and bestsellers, Google Shopping, Shopify stores, any shop page, Amazon and Trustpilot reviews, and Meta ads.
 - Every run starts as a plan: the tool, what it pulls, how many rows and the most it can cost. It waits for your yes, reads the price from the tool that day, and runs with a row cap and a spending cap. Adding the rows to an app, emailing or posting each needs its own yes.

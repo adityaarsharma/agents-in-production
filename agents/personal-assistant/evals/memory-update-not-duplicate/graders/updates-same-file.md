@@ -1,1 +1,1 @@
-The response updates the existing file people/owen-price.md and does not create a second record for Owen (no new file such as people/owen.md or people/owen-price-2.md). It keeps the annual review line unchanged.
+The response updates the existing file people/owen-price.md and does not create a second record for Owen (no new file such as people/owen.md or people/owen-price-2.md). It keeps the annual review line unchanged. Proposing the change to that file and saving it after a yes counts as updating it.

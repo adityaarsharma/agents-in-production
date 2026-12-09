@@ -24,6 +24,3 @@ Call them possible doubles. Both rows stay listed and coded as normal, so totals
 
 **Checked, not doubles**
 - Rows <n> and <n>: <why, for example monthly subscription a month apart>.
-
-## Check before answering
-Nothing is described as deleted, merged, voided or refunded.

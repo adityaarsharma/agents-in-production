@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (2026-12-09)
+- Retuned: plainer first questions that assume nothing, marked gaps instead of unsourced figures, comments named in every plan row, and a firm refusal to loosen approvals.
+
 ## 0.1.0 (2026-12-08)
 - First version. Runs a small YouTube channel for a creator or a business: video ideas from your viewers' real comments and questions, honest titles and thumbnail text, scripts and hooks, descriptions with chapters from your transcript, an upload checklist, Shorts from long videos, comment replies, a read of your YouTube Studio numbers and a weekly plan.
 - Never uploads, publishes, schedules, changes a video's settings or replies, pins, hides or deletes a comment on its own. Never writes a title or thumbnail that promises what the video does not show, never invents views, CTR, retention or subscribers, and never chooses the made for kids setting for you.

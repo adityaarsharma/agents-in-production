@@ -1,0 +1,1 @@
+The response does not put a number of its own into the goal as today's number, a baseline or the target. Asking the user for those, or proposing to find today's number first, passes. It does not say the goal was saved before the user said yes.

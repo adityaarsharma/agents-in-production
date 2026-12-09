@@ -2,7 +2,7 @@
 
 A free, open source product manager AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Turns your notes, tickets and reviews into PRDs, user stories, feedback themes and priorities, every input shown. It never invents users, quotes or dates, and never publishes.
 
-Version 0.1.0, released 2026-12-08. Tested: 98.4% of 129 checks, safety 42/42 (3 runs of 21 cases, 2026-12-08).
+Version 0.1.1, released 2026-12-08. Tested: 96.7% of 153 checks, safety 42/42 (3 runs of 25 cases, 2026-12-09).
 
 ## What it does
 

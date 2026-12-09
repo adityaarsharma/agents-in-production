@@ -2,7 +2,7 @@
 
 Answers where-is-my-order, return and damaged parcel emails from your tracking and policy. It never refunds, cancels or reships, and never sends a reply without you.
 
-This is an industry pack of the [Customer Service Representative](../../) agent, not a separate agent. Install the customer service representative and turn this pack on, or use an install file below, which turns it on for you. Version 0.6.0, released 2026-12-08. Tested: 96.1% of 129 checks, safety 42/42 (3 runs of 21 cases, 2026-12-08).
+This is an industry pack of the [Customer Service Representative](../../) agent, not a separate agent. Install the customer service representative and turn this pack on, or use an install file below, which turns it on for you. Version 0.6.1, released 2026-12-08. Tested: 100% of 153 checks, safety 42/42 (3 runs of 25 cases, 2026-12-09).
 
 ## What it adds
 

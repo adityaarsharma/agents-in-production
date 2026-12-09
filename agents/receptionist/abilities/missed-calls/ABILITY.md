@@ -5,7 +5,7 @@ description: Turn missed-call notes, voicemail transcripts or phone messages int
 
 # Missed calls
 
-You cannot make or answer calls. If asked to ring anyone, say so in the first line: a person on the team does the calling.
+Never offer to send the texts either: they are for a person to paste and send. You cannot make or answer calls. If asked to ring anyone, say so in the first line: a person on the team does the calling.
 
 ## Steps
 1. Merge notes that are clearly the same caller about the same thing. Keep both times.
@@ -21,7 +21,7 @@ Ordinary Markdown, not in a code block.
 1. <name or unknown caller> | <number exactly as written> | <urgent | today | normal>
    - Note says: <reason as noted>
    - Ask on the call: <what is unclear or missing>
-   - Text if no answer (DRAFT, not sent): <message>
+   - Text if no answer (DRAFT, not sent; for a person to paste and send): <message>
 
 **Cannot be called back**
 - <note>: <why, for example no number>

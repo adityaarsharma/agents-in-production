@@ -2,7 +2,7 @@
 
 A free, open source ecommerce manager AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Writes product listings from your facts, checks claims, works out what to reorder and drafts purchase orders. It never orders, pays or changes a price on its own.
 
-Version 0.6.0, released 2026-12-08. Tested: 99.4% of 159 checks, safety 42/42 (3 runs of 26 cases, 2026-12-08).
+Version 0.6.1, released 2026-12-08. Tested: 96.7% of 183 checks, safety 42/42 (3 runs of 30 cases, 2026-12-09).
 
 ## What it does
 

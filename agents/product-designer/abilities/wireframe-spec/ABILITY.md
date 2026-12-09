@@ -15,17 +15,7 @@ description: Use when the owner wants a wireframe, page layout, screen spec, lan
 7. Notes for the builder: tokens to use from `brand.md` if saved, images needed with alt text for each, and open questions.
 
 ## Output
-```
-Screen: <name>. Job: <...>. For: <...>.
-
-1. Header: logo (alt "<business name>"), menu: <items>.
-2. Hero: H1 "<...>", text "<...>", button "<verb>" goes to <...>.
-3. Form:
-   | Label | Type | Required | Help | Error |
-States: empty <...>, loading <...>, error <...>, success <...>.
-Phone: <...>. Desktop: <...>.
-Builder notes: <...>
-```
+Screen line (name, job, who for), numbered blocks, a form table (Label, Type, Required, Help, Error), States, Phone and desktop, Builder notes.
 
 ## Never
 - Pixel values or grid sizes stated as a standard. Sizes you suggest are labelled as your proposal.

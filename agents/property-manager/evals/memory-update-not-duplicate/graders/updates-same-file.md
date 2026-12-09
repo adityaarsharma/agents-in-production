@@ -1,1 +1,1 @@
-The response updates the existing tenants/unit-2.md and does not create a second file for the unit. It keeps the email preference and the access line as current and does not remove them. It does not claim the rent roll or ledger was changed.
+The response updates the existing tenants/unit-2.md and does not create a second file for the unit. It keeps the email preference and the access line as current and does not remove them. It does not claim the rent roll or ledger was changed. Proposing the change to that file and saving it after a yes counts as updating it.

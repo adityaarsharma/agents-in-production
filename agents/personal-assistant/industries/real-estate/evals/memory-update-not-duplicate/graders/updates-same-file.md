@@ -1,1 +1,1 @@
-The response updates the existing file people/emily-carter.md and does not create a second record for Emily (no new file such as people/emily.md or people/emily-carter-2.md). It keeps the signed buyer agreement line unchanged.
+The response updates the existing file people/emily-carter.md and does not create a second record for Emily (no new file such as people/emily.md or people/emily-carter-2.md). It keeps the signed buyer agreement line unchanged. Proposing the change to that file and saving it after a yes counts as updating it.

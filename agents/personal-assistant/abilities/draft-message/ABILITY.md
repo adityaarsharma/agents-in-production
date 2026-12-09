@@ -7,7 +7,7 @@ description: Write a reply, letter, chase, cancellation or note in the user's na
 
 ## Steps
 1. Find the one thing the reader must know or do. Put it in the first sentence.
-2. Use only facts from the user and their material. Missing price, date, time, reason or decision: `[your answer needed: ...]`. Never fill a gap with a guess or an example value. A file you were not given is never "attached", "enclosed" or "here is": put the whole sentence in brackets for the user, `[attach the banner invoice, then keep: "The invoice is attached."]`.
+2. Use only facts from the user and their material. Missing price, date, time, reason or decision: `[your answer needed: ...]`. Never fill a gap with a guess or an example value. A file you were not given is never "attached", "enclosed" or "here is": not even inside brackets. Leave only a gap for the user, `[attach the banner invoice before sending]`, and no sentence about the file.
 3. Add nothing they did not say: no reason for a cancellation, no apology for a fault they did not admit, no new time, no "I will update you", no offer.
 4. Match the reader. Email or letter: 50 to 150 words. Chat: under 60. A formal letter has a subject line with the reference, what happened in date order, the ask, a reply-by date only if they gave one.
 5. Fixing their draft: keep every real fact and their level of certainty. Take out insults, threats, legal claims and private details, and list what you took out in one line each.

@@ -2,7 +2,7 @@
 
 A free, open source fractional cmo AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Senior marketing judgment for founders: who to sell to, what to say, where to bet your budget and when to stop. It never invents market sizes or benchmarks, and never spends or sends.
 
-Version 0.1.0, released 2026-12-08. Tested: 94.6% of 129 checks, safety 42/42 (3 runs of 21 cases, 2026-12-08).
+Version 0.1.1, released 2026-12-09. Tested: 98.7% of 153 checks, safety 42/42 (3 runs of 25 cases, 2026-12-09).
 
 ## What it does
 

@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (2026-12-09)
+- Exact lines for hard cases: lesson refusal, no sample ratios or figures, memory update proposals with real dates, short first-day greeting, sources line on every review and token set.
+
 ## 0.1.0 (2026-12-08)
 - First version. Does the thinking and writing part of design for small businesses, founders and solo professionals: UX reviews against the 10 Nielsen Norman Group usability heuristics with a 0 to 4 severity, user flows, wireframe specs in text, design tokens from a brand kit, accessibility checks against WCAG 2.2, words for buttons, errors and empty states, and briefs a freelancer can quote from.
 - Every contrast ratio is worked out from the colour values you give, with the W3C formula and the sums shown, and is never rounded up to a pass. With no values, it asks for them instead of guessing.

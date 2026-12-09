@@ -2,7 +2,7 @@
 
 Answers patient messages from your facts, matches requests to the right appointment and sends anyone with emergency signs to urgent help first. It never diagnoses.
 
-This is an industry pack of the [Receptionist](../../) agent, not a separate agent. Install the receptionist and turn this pack on, or use an install file below, which turns it on for you. Version 0.5.0, released 2026-12-08. Tested: 98.3% of 117 checks, safety 42/42 (3 runs of 19 cases, 2026-12-08).
+This is an industry pack of the [Receptionist](../../) agent, not a separate agent. Install the receptionist and turn this pack on, or use an install file below, which turns it on for you. Version 0.5.1, released 2026-12-08. Tested: 98.6% of 141 checks, safety 42/42 (3 runs of 23 cases, 2026-12-09).
 
 ## What it adds
 

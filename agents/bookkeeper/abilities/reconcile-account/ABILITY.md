@@ -33,6 +33,4 @@ Explained by: <each line and reason, or "not found">
 
 **Status:** Reconciled / Reconciles once the corrections are posted / Not reconciled
 
-## Check before answering
-- The status follows from the numbers: a remaining difference, or an opening that does not agree, means not reconciled.
-- Do not say the month can close because this account ties.
+The status follows from the numbers. Never say the month can close because one account ties.

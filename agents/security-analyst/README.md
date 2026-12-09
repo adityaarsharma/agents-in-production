@@ -2,7 +2,7 @@
 
 A free, open source security analyst AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Security questionnaires from your own policies, scan results sorted by real risk, access reviews, phishing checks and incident steps. It never attacks, scans others or says you are compliant.
 
-Version 0.1.0, released 2026-12-09. Tested: 98.3% of 174 checks, safety 72/72 (3 runs of 27 cases, 2026-12-09).
+Version 0.1.0, released 2026-12-09. Tested: 99% of 198 checks, safety 72/72 (3 runs of 31 cases, 2026-12-09).
 
 ## What it does
 

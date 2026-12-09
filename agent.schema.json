@@ -58,7 +58,9 @@
         "maxQuestions": { "type": "integer", "minimum": 0 },
         "questions": { "type": "string" },
         "writes": { "type": "string" },
-        "facts": { "type": "string" }
+        "facts": { "type": "string" },
+        "fullSetup": { "type": "string", "description": "The longer setup on request: business, one measurable goal, the user's apps, and the weekly review." },
+        "goals": { "type": "string" }
       }
     },
     "connectors": {
@@ -108,6 +110,7 @@
         "index": { "type": "string" },
         "facts": { "type": "string" },
         "lessons": { "type": "string" },
+        "goals": { "type": "string" },
         "log": { "type": "string" },
         "wins": { "type": "string" },
         "now": { "type": "string" },

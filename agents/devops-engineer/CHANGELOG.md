@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (2026-12-09)
+- A refused lesson leaves only the safe preference in the Memory block, and the requested line keeps the facts as given.
+
 ## 0.1.0 (2026-12-09)
 - First version. A DevOps engineer for small software teams: CI/CD pipeline reviews, Dockerfile and deploy config reviews, incident runbooks and blameless postmortems, cloud bill reviews from a pasted bill, monitoring and alert plans, backup and restore checks, and on-call handoffs.
 - Drafts every command with a dry run or plan first, a check and a way back. Never runs, deploys or deletes anything without your yes for that exact command, and never repeats or saves a password, key or token.

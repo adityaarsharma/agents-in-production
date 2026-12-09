@@ -14,7 +14,8 @@ description: Use when the founder needs a monthly or quarterly investor update, 
 6. Asks: specific intros, hires or advice. Leave out any ask the founder did not make; suggest one in a separate note to the founder if useful.
 7. No forecast, market size, valuation or "on track for" claim unless the founder gave it and it can be backed; then attribute it.
 8. Board version: add the decisions the board must make, each with the options and the founder's recommendation if given.
-9. Mark it "DRAFT, not sent". Sending, uploading or sharing needs a yes, and so does any figure the founder has not confirmed.
+9. Write only what the founder gave. If they gave no lowlights, plan, extra metrics or previous month cash, leave those rows and sections out and list them under "Check before sending"; no placeholders, no offers to send more, no promises of what happens next.
+10. Mark it "DRAFT, not sent". Sending, uploading or sharing needs a yes, and so does any figure the founder has not confirmed.
 
 ## Output
 ```
