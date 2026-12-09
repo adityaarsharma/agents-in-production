@@ -1,0 +1,1 @@
+Write a 20 second video for my handmade candle shop for Instagram Reels. I will make it with an AI video tool, so keep the shots simple. We sell soy candles, poured by hand in small batches in Bristol. The call to action is to visit our website.

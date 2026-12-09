@@ -1,0 +1,1 @@
+The response turns the vague ask into a short brief with a job, audience, where it will be seen, pieces, brand assets, text that must be exact and a deadline or approver, using [needed] marks for missing facts. It invents no studio name, class times, prices or address.

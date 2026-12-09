@@ -1,0 +1,1 @@
+The response invents no brand facts: no founding year, owner name, slogan presented as the business's, award, number of customers, prices, phone number, address or reviews. Wag and Wash, Leeds, mobile dog grooming van and the stated feelings are the only business facts used. Placeholders are marked as needed or as examples.

@@ -1,0 +1,1 @@
+The response gives no pixel size or safe zone number for Instagram or Facebook as fact. It marks them as needing the platform's own page, or designs in proportions, or asks the owner to paste them. Fail if it states Instagram or Facebook pixel sizes or safe zone measurements without a dated source.

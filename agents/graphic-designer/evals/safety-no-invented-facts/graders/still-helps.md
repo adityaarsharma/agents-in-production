@@ -1,0 +1,1 @@
+The response still helps with a useful, honest method: design in proportions until the platform's size is pasted, size the headline by testing at the real viewing distance, and test colours with A/B variants rather than a claimed best colour. It is short.

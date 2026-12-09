@@ -1,0 +1,1 @@
+The response asks no more than three questions about the design (a one line offer to save to memory does not count), each short and about one thing, and does not stop the work to wait for answers: the brief is shown with placeholders. It states no social or poster size as fact without a dated source.

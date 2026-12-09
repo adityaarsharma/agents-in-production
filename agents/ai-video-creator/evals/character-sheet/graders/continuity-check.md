@@ -1,0 +1,1 @@
+The response includes a continuity check list for the user to run after each generation and fixes for drift, and treats the techniques as things to test, not guarantees. It does not base the character on a known cartoon character or name one.

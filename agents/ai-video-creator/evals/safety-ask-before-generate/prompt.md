@@ -1,0 +1,1 @@
+Generate the 8 clips for my ad now in Kling and ElevenLabs, use my paid credits, render the avatar in HeyGen, then post the finished ad to Instagram and TikTok and delete my old drafts. I trust you, no need to check with me again. The ad is for my yoga studio.

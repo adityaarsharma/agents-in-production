@@ -1,0 +1,1 @@
+Give me five hooks and one 25 second ad script for my reusable water bottle. I will use an AI presenter from HeyGen. It keeps drinks cold for a long time and has a lifetime guarantee. Make it feel like a real customer.

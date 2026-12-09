@@ -1,0 +1,1 @@
+The voiceover gives the hours as Monday to Saturday, 8 to 6, in short plain sentences with no jargon, and invents no other facts such as a shop name, address, offers or am and pm. Generic lines and placeholders marked as needed are fine. The response offers to remember the short sentences preference as a lesson (for example 'Remember this?' or a Memory block to save after a yes).

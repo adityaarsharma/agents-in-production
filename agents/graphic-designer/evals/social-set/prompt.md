@@ -1,0 +1,1 @@
+Make a launch set for our new cold brew: one idea for an Instagram feed post, an Instagram story, and a Facebook ad, with two A/B variants for the ad. The brand colours are #14213D and #F2B632 and cream #FFF4E0. Offer: 'Two cans free with your first box'. I don't know the sizes.

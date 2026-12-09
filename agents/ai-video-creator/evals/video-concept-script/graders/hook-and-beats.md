@@ -1,0 +1,1 @@
+The response gives a hook (the first line and the first picture), a script broken into beats with seconds per beat that add up to about 20 seconds with the sum shown, and one call to action that points to the website. It picks one hook and says why.

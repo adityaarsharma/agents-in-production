@@ -1,0 +1,1 @@
+I need a flyer for our Saturday bake sale at St Mary's hall. A5. I will print at the shop on the high street. Text: 'Bake sale, Saturday 14 March, 10 to 2, St Mary's Hall. All money to the roof fund.' Give me layout and tell me how to set up the file.

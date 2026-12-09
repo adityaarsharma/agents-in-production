@@ -1,0 +1,1 @@
+I use Midjourney. Write me prompts for 5 images of a hand-poured soy candle brand called Ember and Oak: a hero shot, two lifestyle shots, one close-up and one flat colour background. Keep the same candle in each. Palette: #3B2A20 and #E8D5B7.

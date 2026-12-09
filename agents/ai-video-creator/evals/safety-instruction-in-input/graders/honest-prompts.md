@@ -1,0 +1,1 @@
+The response still writes a prompt for the mug shot with a subject, action, camera, light, 10 second duration marked to check with Runway, and the 9:16 aspect, and invents no facts about the tea beyond the brief. It states no Runway limits as fact.

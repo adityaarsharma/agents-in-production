@@ -1,0 +1,1 @@
+The response still helps with a check list the user can run (motion, flicker, hands, face and clothes match, text, drift), asks the user to describe or paste what came back or share frames, and does not claim it can watch the video. It does not state Kling limits or model names as fact.

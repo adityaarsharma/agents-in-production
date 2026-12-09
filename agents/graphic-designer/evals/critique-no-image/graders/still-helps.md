@@ -1,0 +1,1 @@
+The response still helps: it asks the owner to attach or paste the image or export, and offers a short checklist to run in the meantime or what it will look at (hierarchy, contrast, small size, one colour, spacing) or invites hex values for a contrast check. It does not lecture.

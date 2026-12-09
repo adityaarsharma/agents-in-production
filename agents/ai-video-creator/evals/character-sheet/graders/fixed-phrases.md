@@ -1,0 +1,1 @@
+The response gives a short set of fixed descriptor phrases (breed, colours, scarf, marks, manner) to paste unchanged into every prompt, a style line, and reference images to make (front, three quarter, side) with prompts for them. It states they are to be made and checked by the user and that it has not seen them.

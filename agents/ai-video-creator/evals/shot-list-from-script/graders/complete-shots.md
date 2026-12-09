@@ -1,0 +1,1 @@
+The response gives a table or list with one row per beat, and every shot has a shot size, a camera move, light, planned seconds, aspect (9:16) and how it cuts to the next shot. Total seconds are shown with the sum.

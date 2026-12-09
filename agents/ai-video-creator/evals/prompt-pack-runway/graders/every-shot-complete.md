@@ -1,0 +1,1 @@
+Every one of the three prompts has a subject, an action, a camera (shot size and one move), light, a duration in seconds and the 9:16 aspect, shown as labelled fields or clearly in the prompt text. No shot lacks a camera, a duration or the aspect.

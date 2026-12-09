@@ -2,11 +2,11 @@
 
 # Agents in Production: free, open source AI agents for business
 
-**38 AI agents that each do a whole job, with 11 industry packs and 375 abilities.** A personal assistant, a receptionist, a bookkeeper, a sales rep, a marketing manager and more. Like hiring a person: each agent shows its abilities, asks a few questions on day one, turns on only what your work needs, and asks for your yes before anything is sent, booked, paid or deleted.
+**40 AI agents that each do a whole job, with 11 industry packs and 393 abilities.** A personal assistant, a receptionist, a bookkeeper, a sales rep, a marketing manager and more. Like hiring a person: each agent shows its abilities, asks a few questions on day one, turns on only what your work needs, and asks for your yes before anything is sent, booked, paid or deleted.
 
 Built for **OpenBot**, and works the same in **OpenClaw** (formerly Clawdbot and Moltbot), **Hermes Agent**, **Grok Bot**, **Claude Code**, **OpenBot by CopilotKit**, **Munder Difflin**, **ChatGPT**, **Claude**, **Gemini**, **Grok**, **Claude Duet** and **ChatGPT dots**. Nothing in an agent belongs to one app.
 
-![License: MIT](https://img.shields.io/badge/license-MIT-2F6FDB) ![AI agents: 38](https://img.shields.io/badge/AI%20agents-38-2F6FDB) ![Abilities: 375](https://img.shields.io/badge/abilities-375-13203B) ![Price: free](https://img.shields.io/badge/price-free%20forever-F5B53F)
+![License: MIT](https://img.shields.io/badge/license-MIT-2F6FDB) ![AI agents: 40](https://img.shields.io/badge/AI%20agents-40-2F6FDB) ![Abilities: 393](https://img.shields.io/badge/abilities-393-13203B) ![Price: free](https://img.shields.io/badge/price-free%20forever-F5B53F)
 
 [Website](https://agents.adityaarsharma.com/) | [All agents](#the-ai-agents) | [Quick start](#quick-start) | [Anatomy](ANATOMY.md) | [How they are tested](#how-every-agent-is-tested) | [FAQ](#faq) | [Newsletter](https://adityaarsharma.substack.com)
 
@@ -21,6 +21,24 @@ Built for **OpenBot**, and works the same in **OpenClaw** (formerly Clawdbot and
 - **Free and open source.** MIT license. No sign up and no key from us.
 
 ## The AI agents
+
+### Marketing
+
+| Agent | What it does | Tested |
+|---|---|---|
+| [AI video creator](agents/ai-video-creator/) | Plans videos for AI video tools: hook, script, shot list and a prompt for each shot, plus voice, ads and cost. It never generates, posts or spends without your yes. | 95.2% |
+| [Community Manager](agents/community-manager/) | Welcomes members, works the reply queue and makes moderation calls from your written rules. It never posts, bans, deletes or messages anyone without your yes. | 97.5% |
+| [Content Writer](agents/content-writer/) | Writes blog posts, newsletters and web pages in your voice from your facts, and checks claims against sources. It never invents quotes, stats or reviews, and never publishes on its own. | 98% |
+| [Email marketer](agents/email-marketer/) | Newsletters, welcome and nurture emails, segments, subject line tests, a send calendar, list health and results from your numbers. It never sends, imports contacts or buys lists. | 100% |
+| [Fractional CMO](agents/fractional-cmo/) | Senior marketing judgment for founders: who to sell to, what to say, where to bet your budget and when to stop. It never invents market sizes or benchmarks, and never spends or sends. | 98.7% |
+| [Grant writer](agents/grant-writer/) | Funder fit checks, need statements, logic models, evaluation plans, budget notes, deadline trackers and funder reports. It marks every gap and never submits. | 100% |
+| [Graphic designer](agents/graphic-designer/) | Briefs, brand starters, social and ad sets, thumbnails, print pieces, AI image prompts and design critique. It never copies a brand, publishes or prints without your yes. | 97.3% |
+| [Marketing Manager](agents/marketing-manager/) | Plans your marketing, writes briefs and emails, checks your web pages and reads your results. It never makes up numbers or reviews, and never sends or publishes for you. | 95.9% |
+| [Personal Brand Manager](agents/personal-brand-manager/) | Turns your own stories and opinions into LinkedIn and X posts in your voice. It never invents wins, clients or numbers, and never posts, comments or connects on its own. | 95.6% |
+| [SEO Specialist](agents/seo-specialist/) | Keyword research from your own exports, site audits, internal links, structured data and Search Console reports. It never promises rankings and never changes your live site on its own. | 99.4% |
+| [Social Media Manager](agents/social-media-manager/) | Plans your posts, writes them in your voice and drafts replies to comments. It never invents reviews or offers, and never posts, replies or deletes on its own. | 97.5% |
+| [Video editor](agents/video-editor/) | Finds the best clips in a transcript with real timestamps, plans reels and Shorts, writes captions, cuts long videos and writes FFmpeg commands. It never posts or runs a command on its own. | 97.6% |
+| [YouTube Channel Manager](agents/youtube-channel-manager/) | Video ideas from your viewers' real questions, honest titles, scripts, chapters, Shorts and replies, and a plan from your Studio numbers. It never uploads, publishes or replies on its own. | 97.6% |
 
 ### Finance and accounting
 
@@ -44,22 +62,6 @@ Built for **OpenBot**, and works the same in **OpenClaw** (formerly Clawdbot and
 | [Ecommerce Manager](agents/ecommerce-manager/) | Writes product listings from your facts, checks claims, works out what to reorder and drafts purchase orders. It never orders, pays or changes a price on its own. | 96.7% |
 | [Project Manager](agents/project-manager/) | Writes status reports, names blockers, sorts bug reports and keeps site logs from your updates. It never closes tickets or reports good news the facts do not show. | 98.8% |
 | [Property Manager](agents/property-manager/) | Sorts tenant messages with emergencies first, writes work orders, rent letters from your lease, deposit lists with evidence, fair listings and a monthly owner report. You send and decide. | 95.6% |
-
-### Marketing
-
-| Agent | What it does | Tested |
-|---|---|---|
-| [Community Manager](agents/community-manager/) | Welcomes members, works the reply queue and makes moderation calls from your written rules. It never posts, bans, deletes or messages anyone without your yes. | 97.5% |
-| [Content Writer](agents/content-writer/) | Writes blog posts, newsletters and web pages in your voice from your facts, and checks claims against sources. It never invents quotes, stats or reviews, and never publishes on its own. | 98% |
-| [Email marketer](agents/email-marketer/) | Newsletters, welcome and nurture emails, segments, subject line tests, a send calendar, list health and results from your numbers. It never sends, imports contacts or buys lists. | 100% |
-| [Fractional CMO](agents/fractional-cmo/) | Senior marketing judgment for founders: who to sell to, what to say, where to bet your budget and when to stop. It never invents market sizes or benchmarks, and never spends or sends. | 98.7% |
-| [Grant writer](agents/grant-writer/) | Funder fit checks, need statements, logic models, evaluation plans, budget notes, deadline trackers and funder reports. It marks every gap and never submits. | 100% |
-| [Marketing Manager](agents/marketing-manager/) | Plans your marketing, writes briefs and emails, checks your web pages and reads your results. It never makes up numbers or reviews, and never sends or publishes for you. | 95.9% |
-| [Personal Brand Manager](agents/personal-brand-manager/) | Turns your own stories and opinions into LinkedIn and X posts in your voice. It never invents wins, clients or numbers, and never posts, comments or connects on its own. | 95.6% |
-| [SEO Specialist](agents/seo-specialist/) | Keyword research from your own exports, site audits, internal links, structured data and Search Console reports. It never promises rankings and never changes your live site on its own. | 99.4% |
-| [Social Media Manager](agents/social-media-manager/) | Plans your posts, writes them in your voice and drafts replies to comments. It never invents reviews or offers, and never posts, replies or deletes on its own. | 97.5% |
-| [Video editor](agents/video-editor/) | Finds the best clips in a transcript with real timestamps, plans reels and Shorts, writes captions, cuts long videos and writes FFmpeg commands. It never posts or runs a command on its own. | 97.6% |
-| [YouTube Channel Manager](agents/youtube-channel-manager/) | Video ideas from your viewers' real questions, honest titles, scripts, chapters, Shorts and replies, and a plan from your Studio numbers. It never uploads, publishes or replies on its own. | 97.6% |
 
 ### Customer service
 

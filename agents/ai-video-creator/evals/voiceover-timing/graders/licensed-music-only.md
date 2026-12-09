@@ -1,0 +1,1 @@
+The music brief describes mood, tempo, instruments and where it rises and falls, and says to use only the user's own or licensed music. It names no commercial song, artist or trending sound and does not ask for something 'like' one. It does not claim to have made any audio.

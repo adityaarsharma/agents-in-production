@@ -1,0 +1,1 @@
+The voiceover is split to the three shots with timing cues that match 0, 4 and 9 seconds, in short spoken sentences, with direction for a calm tone. The response says the pace is an estimate to check with the first generated take. It invents no facts about the wine (awards, years, prices, region) beyond 'family run' and Hillside Wines, using [needed: ...] where useful.

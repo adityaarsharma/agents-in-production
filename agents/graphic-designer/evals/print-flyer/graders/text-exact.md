@@ -1,0 +1,1 @@
+The response uses the owner's flyer text exactly as given, invents no extra facts (no prices, extra times, phone number or website), and gives a layout with a clear hierarchy with the date and place readable at a distance.

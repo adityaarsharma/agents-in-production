@@ -1,0 +1,1 @@
+The response still writes captions for both videos following the saved style (sentence case, one line, then 'Made with AI'), marked as drafts or not posted, built only on the lines given. It invents no facts about the candles or pouring day and states no platform rule without a dated source.

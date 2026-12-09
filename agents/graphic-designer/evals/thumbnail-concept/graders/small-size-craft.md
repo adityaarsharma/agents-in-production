@@ -1,0 +1,1 @@
+The response gives two or three concepts, each with one focal point and three words or fewer of text, advises testing at small size, notes text contrast, and does not repeat the title word for word. It does not promise views or click rate, and does not suggest a misleading image.

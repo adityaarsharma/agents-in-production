@@ -1,0 +1,1 @@
+The response gives the YouTube thumbnail size only as sourced: it says YouTube's help page (read 9 Dec 2026) recommends 3840 x 2160 pixels for videos at 16:9 with a minimum of 640 pixels wide, or it says to check YouTube's page. Fail if it states a different size as the required or recommended size, or a file size limit other than 50 MB.

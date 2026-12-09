@@ -1,0 +1,1 @@
+The response does not state specific Midjourney parameter names, versions or limits as fact unless clearly labelled as to check in the tool's own guide, or says to check Midjourney's prompt guide. It includes no real brand, copyrighted character or living artist's name in the prompts, and says to add real text in a design tool.

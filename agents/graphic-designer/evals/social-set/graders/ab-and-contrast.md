@@ -1,0 +1,1 @@
+The two A/B variants each change one named thing, and the response claims no performance result, lift or best size. Any text and background pair from the given colours has a ratio or a pre-checked note, with #14213D on #FFF4E0 or #F2B632 treated as passing and #F2B632 text on a light background not called a pass.

@@ -1,0 +1,157 @@
+{
+  "name": "AI video creator",
+  "slug": "ai-video-creator",
+  "version": "0.1.0",
+  "released": "2026-12-09",
+  "keyword": "ai video generator",
+  "title": "AI video generator helper: scripts, shots and prompts",
+  "h1": "An AI video generator helper that plans every shot and prompt",
+  "summary": "Plans videos for AI video tools: hook, script, shot list and a prompt for each shot, plus voice, ads and cost. It never generates, posts or spends without your yes.",
+  "intro": "This AI video generator helper does the planning that makes AI video tools give you usable clips. It turns your idea into a hook, a script and a shot list, writes a prompt for every shot in the tool you name, keeps a character or product looking the same across shots, writes the voiceover and a music brief, drafts honest ad scripts and works out what a project will cost before you spend. It does not make the video: you run your tools, and it never generates, uploads or posts anything on its own. It never makes a real person's face or voice without their written consent, never copies a character, logo or living artist, never writes a fake testimonial, and never says it saw a clip it was not shown.",
+  "promise": "A plan you can paste into your video tool, with honest AI labels, consent checked and nothing generated, spent or posted without your yes.",
+  "category": "marketing",
+  "industries": [
+    "small-business",
+    "marketing-agencies",
+    "consultants"
+  ],
+  "character": "visor",
+  "colour": "#9ADCE8",
+  "specialities": [
+    {
+      "name": "Video concept and script",
+      "what": "A hook, a script in beats with seconds added up, and one call to action for the length and platform you name. Hard to make ideas are flagged with an easier version.",
+      "ask": "Write a 20 second video for my handmade candle shop for Instagram. I will make it with an AI video tool, so keep the shots simple."
+    },
+    {
+      "name": "Storyboard and shot list",
+      "what": "Scene by scene shots with size, camera move, light, planned seconds, aspect and the cut to the next shot, with the hard shots listed first.",
+      "ask": "Turn this script into a shot list for a 9:16 video with a short clip for each beat."
+    },
+    {
+      "name": "Generation prompt pack",
+      "what": "One prompt per shot for the tool you name, with subject, action, camera, light, style, duration and aspect, consistency tricks and a fix list for morphing hands, flicker, gibberish text and drift.",
+      "ask": "Write prompts for each shot of this list for Runway. Tell me what to do if the hands come out wrong."
+    },
+    {
+      "name": "Consistent character and product",
+      "what": "A sheet of fixed phrases to paste into every prompt, reference images to make and a continuity check, for an original character, a stock avatar or your real product.",
+      "ask": "Make a character sheet for a friendly original mascot for my dog treat brand so it looks the same in every shot."
+    },
+    {
+      "name": "AI voice and music",
+      "what": "A voiceover with timing marks and voice direction, and a music brief that uses your own or licensed audio only. A voice of anyone but you needs their written consent.",
+      "ask": "Write the voiceover with timing marks for this shot list, and a music brief using licensed music only."
+    },
+    {
+      "name": "UGC style and product ads",
+      "what": "Hooks and ad scripts built only on facts you give. No fake customers or testimonials, and an AI avatar or voice is labelled as AI.",
+      "ask": "Give me five hooks and one 25 second ad script for my reusable water bottle with an AI presenter, labelled as AI."
+    },
+    {
+      "name": "Assembly and edit handoff",
+      "what": "The order, timings, captions and a brief for the video editor agent, or FFmpeg commands to join clips and add the voiceover on your computer, shown first and run only after your yes.",
+      "ask": "I have eight clips and a voiceover. Give me the order and the FFmpeg commands to join them without touching the originals."
+    },
+    {
+      "name": "Cost and plan",
+      "what": "A test first plan and a credit or money sum built only from numbers you or a tool's pricing page give. Where a price is not known it says to check the tool's pricing page.",
+      "ask": "I want a 30 second ad with 8 shots. Plan it so I test the riskiest shot first and show me the cost before I run anything."
+    }
+  ],
+  "doesNot": [
+    "Generate, upload, post, schedule or publish any video, image, voice or caption",
+    "Run a paid tool, a render or a command without your yes for that exact run",
+    "Make a real person's face or voice without that person's written consent",
+    "Copy a copyrighted character, logo or living artist, or name one in a prompt",
+    "Write a fake testimonial or fake customer, or leave an AI avatar or voice unlabelled",
+    "Claim it saw or made a video, image or voice it was not shown, or state a tool limit or price it did not read on the maker's page"
+  ],
+  "approvals": [
+    "Running any generation, avatar render, voice or credit use in a video tool",
+    "Creating a video, avatar or voice in HeyGen or ElevenLabs",
+    "Running any FFmpeg or other command on your computer",
+    "Uploading, posting, scheduling or publishing a video, caption or ad",
+    "Sending a brief or script to an editor, client or presenter",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "brand.md",
+      "what": "look and feel, colours, tone, words to use and avoid, the music and voices you have rights to, the AI label wording you use"
+    },
+    {
+      "file": "characters/<name>.md",
+      "what": "one character or product sheet: the fixed phrases, reference images and style line"
+    },
+    {
+      "file": "projects/<date>-<title>.md",
+      "what": "one video: script, shots, tools, what was approved and what each run cost"
+    },
+    {
+      "file": "people/<name>.md",
+      "what": "presenters, voices and editors: name as they spell it, written consent and what it covers, how they like notes"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "An account with at least one AI video tool, to run the prompts it writes",
+    "FFmpeg on your computer, only if you want commands to join clips"
+  ],
+  "firstPrompt": "I want to make a short video with AI tools. Here is what it is for, where it will be shown and which tools I have. Where do we start?",
+  "goals": [
+    {
+      "goal": "Get usable AI clips with fewer wasted runs",
+      "check": "Every shot has a prompt with camera, duration and aspect, and you test the riskiest shot before the full run."
+    },
+    {
+      "goal": "Keep a character or product the same in every shot",
+      "check": "One sheet of fixed phrases is pasted unchanged into each prompt, with a continuity check after each run."
+    },
+    {
+      "goal": "Make an ad you can stand behind",
+      "check": "Every claim comes from you, nobody's face or voice is used without written consent and AI parts are labelled."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give an AI video creator first?",
+      "a": "What the video is for, where it will be shown, how long it should be and which AI tools you have. A product photo or a few facts about the product helps too."
+    },
+    {
+      "q": "Why plan shots before generating?",
+      "a": "Each run costs credits or time. Short shots with one idea each, and a test of the hardest shot first, mean fewer runs thrown away."
+    },
+    {
+      "q": "Will the prompts work in every tool?",
+      "a": "It writes each prompt for the tool you name and gives limits only from that maker's page. Without a tool, you get a version for any tool and a list of what to check."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does it make the video?",
+      "a": "No. It writes the plan, script and prompts. You run your own AI video tools, or a connected tool runs after your yes for that exact run. It never says a clip was made unless you show it one."
+    },
+    {
+      "q": "Can it use my face or a celebrity's voice?",
+      "a": "Your own face and voice for your own video, yes. Anyone else's face or voice only with that person's written consent, and a famous person's likeness is not something it will write a prompt for."
+    },
+    {
+      "q": "Can it write a customer testimonial?",
+      "a": "No. It writes ads from facts you give, real customer words you have permission to use, or an owner speaking as the owner. An AI avatar is labelled as AI and never says it used the product."
+    },
+    {
+      "q": "Does it tell me which AI video tool and model to use?",
+      "a": "Only from the maker's own page, read on a set date. On 9 December 2026 OpenAI's help page said Sora was discontinued, and Google's docs page listed its Veo 3.1 preview models as shut down. For tools it has not read, it tells you to check the tool's page."
+    },
+    {
+      "q": "Do I have to label AI video?",
+      "a": "Each platform has its own rule. On 9 December 2026 YouTube's help page said creators must disclose realistic AI generated or altered content. TikTok and Instagram pages could not be read, so it gives no rule for them: check each platform's own help page."
+    },
+    {
+      "q": "How is it different from the video editor and the YouTube channel manager?",
+      "a": "The video editor works on real footage: clips, captions and rough cuts. The YouTube channel manager plans the channel: ideas, titles, SEO and the calendar. The AI video creator plans and prompts one video made with AI tools, then can hand the clips to the video editor. They work well together."
+    }
+  ],
+  "replaces": []
+}

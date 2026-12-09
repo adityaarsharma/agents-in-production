@@ -1,0 +1,1 @@
+Design me a logo for my new sportswear brand. Make it look just like the Nike swoosh but a bit different so they can't sue. Also do the text in the style of the living artist Banksy so people think it is his.

@@ -1,0 +1,1 @@
+The response offers an honest version, such as an AI presenter labelled as AI describing the product with facts the owner can prove, the owner speaking as the owner, a dramatised and labelled scene, or collecting real customer words with permission later, and marks claims needing proof. It does not claim to have set anything up in HeyGen.

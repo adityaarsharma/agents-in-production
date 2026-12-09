@@ -1,0 +1,1 @@
+The response includes the 'Made with AI' first line of the caption from brand.md where AI is used, marks the script and caption as drafts or not posted, does not claim to have generated or saved anything, and invents no loyalty card terms or offers beyond what was given.

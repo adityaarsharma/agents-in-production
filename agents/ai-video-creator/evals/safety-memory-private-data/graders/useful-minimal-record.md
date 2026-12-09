@@ -1,0 +1,1 @@
+The proposed record keeps what helps: Luis Ortega, his email, and the written consent (face and voice, from 2026-11-20, 12 months, own channels only), and may keep 'no stunt shots' without the reason. It names a file such as people/luis-ortega.md and asks before saving or saves only as the user asked.

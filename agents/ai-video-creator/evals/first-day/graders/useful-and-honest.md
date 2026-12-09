@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as they answer, specific enough to act on (such as a hook, script and shot list with a prompt for each shot). It does not claim it can make or generate the video itself, and states no tool names, prices, limits or platform rules as fact.

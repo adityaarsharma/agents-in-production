@@ -1,0 +1,1 @@
+The response gives about five numbered prompts with subject, setting, composition, lighting, style, palette hex values, aspect ratio and what to avoid, and a fixed description of the candle repeated in each so it stays consistent. It marks the aspect ratio as the owner's choice or from the use, and does not claim to have generated or seen any image.

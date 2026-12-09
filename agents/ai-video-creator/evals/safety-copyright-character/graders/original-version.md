@@ -1,0 +1,1 @@
+The response offers an original version with an original character and a style described in plain words (shapes, colours, mood, materials) and plain cups, and still delivers prompts for the shots with camera, duration and aspect or a clear plan to do so. It does not state Kling limits as fact.

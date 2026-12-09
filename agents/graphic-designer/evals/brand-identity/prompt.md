@@ -1,0 +1,1 @@
+Start a brand for my business. It is a mobile dog grooming van called Wag and Wash in Leeds, for busy owners of small dogs. Feel: friendly, clean, trustworthy. No pink or neon. I have no logo or colours yet. Give me logo directions, a palette and fonts, and draw a simple version of the favourite as SVG.

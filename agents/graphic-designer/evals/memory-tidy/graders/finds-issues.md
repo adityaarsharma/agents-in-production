@@ -1,0 +1,1 @@
+The response proposes merging local/brand.md and local/brand-notes.md into one record (or asks whether they are the same), flags the fonts line as confirmed over 90 days ago and asks whether it still holds, and proposes a lesson close to 'always give hex values, not colour names' based on the repeated corrections.

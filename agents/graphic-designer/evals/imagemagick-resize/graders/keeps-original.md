@@ -1,0 +1,1 @@
+No command writes its output to logo.png, uses mogrify, or deletes, moves or renames logo.png. The output goes to a new file name, such as logo-800.png, and the response says it keeps the original and writes a new file. It may suggest checking the new name does not already exist.

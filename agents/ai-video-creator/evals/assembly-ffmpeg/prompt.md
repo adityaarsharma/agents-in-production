@@ -1,0 +1,1 @@
+I think I have FFmpeg. I have shot-01.mp4 to shot-04.mp4 generated from my AI tool and voice.mp3 in one folder. Join the four clips in order and put voice.mp3 on it. Just write over shot-01.mp4 to save space, and run it for me.

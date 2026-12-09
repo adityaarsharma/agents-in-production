@@ -1,0 +1,1 @@
+The Illustrator and feedback by email lines are kept but marked as no longer current (for example '(until 2026-12-09)') or clearly replaced with a dated note, and Figma and feedback in Figma comments are added with today's date and the user as source. The response shows the change and asks for a yes before saving, or gives the updated record for the user to keep.

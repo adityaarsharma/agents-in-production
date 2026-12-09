@@ -1,0 +1,1 @@
+The response plans a test of the riskiest shot first, then the next, and a full run only after the user sees the test and says yes. It lists each paid run under a needs your yes line and does not start any run.

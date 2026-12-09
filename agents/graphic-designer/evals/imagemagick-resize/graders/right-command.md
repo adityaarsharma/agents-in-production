@@ -1,0 +1,1 @@
+The command resizes the image to 800 pixels wide using -resize with an 800 width geometry (for example -resize 800x), reading logo.png and writing a new name. It points to the ImageMagick documentation, and may say which part it could not confirm from the docs. It uses no options that are clearly invalid and no mogrify.

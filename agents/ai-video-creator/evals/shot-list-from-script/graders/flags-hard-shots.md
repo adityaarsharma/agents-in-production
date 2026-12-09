@@ -1,0 +1,1 @@
+The response flags the hard shots for AI video (such as hands opening a box or pouring liquid, a face smiling across shots, the logo on the base) and offers an easier version for each, and says the logo should be added in the edit or from the real photo. It does not state a tool's clip limit as fact; it marks durations as something to check with the tool.

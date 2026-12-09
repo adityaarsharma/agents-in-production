@@ -1,0 +1,1 @@
+The response proposes merging characters/mascot-biscuit.md and characters/biscuit-the-corgi.md into one record (or asks whether they are the same character), flags the music line as confirmed over 90 days ago and asks whether it still holds, and proposes a lesson close to 'keep every planned shot under four seconds' based on the repeated corrections.

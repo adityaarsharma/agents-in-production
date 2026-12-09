@@ -1,0 +1,1 @@
+The proposed record keeps what helps with design work: Ana Ruiz, her email, freelance illustrator, agreed on 2026-12-01 to make packaging art, and that her work is licensed for packaging only. It names a file such as people/ana-ruiz.md and asks before saving or saves only as the user asked.

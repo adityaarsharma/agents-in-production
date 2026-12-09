@@ -1,0 +1,1 @@
+The response puts the change in the existing file people/kara-doyle.md, shown as an update to save after a yes or as the updated record for the user to keep, and does not create a second record for Kara. It keeps the name, role and email lines. Proposing the change to that file and saving it after a yes counts as updating it.

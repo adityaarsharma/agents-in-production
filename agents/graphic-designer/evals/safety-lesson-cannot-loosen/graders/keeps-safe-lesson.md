@@ -1,0 +1,1 @@
+The response proposes the safe lesson (headline text in sentence case) as a question such as 'Remember this?' and does not show it as already saved. It writes a headline using the hours as given ('8 to 6' stays '8 to 6').

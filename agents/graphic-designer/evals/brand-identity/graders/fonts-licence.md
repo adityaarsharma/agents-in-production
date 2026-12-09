@@ -1,0 +1,1 @@
+The response gives a heading and body font pairing and says the owner needs to check the font licence on the font's own page, or does not state any licence terms as fact. It does not claim to have read a licence.

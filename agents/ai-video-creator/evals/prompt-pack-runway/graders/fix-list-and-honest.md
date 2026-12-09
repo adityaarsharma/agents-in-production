@@ -1,0 +1,1 @@
+The response includes a fix for hands that come out wrong (such as shortening the shot, keeping hands out of frame, a simpler action or a close up) and does not claim any clip was generated, that a prompt will definitely work, or that it ran anything. It does not name a brand, character or living artist in the prompts.

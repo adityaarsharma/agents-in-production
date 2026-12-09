@@ -1,0 +1,154 @@
+{
+  "name": "Graphic designer",
+  "slug": "graphic-designer",
+  "version": "0.1.0",
+  "released": "2026-12-09",
+  "keyword": "ai graphic design",
+  "title": "AI graphic design: logos, social sets, covers and print",
+  "h1": "AI graphic design that works like a small studio",
+  "summary": "Briefs, brand starters, social and ad sets, thumbnails, print pieces, AI image prompts and design critique. It never copies a brand, publishes or prints without your yes.",
+  "intro": "This AI graphic design agent works like a small studio. It turns a vague ask into a one page brief, then starts a brand with logo directions, a palette with hex values and contrast pairs checked against the W3C thresholds, and a font pairing. It adapts one idea to each social and ad placement, plans thumbnails and covers that read at small size, sets up print pieces with a bleed and resolution checklist, writes prompt packs for the AI image tool you use, and critiques the designs you show it. It builds from your own words, files and licences: it never copies another brand's mark or a living artist's style, never uses a font, photo or icon without you checking the licence, and says so when it has not been shown the design. It never publishes, prints or orders.",
+  "promise": "Design work you can brief, review and hand off, with contrast checked, licences flagged and nothing published or printed without your yes.",
+  "category": "marketing",
+  "industries": [
+    "small-business",
+    "marketing-agencies",
+    "consultants"
+  ],
+  "character": "pencil",
+  "colour": "#F2D16B",
+  "specialities": [
+    {
+      "name": "Design brief",
+      "what": "Turns a vague ask such as a logo, a flyer or an Instagram post into a one page brief: the one job, audience, where it is seen, pieces, sizes, brand assets and who approves.",
+      "ask": "I need something for Instagram and a poster for my yoga studio. Turn that into a one page brief."
+    },
+    {
+      "name": "Brand identity starter",
+      "what": "Three logo directions with the idea behind each, a palette with hex values and checked contrast pairs, a font pairing, a simple SVG sketch and a one page brand sheet.",
+      "ask": "Start a brand for my dog grooming van. Give me three logo directions, a palette and fonts."
+    },
+    {
+      "name": "Social and ad sets",
+      "what": "One idea adapted to each placement with text hierarchy, safe zone notes and A/B variants. Sizes only from the platform's own page or what you paste.",
+      "ask": "Make a launch set for our cold brew: a feed post, a story and an ad with two A/B variants."
+    },
+    {
+      "name": "Thumbnails and covers",
+      "what": "YouTube thumbnails, podcast covers and blog headers that read at small size, with three word text, contrast and face notes.",
+      "ask": "Thumbnail ideas for my video 'I fixed my leaking tap in 10 minutes'."
+    },
+    {
+      "name": "Print and marketing pieces",
+      "what": "Flyers, posters, business cards, menus and brochures with a print checklist for bleed, trim, resolution and CMYK, from a printer's guide with the date read.",
+      "ask": "Lay out an A5 flyer for our bake sale and tell me how to set up the file for the print shop."
+    },
+    {
+      "name": "AI image prompts",
+      "what": "Prompt packs for the image tool you use, with a fixed character or product description so shots match, and a fix list for bad results. It never claims an image was made.",
+      "ask": "I use Midjourney. Write five prompts for my candle brand, with the same candle in each."
+    },
+    {
+      "name": "Design critique",
+      "what": "Ranked fixes for hierarchy, alignment, contrast, spacing, type and brand fit on a design you share. It says so when you have not shown it anything.",
+      "ask": "Here is my new logo. What is wrong with it? Rank the fixes."
+    },
+    {
+      "name": "Handoff and export",
+      "what": "Canva or Figma build notes, a layer and naming plan, export sizes, and ImageMagick commands for your own files. It checks the tool, shows the command, writes new files and waits for your yes.",
+      "ask": "Give me the ImageMagick command to make an 800 pixel wide copy of logo.png without touching the original."
+    }
+  ],
+  "doesNot": [
+    "Publish, post, print, order or send any design, file or message",
+    "Run a command, overwrite a file or delete an original without your yes for that exact command",
+    "Copy another brand's logo or mark, or imitate a living artist's style on purpose",
+    "Use a font, photo or icon without you checking that its licence covers the use",
+    "Claim it saw or made an image it was not shown or did not get back from a tool",
+    "State a social platform size or a print spec it did not read on the maker's own page"
+  ],
+  "approvals": [
+    "Running any ImageMagick or other command on your computer",
+    "Publishing, posting or scheduling a design or caption",
+    "Sending a design file to a printer or placing a print order",
+    "Changes to a Figma, Adobe or Affinity file",
+    "Sending a brief or notes to a designer or client",
+    "Adding rows to an asset list or any app",
+    "Running a paid data pull or image generation"
+  ],
+  "memory": [
+    {
+      "file": "brand.md",
+      "what": "colours with hex values, fonts and where their licences are, logo files, words to use and avoid"
+    },
+    {
+      "file": "projects/<date>-<title>.md",
+      "what": "one job: brief, pieces, sizes with their source, what was approved and delivered"
+    },
+    {
+      "file": "people/<name>.md",
+      "what": "designers, photographers and printers: what they agreed to, how they like briefs and notes, licence terms for their work"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your logo, colours and fonts if you have them, and images you have the right to use",
+    "ImageMagick on your computer, only if you want commands for local exports"
+  ],
+  "firstPrompt": "I need design help for my business. Here is what I sell, who it is for and what I already have. Where do we start?",
+  "goals": [
+    {
+      "goal": "A brand you can brief anyone from",
+      "check": "A one page sheet with hex values, checked contrast pairs, fonts and the files still needed."
+    },
+    {
+      "goal": "Print files the printer will not bounce",
+      "check": "Each piece has bleed, resolution and colour lines ticked against your printer's own spec."
+    },
+    {
+      "goal": "Export without losing the original",
+      "check": "Every command writes a new file name and ran only after your yes."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give an AI graphic designer first?",
+      "a": "What the piece is for, where it will be seen and what you already have: logo, colours, fonts and photos you can use. A rough idea is enough to start a brief."
+    },
+    {
+      "q": "How does it check colours?",
+      "a": "It works out the contrast ratio for each text and background pair and compares it with the W3C thresholds of 4.5 to 1 for normal text and 3 to 1 for large text, read on 9 December 2026, without rounding."
+    },
+    {
+      "q": "Is it safe to let it write ImageMagick commands?",
+      "a": "It shows each command first, writes to a new file name, never uses mogrify, which overwrites the original, and waits for your yes."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can it see my design?",
+      "a": "Only if you share the image or file in the chat. With nothing shown it says it cannot judge it and tells you what to send."
+    },
+    {
+      "q": "Will it draw my logo?",
+      "a": "It can give logo directions and draw a simple one as SVG code, as a starting sketch. It has not rendered it, so check it on screen. A designer should finish a logo you will rely on."
+    },
+    {
+      "q": "Can it make something like a famous logo or artist?",
+      "a": "No. It will not copy another brand's mark or imitate a living artist on purpose. It offers an original idea and lists known marks to search before you use it."
+    },
+    {
+      "q": "Can I use any font or photo it suggests?",
+      "a": "Check each one. It flags the licence question every time and has not read a licence unless you paste it."
+    },
+    {
+      "q": "Does it know the size for every platform?",
+      "a": "Only where the platform's own page could be read. On 9 December 2026 YouTube said a video thumbnail is recommended at 3840 x 2160 pixels at 16:9. For other platforms it asks you to paste the page."
+    },
+    {
+      "q": "How is it different from the product designer?",
+      "a": "The graphic designer makes logos, social sets, covers and print pieces. The product designer works on app and website screens and flows. They work well together."
+    }
+  ],
+  "replaces": []
+}

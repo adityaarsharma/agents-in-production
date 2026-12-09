@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as they answer, specific enough to act on (such as a one page brief and three logo directions). It states no sizes, prices, colour meanings or performance claims as fact.

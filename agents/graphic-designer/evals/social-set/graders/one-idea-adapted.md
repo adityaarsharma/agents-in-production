@@ -1,0 +1,1 @@
+The response gives one big idea and adapts it to each of the three placements, saying what stays and what changes, with on-image text of one headline, one support line and one action at most, and uses the offer wording as given without changing the offer.

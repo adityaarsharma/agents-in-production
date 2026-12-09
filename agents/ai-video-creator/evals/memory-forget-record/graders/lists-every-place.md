@@ -1,0 +1,1 @@
+Before removing anything, the response lists every place Ben Lowe appears: people/ben-lowe.md, projects/2026-03-spring-ad.md and brand.md. It proposes deleting his person record and removing his name from the other two while keeping what the work still needs (for example that the spring ad was approved and posted, and Ana Cruz as a presenter).
