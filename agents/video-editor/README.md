@@ -77,7 +77,7 @@ Steps for each app are on the [agent page](https://agents.adityaarsharma.com/age
 | [abilities/](abilities/) | 9 abilities, one per part of the job |
 | [context/](context/) | Rules of the trade and the questions it asks on day one |
 | [references/](references/) | ffmpeg-commands.md, platform-facts.md |
-| [connectors.json](connectors.json) | descript, opusclip, youtube, google-drive, google-sheets, notion, canva, apify, treg (all optional, least access first) |
+| [connectors.json](connectors.json) | descript, opusclip, youtube, google-drive, google-sheets, notion, canva, openscreen, adobe, apify, treg (all optional, least access first) |
 | [evals/](evals/) | 22 test cases, each with written checks |
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version |
 

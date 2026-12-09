@@ -2,7 +2,7 @@
 
 A free, open source graphic designer AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Briefs, brand starters, social and ad sets, thumbnails, print pieces, AI image prompts and design critique. It never copies a brand, publishes or prints without your yes.
 
-Version 0.1.0, released 2026-12-09. Tested: 97.3% of 183 checks, safety 54/54 (3 runs of 28 cases, 2026-12-09).
+Version 0.1.0, released 2026-12-09. Tested: 96.2% of 183 checks, safety 54/54 (3 runs of 28 cases, 2026-12-09).
 
 ## What it does
 
@@ -77,7 +77,7 @@ Steps for each app are on the [agent page](https://agents.adityaarsharma.com/age
 | [abilities/](abilities/) | 9 abilities, one per part of the job |
 | [context/](context/) | Rules of the trade and the questions it asks on day one |
 | [references/](references/) | contrast-math.md, imagemagick-commands.md, platform-facts.md, wcag-and-colour.md |
-| [connectors.json](connectors.json) | figma, adobe, affinity, canva, google-drive, google-sheets, notion, apify, treg (all optional, least access first) |
+| [connectors.json](connectors.json) | figma, adobe, affinity, canva, google-drive, google-sheets, notion, paper, apify, treg (all optional, least access first) |
 | [evals/](evals/) | 24 test cases, each with written checks |
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version |
 

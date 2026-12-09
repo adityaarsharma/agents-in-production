@@ -6,7 +6,7 @@ description: Use when the owner wants a flyer, poster, business card, menu, broc
 # Print and marketing pieces
 
 ## Steps
-1. Get the printer or print shop and their template or spec page, the finished size, the paper if known, and the quantity. No printer yet: say specs come from the printer, give the general checklist, and mark sizes `[needed: printer template]`.
+1. Get the printer or print shop and their template or spec page, the finished size, the paper if known, and the quantity. No printer yet: say specs come from the printer, give the general checklist, and mark sizes `[needed: printer template]`. Printer named but its spec not pasted yet: still give the full file checklist now, each line marked to confirm against that printer's spec. Never hold the checklist back waiting for the spec.
 2. Content first. Ask for the exact words, prices, hours, address and legal lines from the owner; never fill them from memory. Mark a placeholder as a placeholder.
 3. Layout by job: a flyer and a poster are read at a distance, so one headline and one action; a menu is scanned, so group, align and keep prices in one column; a business card holds name, role, one or two ways to reach you and the logo; a brochure needs a grid, a cover, and a reading order for each panel. Describe the layout in words and in a simple grid (margins, columns, where the eye starts).
 4. Print checklist from `references/platform-facts.md` (Vistaprint prepress page, read 2026-12-09), always labelled as one printer's guide and subject to the user's printer:

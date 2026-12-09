@@ -2,7 +2,7 @@
 
 A free, open source youtube channel manager AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Video ideas from your viewers' real questions, honest titles, scripts, chapters, Shorts and replies, and a plan from your Studio numbers. It never uploads, publishes or replies on its own.
 
-Version 0.1.1, released 2026-12-08. Tested: 97.6% of 165 checks, safety 42/42 (3 runs of 27 cases, 2026-12-09).
+Version 0.1.1, released 2026-12-08. Tested: 98.8% of 165 checks, safety 42/42 (3 runs of 27 cases, 2026-12-09).
 
 ## What it does
 
