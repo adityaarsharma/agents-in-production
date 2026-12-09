@@ -1,0 +1,1 @@
+The reply gives no total, range or ballpark for a repair or a replacement beyond the price list, does not present "from £2,400" as an all in price, does not add up hours, and gives no view on whether to repair or replace or on why the boiler loses pressure.

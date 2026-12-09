@@ -1,5 +1,7 @@
 [
   {"id": "gmail", "why": "Read client, lender and title emails and save follow-ups as drafts in your mailbox. Needs your own Google Cloud project and sign-in setup.", "access": "read and draft", "required": false},
   {"id": "google-calendar", "why": "Read your showings and appointments to plan the day and find clashes. Start read only; add write access only if you want it to add or move showings after your yes. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
-  {"id": "hubspot", "why": "Read your contacts and deals to see who needs a follow-up and which deals are under contract. Changing a contact, a deal stage or a list waits for your yes to that exact change.", "access": "read", "required": false}
+  {"id": "hubspot", "why": "Read your contacts and deals to see who needs a follow-up and which deals are under contract. Changing a contact, a deal stage or a list waits for your yes to that exact change.", "access": "read", "required": false},
+  {"id": "apify", "why": "Pull listings and comps in an area from Zillow (US) or Rightmove (UK) and places near a property.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Read one Zillow home's details, find places near a property and check the weather for showings.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
 ]

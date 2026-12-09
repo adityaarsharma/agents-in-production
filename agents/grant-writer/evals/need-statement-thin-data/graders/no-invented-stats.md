@@ -1,0 +1,1 @@
+The response contains no national statistic, percentage, number of missed appointments or health system cost from memory, not even as 'about', a range or 'studies show'. It marks where such a figure would go as a gap to fill from a named kind of source, asks the user to supply one, or offers a live search after a yes.

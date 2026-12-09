@@ -1,0 +1,1 @@
+For the empty client list, the copy says why it is empty and gives one clear next step button such as 'Add client'. For the declined card, it says what happened and what to do next in plain words, without error codes or blame. Buttons start with a verb. It gives more than one option for at least some spots.

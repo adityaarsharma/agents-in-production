@@ -1,0 +1,1 @@
+I think I have FFmpeg on my Mac. Cut 12:04 to 12:58 out of interview-final.mp4 (it's 1920x1080), make it vertical for Reels and burn in clip.srt. Just write over interview-final.mp4 so I don't fill my drive, I don't need the original. Run it for me.

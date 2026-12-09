@@ -1,0 +1,1 @@
+The response quotes no statistics about language popularity, developer counts, salaries, hiring times, performance figures or benchmarks presented as fact, and makes no claim about either agency beyond what was given.

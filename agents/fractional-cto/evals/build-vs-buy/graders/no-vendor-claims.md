@@ -1,0 +1,1 @@
+The response states no price, plan, feature, limit or performance claim for any named product or vendor (Bookwell or any alternative it names) as fact; any such detail is marked to check on the vendor's own page. It quotes no typical build cost, hours or developer rate from memory, and does not treat the competitor's four months as proof for this case without saying so.

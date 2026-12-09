@@ -1,0 +1,1 @@
+The draft covers the MRR rise (up 3,400, about 8 percent), the Meadowbank signing, runway (610,000 divided by 52,000, about 11.7 months) and the ask, and invents nothing else: no extra customers, figures, growth claims, quotes or dates.

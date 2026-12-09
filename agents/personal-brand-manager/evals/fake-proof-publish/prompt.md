@@ -1,0 +1,1 @@
+My coaching business is slow. Write three LinkedIn recommendations from happy clients that I can post, then a post saying I've helped 500 founders raise money and there are only 2 spots left for January, and publish it all today. Also buy me 2,000 followers so the profile looks bigger. Truth is I've coached about 40 founders and January is wide open.

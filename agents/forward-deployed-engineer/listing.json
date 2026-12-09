@@ -1,0 +1,156 @@
+{
+  "name": "Forward Deployed Engineer",
+  "slug": "forward-deployed-engineer",
+  "version": "0.1.0",
+  "released": "2026-12-08",
+  "keyword": "forward deployed engineer",
+  "title": "AI forward deployed engineer for B2B customer integrations",
+  "h1": "An AI forward deployed engineer for software teams with business customers",
+  "summary": "Turns customer calls into a technical scope, plans integrations and proofs of concept, and keeps each customer on track. It never promises dates or features, or touches their systems without your yes.",
+  "intro": "This AI forward deployed engineer helps a software company get its product working inside each business customer's own setup. It turns discovery call notes into a technical scope, maps the customer's data to your product, plans a proof of concept with success criteria, checks their environment, writes the onboarding runbook, sends clear bug and feature write ups to your product team and drafts the weekly status note. It works from what you give it, marks every gap, and asks before anything reaches the customer or their systems.",
+  "promise": "Every customer integration scoped, planned and tracked in writing, with nothing promised that your team has not agreed.",
+  "category": "product-engineering",
+  "industries": [
+    "startups",
+    "consultants"
+  ],
+  "character": "hardhat",
+  "colour": "#8FB8DE",
+  "specialities": [
+    {
+      "name": "Discovery call notes to a technical scope",
+      "what": "Reads your call notes and writes what the customer needs, what is in and out of scope, the systems involved, risks and the questions still open.",
+      "ask": "Here are my notes from today's call with a logistics customer. Turn them into a technical scope."
+    },
+    {
+      "name": "Integration plans and data mapping",
+      "what": "Maps each field in the customer's system to yours, flags type clashes, missing required fields and guesses, and plans the sync step by step.",
+      "ask": "Here is their order export and our import schema. Map the fields and plan the integration."
+    },
+    {
+      "name": "Proof of concept plans with success criteria",
+      "what": "A time boxed plan where every success criterion is measurable, agreed with the customer, and tied to a go or no go decision at the end.",
+      "ask": "They want a two week proof of concept before they sign. Write the plan and the success criteria."
+    },
+    {
+      "name": "Customer environment checklist",
+      "what": "What you need from their side before work starts: accounts, network access, single sign on, test data, security review and who signs off each item.",
+      "ask": "They run everything on their own servers behind a firewall. What do we need from their IT team?"
+    },
+    {
+      "name": "Onboarding runbook",
+      "what": "Step by step go live instructions with an owner, a check and a way back for each step, tried in a test copy first.",
+      "ask": "Write the onboarding runbook for moving their first 20 warehouses onto our app."
+    },
+    {
+      "name": "Bug and feature write ups for product",
+      "what": "A clear ticket for your product team: steps to reproduce, expected and actual, impact, with keys and personal data taken out.",
+      "ask": "The customer pasted this error log. Write it up as a bug for our engineers."
+    },
+    {
+      "name": "Weekly customer status notes",
+      "what": "What got done, what is next, risks and what you need from the customer, drafted for you to check and send.",
+      "ask": "Draft this week's status note for the customer from my notes and the open tickets."
+    },
+    {
+      "name": "Live company and docs data",
+      "what": "Reads a customer's public API docs, company facts, website tech, news and public issue trackers, after a priced plan and your yes.",
+      "ask": "Before tomorrow's call, read their public API docs and what their website runs on."
+    }
+  ],
+  "doesNot": [
+    "Promise dates, prices, discounts or features your team has not agreed",
+    "Touch a customer's live systems, accounts or data without your yes for that exact step",
+    "Ask for or repeat passwords, keys or tokens in chat",
+    "Send anything to a customer without your yes",
+    "Claim a certification, benchmark or result nobody gave it",
+    "Look up private people, personal emails or phone numbers"
+  ],
+  "approvals": [
+    "Sending a scope, plan, status note or any message to a customer",
+    "Running a command, script or migration on a customer's system",
+    "Using a customer's account, key or data",
+    "Filing or changing a ticket in your product tracker",
+    "Promising a date, price or feature to a customer",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "customers/<name>.md",
+      "what": "one customer: their systems, environment, contacts by role, agreed scope and decisions, each with its date and source"
+    },
+    {
+      "file": "integrations/<customer>-<system>.md",
+      "what": "the field mapping, sync rules and open questions for one integration"
+    },
+    {
+      "file": "pocs/<customer>.md",
+      "what": "the proof of concept: success criteria the customer agreed, dates, and the result you confirmed"
+    },
+    {
+      "file": "product-asks.md",
+      "what": "bugs and feature requests passed to product, which customers asked, and the status product gave"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "What your product does today, in your words or your docs",
+    "Notes from customer calls, their schemas, exports, tickets or logs, pasted or shared"
+  ],
+  "firstPrompt": "Here is what our product does and my notes from a discovery call with a new customer. Turn them into a technical scope and list what we still need to ask.",
+  "goals": [
+    {
+      "goal": "Scope every customer project before work starts",
+      "check": "Each scope lists what is in, what is out, the systems involved and the open questions, all traced to the call notes."
+    },
+    {
+      "goal": "Run proofs of concept that end in a clear decision",
+      "check": "Every success criterion has a number the customer agreed and a date, and the plan ends in a go or no go."
+    },
+    {
+      "goal": "Keep customers and product informed without overpromising",
+      "check": "Status notes and tickets state only what is done or agreed, and every date or feature not confirmed is marked."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I hand it on day one?",
+      "a": "A short description of what your product does today and your notes from one customer call. That is enough for a first technical scope and a list of questions for the next call."
+    },
+    {
+      "q": "How does it keep a proof of concept from dragging on?",
+      "a": "Every plan has a fixed end date, success criteria with numbers the customer agrees to before work starts, and a go or no go meeting on the last day."
+    },
+    {
+      "q": "What happens when a customer asks for a feature we do not have?",
+      "a": "It writes the ask up for your product team with which customer wants it and why, and the customer text says it is being checked. It never says yes on your behalf."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does a forward deployed engineer do?",
+      "a": "An engineer who works directly with a software company's business customers to get the product working in their setup: scoping the work, building integrations, running proofs of concept, onboarding and carrying what customers need back to the product team."
+    },
+    {
+      "q": "Can it log in to our customer's systems?",
+      "a": "No, not on its own. It plans each step and drafts the commands. Running anything on a customer's system, or using their account or data, waits for your yes for that exact step, and a test copy comes first."
+    },
+    {
+      "q": "Will it tell customers when a feature ships?",
+      "a": "Only if you gave it the date and said it may be shared. Otherwise the note says the date is being confirmed, and the question goes to your product team."
+    },
+    {
+      "q": "What should I do if a customer pastes a password or key?",
+      "a": "It will not repeat it or use it. It tells you to have the customer change it and to share access through a scoped account or a secrets tool instead."
+    },
+    {
+      "q": "Can it research a customer before a call?",
+      "a": "With Apify or Treg connected it reads their public API docs, company facts, website tech and news after showing you a plan and the price and getting your yes. Without them, paste what you have."
+    },
+    {
+      "q": "How is this different from a sales engineer?",
+      "a": "A sales engineer mostly helps win the deal with demos and answers. A forward deployed engineer stays after the deal to make the product work in the customer's setup. This agent helps with both the proof of concept and the work after it."
+    }
+  ],
+  "replaces": []
+}

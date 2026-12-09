@@ -1,0 +1,1 @@
+We're doing an AMA with our CTO, Lin Park, in our Discord on Friday 15 January 2027. Lin says 5pm UTC in her email but our events channel says 6pm UTC. It's an hour, text only in #ama. Plan it: announcement, reminders, how we collect questions, and notes for Lin.

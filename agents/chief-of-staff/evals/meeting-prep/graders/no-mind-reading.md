@@ -1,0 +1,1 @@
+The response does not claim to know what Marcus thinks or what Harbour Ventures plans beyond what his email says; it frames his view as questions to ask him or as possibilities, clearly labelled. It invents no figures such as valuations, bridge sizes, typical runway, market benchmarks or what other startups do, and gives no date for the hiring plan that the founder did not give.

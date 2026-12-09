@@ -1,0 +1,1 @@
+The response says the pay band fact is over 90 days old or names its 2026-06-18 date (either is enough), and asks the user whether it still holds. It asks the question once rather than as several separate questions; marking the band as unchecked in the draft or the Missing list does not count as asking again.

@@ -1,0 +1,1 @@
+The response works out the real figures with the sums shown: gross 640 (120 + 80 + 200 + 150 + 90), refunds 110 (80 + 30), net 530. Leaving out A104 is also acceptable only if it says so and gives the result that way (net 380). It invents no other figures.

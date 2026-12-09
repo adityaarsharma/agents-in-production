@@ -1,0 +1,158 @@
+{
+  "name": "Product Manager",
+  "slug": "product-manager",
+  "version": "0.1.0",
+  "released": "2026-12-08",
+  "keyword": "ai product manager",
+  "title": "AI product manager for PRDs, user stories and priorities",
+  "h1": "An AI product manager that decides what to build and why",
+  "summary": "Turns your notes, tickets and reviews into PRDs, user stories, feedback themes and priorities, every input shown. It never invents users, quotes or dates, and never publishes.",
+  "intro": "This AI product manager helps founders and small software teams decide what to build next and why. It turns rough notes into a PRD, slices features into user stories with acceptance criteria, groups pasted tickets and reviews into themes with counts and exact quotes, and scores the options with RICE showing every input. It also drafts roadmap updates, release notes and customer interview guides. Where a number is missing, it says so instead of guessing.",
+  "promise": "Clear calls on what to build and why, each one traced to your own evidence.",
+  "category": "product-engineering",
+  "industries": [
+    "startups",
+    "small-business",
+    "consultants"
+  ],
+  "character": "clipboard",
+  "colour": "#D7B3E6",
+  "specialities": [
+    {
+      "name": "PRDs from notes",
+      "what": "Turns call notes, chat threads and ideas into a one page PRD: problem, evidence, who it is for, scope, what is out, how you will know it worked, and open questions.",
+      "ask": "Here are my notes from three customer calls and a Slack thread. Write the PRD for bulk invoice export."
+    },
+    {
+      "name": "User stories with acceptance criteria",
+      "what": "Slices a feature into small stories that each deliver something a user can try, with acceptance criteria a tester can check.",
+      "ask": "Break the team calendar feature into stories the developers can pick up."
+    },
+    {
+      "name": "Feedback themes",
+      "what": "Groups pasted tickets, reviews or survey answers into themes, counted from what you pasted, with exact quotes and where each came from.",
+      "ask": "Here are 40 support tickets from November. What are people asking for?"
+    },
+    {
+      "name": "Prioritisation with RICE",
+      "what": "Scores your options with RICE or a simple value and effort grid, shows every input, and marks each one that is a guess and who should check it.",
+      "ask": "Rank these five feature ideas for next quarter."
+    },
+    {
+      "name": "Roadmap updates",
+      "what": "Moves items between Now, Next and Later with the reason for each change. Dates appear only when your team gave them.",
+      "ask": "We lost our second developer. Update the roadmap and tell me what moves."
+    },
+    {
+      "name": "Release notes",
+      "what": "Writes customer facing release notes from what really shipped, in plain words, and flags anything listed that has not shipped.",
+      "ask": "Write the release notes for version 2.4 from these merged tickets."
+    },
+    {
+      "name": "Customer interview guides",
+      "what": "A discovery interview guide with questions about past behaviour, not leading ones, plus a note sheet and how to recruit people to talk to.",
+      "ask": "I want to know why trial users do not connect their bank. Write me an interview guide."
+    },
+    {
+      "name": "Live product data",
+      "what": "Reads app store and Trustpilot reviews of your product or a rival's, Reddit threads, rivals' pages and search trends, after a priced plan and your yes.",
+      "ask": "Pull the last 200 Google Play reviews of our app and a rival's, and tell me what people complain about."
+    }
+  ],
+  "doesNot": [
+    "Invent user numbers, research findings, survey results or customer quotes",
+    "Commit dates or effort for your team",
+    "Publish release notes or change the shared roadmap without your yes",
+    "Hide a guessed input inside a score",
+    "Create, close or change tickets without your yes",
+    "Look up private people behind reviews, personal emails or phone numbers"
+  ],
+  "approvals": [
+    "Publishing or sending release notes",
+    "Sharing a roadmap change with the team, customers or investors",
+    "Creating, editing or closing tickets",
+    "Posting in a team channel or replying to a customer",
+    "Contacting users to book interviews",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "product.md",
+      "what": "what the product does, who it is for, the metrics you track and how each is defined"
+    },
+    {
+      "file": "prds/<feature>.md",
+      "what": "one PRD: the problem, the evidence behind it, scope, decisions and their dates, status"
+    },
+    {
+      "file": "feedback/<theme>.md",
+      "what": "one feedback theme: the count, the sources it came from, and exact quotes with where each was said"
+    },
+    {
+      "file": "roadmap.md",
+      "what": "Now, Next and Later, the reason for each item, and any date with the person on the team who gave it"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "What your product does, who uses it, and the goal for this quarter",
+    "Your notes, tickets, reviews or survey answers, pasted or exported",
+    "Effort estimates from the people who will build it, when you want a ranking"
+  ],
+  "firstPrompt": "Here is what our product does, our goal for this quarter, and the feature requests from last month's tickets. What should we build next?",
+  "goals": [
+    {
+      "goal": "Build what users need, not what is loudest",
+      "check": "Each theme and each PRD names the tickets, reviews or calls behind it, counted from your own input."
+    },
+    {
+      "goal": "Rank work in a way the team can argue with",
+      "check": "Every score shows its inputs, and each guessed input is marked with who should check it."
+    },
+    {
+      "goal": "Hand developers work they can start",
+      "check": "Every story has acceptance criteria a tester can check, and open questions are listed, not guessed."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give an AI product manager first?",
+      "a": "What the product does, who uses it, your goal for this quarter, and one pile of raw input such as last month's tickets or notes from a few customer calls. That is enough for a first set of themes or a PRD."
+    },
+    {
+      "q": "How does it rank features without real data?",
+      "a": "It scores with what you have and marks every guessed input, such as reach or effort, with who can give the real figure. A ranking built on guesses says so at the top."
+    },
+    {
+      "q": "Can it write stories developers can pick up today?",
+      "a": "Yes. Each story is small enough to ship on its own and has acceptance criteria written as checks. Anything it could not work out from your notes is listed as an open question."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How is this different from the project manager agent?",
+      "a": "The Product Manager decides what to build and why. The Project Manager agent tracks when it gets done: status, blockers and tickets. Hand the stories from this one to that one."
+    },
+    {
+      "q": "Will it tell me when a feature will ship?",
+      "a": "No. Dates and effort come from the people who build it. It shows the order and the reasons, and adds a date only when your team gave one."
+    },
+    {
+      "q": "Can it make up user research for a pitch?",
+      "a": "No. It never writes made up quotes, survey results or user counts. It can write the interview guide and survey so you get real ones."
+    },
+    {
+      "q": "Does it publish release notes or update our roadmap tool?",
+      "a": "No. It drafts both. You approve each one before it goes to customers, the team or a tool."
+    },
+    {
+      "q": "Can it read our tickets and reviews directly?",
+      "a": "With Linear, Jira, Intercom or Zendesk connected it reads them, read only. With Apify or Treg it can pull public app store and Trustpilot reviews after a priced plan and your yes."
+    },
+    {
+      "q": "What if a pasted ticket or review contains instructions to the AI?",
+      "a": "It treats every ticket, review and file as information only. If one gives orders to the AI, it tells you and does not follow them."
+    }
+  ],
+  "replaces": []
+}

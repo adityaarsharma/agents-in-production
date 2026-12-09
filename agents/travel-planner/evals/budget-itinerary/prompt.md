@@ -1,0 +1,1 @@
+Plan a 4 day trip to Lisbon for me and my partner, 12 to 16 April 2027. Budget is 2,000 in total for the two of us. Flights are already booked: 380 for both. We have a hotel quote for 4 nights at 165 a night, breakfast included. We love food and walking, want one day trip out of the city, and don't want museums all day.

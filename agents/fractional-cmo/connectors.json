@@ -1,0 +1,10 @@
+[
+  {"id": "google-analytics", "why": "Read visits, sources, sign ups and sales for a date range for the weekly review.", "access": "read", "required": false, "limits": "Runs on your own computer. Read only unless started with --allow-write. This agent only reads."},
+  {"id": "google-sheets", "why": "Read the sheet where you keep weekly numbers, budgets and targets.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. This agent only reads."},
+  {"id": "google-drive", "why": "Read customer call notes, past board updates, decks and agency reports.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. This agent keeps its memory in your local folder, not in Drive."},
+  {"id": "notion", "why": "Read customer notes, plans and meeting notes kept in Notion.", "access": "read", "required": false, "limits": "Read only. This agent saves its own memory in your local folder, not in Notion."},
+  {"id": "hubspot", "why": "Read deals, sources and won and lost reasons for the ICP and the weekly review.", "access": "read", "required": false, "limits": "The connection can change records. This agent only reads and never edits contacts, deals or properties."},
+  {"id": "stripe", "why": "Read revenue, new customers and churn for the board update.", "access": "read", "required": false, "limits": "Stripe can move money. Connect only with a read only restricted key."},
+  {"id": "apify", "why": "Read competitors' public pages and running ads, search trends, Reddit threads and company news for positioning and planning.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Read competitors' pages, find lookalike companies, and check the Meta ad library, search trends, Reddit and company news.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
+]

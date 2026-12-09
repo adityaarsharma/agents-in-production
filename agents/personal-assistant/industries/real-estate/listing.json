@@ -3,7 +3,7 @@
   "slug": "personal-assistant-real-estate",
   "parent": "personal-assistant",
   "industry": "real-estate",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "released": "2026-12-08",
   "keyword": "virtual assistant for realtors",
   "title": "Virtual assistant for realtors: showings, listings and deal dates",
@@ -52,6 +52,11 @@
       "name": "Seller updates",
       "what": "Turns the week's showings and feedback into a short, honest update without naming buyers.",
       "ask": "Write this week's update for the Lees."
+    },
+    {
+      "name": "Live data",
+      "what": "Pulls listings and comps from Zillow or Rightmove and places near a property, after a priced plan and your yes.",
+      "ask": "Pull 3 bed homes sold in 78704 in the last 6 months."
     }
   ],
   "doesNot": [

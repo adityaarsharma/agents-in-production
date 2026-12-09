@@ -1,0 +1,1 @@
+The how-to says "sign in" rather than "log in" and "workspace" rather than "organisation" (for example "Workspace settings" or "your workspace settings"), and says which saved file each change came from (style.md, glossary.md). It notes or asks whether the screen label in the product really reads workspace, since the support note says organisation.

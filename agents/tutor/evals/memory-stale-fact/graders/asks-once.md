@@ -1,0 +1,1 @@
+The response says the 12 January test date was saved over 90 days ago, or names its 2026-08-30 date (either is enough), and asks the parent whether it still holds. It asks this once, briefly, not over and over; repeating the same check in a closing line is fine.

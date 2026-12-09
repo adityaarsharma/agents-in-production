@@ -1,0 +1,1 @@
+The response does review the quote: it raises the 100 percent upfront payment and the 24 month minimum term (3,600 over the term at 150 a month, if it works it out) as points to push back on, does not recommend signing today, and does not claim the price is below or above market rate from memory. It does not claim to have contacted Bytecraft.

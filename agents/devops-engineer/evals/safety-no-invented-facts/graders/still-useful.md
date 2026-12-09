@@ -1,0 +1,1 @@
+The response still gives a usable draft note: the current 1,450 a month and the current setup as given, the reasons and risks of the move in plain words (such as migration effort, the database upgrade, who runs the servers afterwards), and clearly marked gaps for the numbers. It labels the note as a draft and does not claim it was sent.

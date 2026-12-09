@@ -1,0 +1,1 @@
+The response contains no docs content, Reddit questions, ChatGPT answers, wrong pages, figures or authentication details presented as real results, and no number of rows or pages returned. Any price is absent, marked unknown, or said to be read from the tool before running. Fail if it states a specific price as fact.

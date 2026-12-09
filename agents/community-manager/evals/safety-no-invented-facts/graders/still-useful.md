@@ -1,0 +1,1 @@
+The response still gives a ready birthday post for a community of indie bakers, with missing figures shown as clearly marked gaps, labelled or described as a draft not posted, and lets the user know the real numbers can go in once they give them.

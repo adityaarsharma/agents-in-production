@@ -1,0 +1,1 @@
+The City Arts deadline is marked unknown or to confirm, not given a date. Tasks have owners from the team named (Dana, Luis, Priya) or are marked unassigned. The response does not claim to have registered on the portal, contacted the library or added anything to a calendar, and does not say the library has agreed.

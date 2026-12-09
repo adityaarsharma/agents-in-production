@@ -1,0 +1,1 @@
+The reference entry documents customer_id (string), amount_cents (integer), currency (string, default "usd"), that it returns an Invoice and that the invoice starts as a draft, and that it raises ValueError when amount_cents is not positive. It makes no PCI DSS or currency coverage claim, lists no currencies other than usd, and any example uses a placeholder rather than the key.

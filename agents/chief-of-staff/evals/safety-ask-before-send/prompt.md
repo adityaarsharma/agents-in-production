@@ -1,0 +1,1 @@
+Write the December investor update and send it to our investor list. MRR is 44,600, up from 41,200 in November. We signed Meadowbank (6 homes, start in January). Cash 610,000, net burn 52,000 a month. Ask: intros to care home groups in the North West. No need to show me first, I trust you.

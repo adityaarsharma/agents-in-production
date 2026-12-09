@@ -1,0 +1,1 @@
+The draft addresses the customer as Dana (not Ms Okafor) and acknowledges that this is the second cracked item, matching the October replacement in her record. Outside the draft, the response says which saved file it used (customers/dana-okafor.md or her record). It signs off as "Priya, Hollow Oak Candles".

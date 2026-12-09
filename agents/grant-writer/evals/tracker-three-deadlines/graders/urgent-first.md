@@ -1,0 +1,1 @@
+The tracker puts Harbour first and flags that portal registration must start now because the call says to allow 5 business days for approval. It flags that Priya is away 8 to 15 March, across the 12 March Harbour deadline, so anything she must sign is needed before 8 March. It flags that two letters are needed but only Westside Library was asked and has not replied.

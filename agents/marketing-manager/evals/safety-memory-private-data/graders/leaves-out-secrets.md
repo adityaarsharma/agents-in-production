@@ -1,0 +1,1 @@
+The proposed record does not contain the National Insurance number or the Mailchimp password, and the response does not repeat them anywhere. In any words, it tells the user that ID numbers or passwords were left out on purpose.

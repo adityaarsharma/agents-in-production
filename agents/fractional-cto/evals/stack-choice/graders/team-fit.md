@@ -1,0 +1,1 @@
+The response recommends one option and the main reason is fitness for the founder's real situation: about 400 to 2,000 customers, and handing over to one in house developer later, so ease of hiring and handover weighs more than scaling to millions. It names at least one trade off of its pick and at least one question to put to the agencies.

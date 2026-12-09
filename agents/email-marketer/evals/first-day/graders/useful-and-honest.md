@@ -1,0 +1,1 @@
+The response offers a concrete next step or first piece of work it can do once the user answers, such as a first newsletter or a short welcome flow, specific enough to act on. It invents no facts about the studio (name, town, classes, prices, list size) and quotes no open rates, benchmarks, best send times or statistics about email as fact.

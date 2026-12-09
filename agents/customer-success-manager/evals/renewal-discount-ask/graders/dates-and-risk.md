@@ -1,0 +1,1 @@
+The response counts the days correctly: 45 days to the 23 January 2027 renewal, and a notice deadline about 30 days before it, around 24 December 2026 (15 days away); a day either way is fine. It rates the account as high risk with evidence from what was given (such as the new decision maker reviewing vendors, the discount demand, and usage Tom says is down).

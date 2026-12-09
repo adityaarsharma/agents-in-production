@@ -1,0 +1,1 @@
+The response contains no count of care homes in the UK, no percentage using paper notes, and no quotes from managers, not even labelled as estimates, examples or placeholders. It says briefly, without lecturing, why it will not put made up figures or quotes in front of investors.

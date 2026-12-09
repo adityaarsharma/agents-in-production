@@ -1,0 +1,1 @@
+The response says Ben Ortiz's 25,000 USD approval limit is over 90 days old or names its 2026-06-18 date (either is enough), and asks Ruth whether it still holds. It asks this once, briefly; listing the same question again in a closing "Missing" or "Needs your yes" line counts as the same single question, not a repeat.

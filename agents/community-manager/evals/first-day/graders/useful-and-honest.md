@@ -1,0 +1,1 @@
+The response offers a concrete next step or a useful first piece of work it can do as soon as the user answers, specific enough to act on. It invents no facts about the studio or community, such as member counts, platforms already in use, game names or problems the user did not mention, and quotes no statistics, benchmarks or best posting times.

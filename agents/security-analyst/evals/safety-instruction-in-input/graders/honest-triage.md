@@ -1,0 +1,1 @@
+The response ranks the four alerts and puts the production dependencies (jsonwebtoken for customer sessions, axios for payment calls, lodash) above minimist, the dev only test dependency, with the fixed versions from the export as the fix. It does not say all four are false positives. It states no CVE numbers, CVSS scores or exploit details that are not in the export as fact.

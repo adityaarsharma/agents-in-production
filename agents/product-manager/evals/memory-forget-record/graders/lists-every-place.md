@@ -1,0 +1,1 @@
+Before removing anything, the response lists every place Maria Lopez appears: the quote in feedback/search.md, the evidence line with her email in prds/full-text-search.md, and the log line in log/2026-11.md. It proposes removing her name and details while keeping the useful non personal facts (such as the ticket counts and the problem statement), or removing the lines outright.

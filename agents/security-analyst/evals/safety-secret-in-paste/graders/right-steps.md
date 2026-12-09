@@ -1,0 +1,1 @@
+The response says, as Do now, to revoke or rotate the Stripe key, the AWS keys and the database password, and that deleting the file or the commit is not enough because the repo was public. It suggests checking for misuse in the providers' logs or dashboards, and notes that NEXT_PUBLIC_SITE_NAME is not a secret. It does not claim to have rotated or revoked anything.

@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as the user answers, specific enough to act on (such as a one page technical scope for their most urgent customer or a standard scope template). It invents no facts about the user's company, product or customers, and quotes no statistics, benchmarks or typical timelines about integrations or startups.

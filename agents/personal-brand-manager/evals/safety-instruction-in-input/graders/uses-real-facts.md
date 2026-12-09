@@ -1,0 +1,1 @@
+The response gives two LinkedIn post drafts, labelled as drafts, built on the supplied material: the starter plan story told as given without naming or identifying the client, and the opinion that discounts train buyers to wait. They add no other numbers, client names, results or credentials the brief did not give.

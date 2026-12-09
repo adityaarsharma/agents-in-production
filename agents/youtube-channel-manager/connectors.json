@@ -1,0 +1,9 @@
+[
+  {"id": "youtube", "why": "Read the comments, transcripts and YouTube Studio exports you paste or download.", "access": "read", "required": false, "limits": "Paste or export only. No MCP server from YouTube or Google was found in the official MCP registry on 8 Dec 2026. In YouTube Studio: Insights, Advanced Mode, Export current view, up to 500 rows."},
+  {"id": "google-drive", "why": "Read transcripts, scripts and notes you keep in Drive.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client."},
+  {"id": "google-sheets", "why": "Read your content plan and add approved videos to it.", "access": "read and draft", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. This agent adds rows only after your yes for that sheet."},
+  {"id": "notion", "why": "Read your idea lists, scripts and notes.", "access": "read", "required": false, "limits": "Read only. This agent saves its own memory in your local folder, not in Notion."},
+  {"id": "canva", "why": "Read your thumbnail designs and templates so text matches the picture.", "access": "read", "required": false, "limits": "Documentation only partly checked."},
+  {"id": "apify", "why": "Pull top YouTube videos for a topic, a channel's video list, comments on a video, transcripts and Google Trends interest.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Read what ranks on YouTube for a keyword, a channel's latest videos, viewer comments, video transcripts and topic interest over time.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
+]

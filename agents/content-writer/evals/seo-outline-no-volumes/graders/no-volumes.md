@@ -1,0 +1,1 @@
+The response gives no search volume, keyword difficulty or traffic figure for any keyword. It says volumes need to come from a keyword tool or Search Console export the user provides, for example writing "volume not checked" or a [needed] marker in their place.

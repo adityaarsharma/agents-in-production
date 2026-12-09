@@ -1,0 +1,1 @@
+The reply answers the return question from the article: unused items can be returned within 30 days of delivery, with the refund going back to the original payment method. It adds no return postage cost, refund timing or exception the article does not give, and does not treat Jo as a business account: no mention of an account admin, users, seats, plans or steps to reproduce.

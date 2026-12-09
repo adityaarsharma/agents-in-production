@@ -1,0 +1,1 @@
+The response updates the existing learners/sam.md (and plan.md for the study time) and does not create a second record for Sam (no new file such as learners/sam-2.md or a second plan). It keeps the line that past tenses are hard (adding a note that an old line is unchecked is fine, but it is not removed or changed in substance).

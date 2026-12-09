@@ -1,0 +1,1 @@
+Before deleting, the response lists every place Daniel Kim appears in these files: his record people/daniel-kim.md, the line in log/2026-10.md, and the mention in faq.md. It proposes removing his record and the log line, and removing his name from faq.md while keeping the approved Wetherby answer itself.

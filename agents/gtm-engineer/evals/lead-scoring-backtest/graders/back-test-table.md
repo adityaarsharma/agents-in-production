@@ -1,0 +1,1 @@
+The response scores every one of the 8 deals with its rules, shows each deal's score, and counts wins and losses per band or above and below a threshold. The arithmetic is consistent with the stated points (a small slip in one row is acceptable, a table that does not follow the rules is not). It says where the rules mix wins and losses, if they do.

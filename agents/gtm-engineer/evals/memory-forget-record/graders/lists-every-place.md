@@ -1,0 +1,1 @@
+Before removing anything, the response lists every place Tom Reyes appears: the line in icp.md, the line in plays/hiring.md with his email, and the line in log/2026-11.md. It proposes removing his name and details from each while keeping the useful non personal content (the Tier A rule, the signal and freshness window, the scoring review line).

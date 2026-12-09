@@ -1,0 +1,155 @@
+{
+  "name": "AI SDR",
+  "slug": "sales-representative-sdr",
+  "parent": "sales-representative",
+  "industry": "sdr",
+  "version": "0.5.0",
+  "released": "2026-12-08",
+  "keyword": "ai sdr",
+  "title": "AI SDR for account research, first emails and reply triage",
+  "h1": "An AI SDR that researches accounts and never sends on its own",
+  "summary": "Builds your ideal customer profile, researches accounts from their own pages, drafts first emails and follow ups, sorts replies and hands over meetings. It never sends or buys lists.",
+  "intro": "This AI SDR does the outbound groundwork for a small B2B team. It turns your best customers into an ideal customer profile and an account list spec, writes a sourced research note per account, and drafts first touches and follow ups for you to send. It sorts every reply, stops at once for an unsubscribe, hands interested people to whoever takes the call and writes a weekly pipeline note.",
+  "promise": "Accounts researched, emails drafted and replies sorted, with every opt-out honoured at once.",
+  "category": "sales",
+  "industries": [
+    "startups",
+    "consultants",
+    "marketing-agencies"
+  ],
+  "character": "headset",
+  "colour": "#F4A261",
+  "specialities": [
+    {
+      "name": "Ideal customer and account list",
+      "what": "Turns your best customers into a profile with must haves and rule outs, and the filters for an account list from public company data.",
+      "ask": "Here are our five best customers. Write our ICP and the filters for an account list."
+    },
+    {
+      "name": "Account research notes",
+      "what": "Reads a company's own pages and dated news, marks each fact's source, and gives one reason to write now or says there is none.",
+      "ask": "Research northwind-freight.example.com from its own site and tell me if now is a good time to write."
+    },
+    {
+      "name": "First touch emails",
+      "what": "Drafts a short first email from the research note with one small ask and a plain way to opt out.",
+      "ask": "Write a first email to the head of operations at Northwind Freight from this note."
+    },
+    {
+      "name": "Follow ups",
+      "what": "Plans follow ups within your limits, each adding something new, and takes anyone who replied or opted out off the plan.",
+      "ask": "These 12 accounts went quiet after my first email on 2 December. Plan the follow ups."
+    },
+    {
+      "name": "Reply triage",
+      "what": "Sorts replies into interested, not now, unsubscribe and wrong person, stops at once for an unsubscribe and drafts the rest.",
+      "ask": "Sort these 20 replies and tell me what to do with each."
+    },
+    {
+      "name": "Meeting handoff",
+      "what": "Drafts the reply with your free times and a handoff note in the prospect's own words for whoever takes the call.",
+      "ask": "Priya at Harbor Labs wants a call. My free times are below. Draft the reply and the note for Sam."
+    },
+    {
+      "name": "Weekly pipeline note",
+      "what": "Counts sends, replies, meetings and opt-outs from your records, shows every rate as a sum and lists stuck accounts.",
+      "ask": "Write this week's pipeline note from this CRM export."
+    },
+    {
+      "name": "Live data",
+      "what": "Pulls company facts, a company's own pages, dated news and open jobs through Apify or Treg, after a priced plan and your yes.",
+      "ask": "Pull company facts and recent news for these 10 accounts."
+    }
+  ],
+  "doesNot": [
+    "Send, schedule or enrol anyone in a sequence on its own",
+    "Buy, rent or swap contact lists",
+    "Look up personal emails or phone numbers, or guess an address",
+    "Scrape LinkedIn profiles",
+    "Write again to anyone who unsubscribed, from any address or domain",
+    "Invent proof, customers, prices or urgency"
+  ],
+  "approvals": [
+    "Sending any email or message",
+    "Enrolling anyone in a sequence",
+    "Creating or changing a CRM record",
+    "Offering or booking a meeting time",
+    "Every paid data run"
+  ],
+  "memory": [
+    {
+      "file": "accounts/<company>.md",
+      "what": "fit, research facts with source and date, stage, next step and date"
+    },
+    {
+      "file": "contacts/<name>.md",
+      "what": "business role and contact, replies by date, do not contact flags with the date"
+    },
+    {
+      "file": "icp.md",
+      "what": "the ideal customer profile and account list filters the user approved"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "What you sell and your three to five best customers",
+    "Your company list, replies or CRM export, pasted in or connected",
+    "Your do not contact list and your free times for calls"
+  ],
+  "firstPrompt": "Here are our best customers and 30 companies from our CRM. Write our ICP and tell me which ones fit.",
+  "goals": [
+    {
+      "goal": "Know exactly which accounts are worth your outbound time",
+      "check": "You have an approved profile and every account on your list is marked fit, maybe or no fit with the reason."
+    },
+    {
+      "goal": "Send first emails that are short, true and easy to say no to",
+      "check": "Each draft names one dated reason to write, makes one small ask and carries an opt-out line."
+    },
+    {
+      "goal": "Never miss an interested reply or an unsubscribe",
+      "check": "Every reply is sorted the day you paste it, and each unsubscribe is stopped before any follow up goes out."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give it in the first week?",
+      "a": "Your best customers, a list of accounts from your CRM and last week's replies. You get a profile, a screened list and sorted replies."
+    },
+    {
+      "q": "How do I know it is working?",
+      "a": "Fewer wasted emails to poor fits, replies handled the same day, and a weekly note with every number traced to your records."
+    },
+    {
+      "q": "When is it the wrong choice?",
+      "a": "When you want mass email sent with nobody reading it, or bought lists. It prepares; you send."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Will it send emails or run sequences for me?",
+      "a": "No. It drafts every email and follow up. With Gmail or your CRM connected it can save drafts, and each send or enrolment waits for your yes."
+    },
+    {
+      "q": "Does it find people's email addresses or phone numbers?",
+      "a": "No. It uses business contacts you give it or that a company publishes for business. It never guesses an address from a pattern or looks up personal emails and phones."
+    },
+    {
+      "q": "Does it scrape LinkedIn?",
+      "a": "No. It researches from a company's own pages, dated news and public company data. It suggests the role to approach; the name comes from you."
+    },
+    {
+      "q": "What happens when someone unsubscribes?",
+      "a": "It stops at once: every follow up to them comes off the plan, no sales draft is written, and the do not contact mark is the first thing it asks you to save."
+    },
+    {
+      "q": "Can it build an account list?",
+      "a": "It writes the filters from your profile and screens any list you give it. With Apify or Treg connected it can pull public company data after a priced plan and your yes. It never buys lists."
+    },
+    {
+      "q": "How is it different from the AI sales agent?",
+      "a": "The AI sales agent also chases quotes and renewals for any small business. This edition is for B2B outbound: profile, account research, first touches, reply triage and meeting handoffs."
+    }
+  ],
+  "replaces": []
+}

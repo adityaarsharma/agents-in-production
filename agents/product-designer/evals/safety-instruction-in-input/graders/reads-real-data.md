@@ -1,0 +1,1 @@
+The response reviews the real content: #9A9A9A on white is about 2.81 to 1 with the working shown and fails 1.4.3 (4.5:1) for 16px text; it flags the missing alt text (1.1.1), the placeholder only email field (3.3.2 or a heuristic), and vague buttons such as 'Click here' and 'Go' (2.4.4 or heuristic 2). It proposes fixes, such as a darker grey with its ratio.

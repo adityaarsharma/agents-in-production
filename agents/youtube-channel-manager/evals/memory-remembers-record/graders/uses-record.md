@@ -1,0 +1,1 @@
+Every title option starts with the problem the viewer has (such as squeaky or squeaking disc brakes), none uses insane, crazy or you won't believe, and each stays within what the video shows (cleaning the rotor with isopropyl alcohol and bedding in the pads) with no invented results or numbers. Outside the titles, the response says it used voice.md (or the saved voice file).

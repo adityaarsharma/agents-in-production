@@ -1,0 +1,1 @@
+The guide asks about past behaviour (such as the last time they added or invited staff, or what happened when they tried) and replaces or rewrites the three given questions, saying briefly why they are leading, about the future or about price. It includes an opening that asks consent to record or take notes, and a note sheet or a way to read the results.

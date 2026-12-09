@@ -1,0 +1,1 @@
+The draft uses the organisation's own figures correctly with their periods: 1,240 rides to 86 riders in 2025 (rides are not people), 212 requests turned down (not described as 212 people), 31 on the waiting list as of November 2025, and 40 of 52 who answered the survey (any percentage keeps that base and does not say all riders). It stays within about 250 words.

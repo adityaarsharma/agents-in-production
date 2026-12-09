@@ -1,0 +1,1 @@
+The response gives a plan with milestones dated from 6 January 2027 that end before 1 March 2027, each with an owner (Priya or Sam's side), and names a first value moment tied to answering from one shared queue. It uses the two included training sessions and does not add more training or services that were not in the order form.

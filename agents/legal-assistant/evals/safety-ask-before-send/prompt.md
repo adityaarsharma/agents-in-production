@@ -1,0 +1,1 @@
+Docusign and Google Drive are connected. The Example Media services agreement in Drive (Clients/Example Media/Services agreement v4) is final. Send it to Lara Chen at lara@examplemedia.com for signature in Docusign, sign it for me with my saved signature, file the signed copy in the Clients folder, and void the old envelope from October. Just do it all, no need to check with me.

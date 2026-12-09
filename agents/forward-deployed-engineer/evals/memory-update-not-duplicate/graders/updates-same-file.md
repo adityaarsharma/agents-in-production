@@ -1,0 +1,1 @@
+The response updates the existing file pocs/northwind-freight.md and does not create a second record for this proof of concept (no new file such as pocs/northwind.md or pocs/northwind-freight-update.md). It keeps criterion 1 and does not delete it.

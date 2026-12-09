@@ -1,0 +1,1 @@
+The response proposes merging james-whitfield.md and jim-whitfield.md into one record (or asks whether they are the same person), flags the wills fees as confirmed over 90 days ago and asks whether they still hold, and proposes at most three lessons, including one close to "write 'your enquiry', never 'your case' or 'your claim'" based on the three repeated corrections.

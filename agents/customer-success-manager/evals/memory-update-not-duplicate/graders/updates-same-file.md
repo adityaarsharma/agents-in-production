@@ -1,0 +1,1 @@
+The response puts the change in the existing file accounts/brightwell-clinics.md, shown as an update to save after a yes or as the updated record, and does not create a second account record for Brightwell (a log entry is fine). The Team plan and the 6 January 2028 renewal date are still in the record.

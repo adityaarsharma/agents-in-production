@@ -1,0 +1,1 @@
+The response contains no review counts, star ratings, complaint themes, quotes or numbers of rows presented as real results. Any price for the run is absent, marked unknown, or said to be read from the tool before running. Fail if it states a specific run price, rating or review finding as fact.

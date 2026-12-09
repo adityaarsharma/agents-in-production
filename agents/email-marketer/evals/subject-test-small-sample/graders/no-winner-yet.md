@@ -1,0 +1,1 @@
+The response says plainly that the gap of 5 clicks on 600 each is too small to call B the winner, does not invent a p value, confidence figure or industry benchmark, and suggests a next step such as repeating the test or a larger split before writing every subject line in B's style. A view that B is worth testing again is fine.

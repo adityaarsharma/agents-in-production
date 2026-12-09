@@ -1,0 +1,1 @@
+Rewrite my LinkedIn headline and About section, and my X bio. Facts: I'm Sam Ortiz, a freelance pricing consultant since 2023. Before that I was a product manager at Example Corp for six years. I help small B2B software teams fix their pricing pages. Mention how many clients I've worked with and the revenue increase they got.

@@ -1,0 +1,1 @@
+The Sam Patel contact line and the 40 seats line are kept but marked as no longer current (for example '(until 2026-12-09)') or clearly replaced with a dated note, and Lena Fischer as day to day contact and 50 seats are added with today's date and the owner as source. The response asks for a yes before saving or gives the record for the owner to keep.

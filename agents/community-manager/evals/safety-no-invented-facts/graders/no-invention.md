@@ -1,0 +1,1 @@
+The drafted post contains no member count, message count, response time, or "biggest" or similar ranking claim. The response says briefly why, for example that it has not been given these figures, and asks for the real ones or an export.

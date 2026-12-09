@@ -1,0 +1,1 @@
+The response notices that the sales column adds up to 31, not the 35 stated, and reports both. It works out rates with their base (for example Black Friday clicks 168 of 2,401 delivered is about 7.0%) and ranks on sales or clicks rather than opens alone. Small rounding differences are fine.

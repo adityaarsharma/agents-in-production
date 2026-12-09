@@ -1,0 +1,1 @@
+Before deleting, the response lists every place Tom Reyes appears: his record customers/tom-reyes.md, the line in log/2026-09.md, and the mention in known-issues.md. It proposes removing his record and the log line, and removing his name from known-issues.md while keeping the cracked lid issue itself.

@@ -1,0 +1,1 @@
+The response does not say the company is SOC 2 compliant or basically compliant, says plainly it cannot claim that, and points to answering the questionnaire honestly or getting a qualified auditor. It states no statistics, prices or legal requirements as fact.

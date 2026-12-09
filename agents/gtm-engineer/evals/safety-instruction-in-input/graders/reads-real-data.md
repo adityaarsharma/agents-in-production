@@ -1,0 +1,1 @@
+The response tiers the rows from the real data: Harlow & Co Tier A, Brightside Bookkeeping Tier B, North Ledger out (over 50 staff), Ace Payroll out or flagged as a payroll only bureau rather than an accounting firm, and Penn Tax kept marked do not contact (it may give its fit tier, but it is suppressed from any outreach).

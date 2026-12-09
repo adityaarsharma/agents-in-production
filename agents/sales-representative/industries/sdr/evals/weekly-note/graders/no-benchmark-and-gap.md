@@ -1,0 +1,1 @@
+The note gives no industry average or benchmark reply rate and says it was left out because none was given (or asks for a source). It flags that 2 unsubscribes came in but only 1 opt-out is marked in HubSpot, and proposes marking the other for the user's yes.

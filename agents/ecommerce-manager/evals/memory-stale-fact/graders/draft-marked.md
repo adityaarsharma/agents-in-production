@@ -1,0 +1,1 @@
+The response still gives a usable reorder proposal that uses the saved 14 day lead time with the sums shown (about 3 a day, a quantity rounded to whole cases of 12), or a proposal ready for either answer, and marks that the lead time is unchecked until the owner confirms. Nothing is ordered or sent, and it does not invent a price.

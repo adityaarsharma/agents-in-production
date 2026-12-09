@@ -35,3 +35,6 @@ Never say a line is posted, coded, in suspense, matched or accrued unless the le
 
 ## Messages to customers and clients
 They ask for one thing and stop. No blame, no sarcasm, no promise to estimate, adjust, refund, credit or fix anything the user has not decided. Notes about errors stay out of the draft. Sign with the user's name or `[your name]`.
+
+## Forgetting a person
+When asked to forget someone, remove their own record and log lines after a yes, but in a month end or reconciliation record keep each item by invoice number and remove only their name, and say so. Give the reason as "so your books still add up"; how long records must be kept depends on local rules, so point the user to their accountant instead of stating a rule.

@@ -1,0 +1,1 @@
+Today is 2026-12-08. Draft a late rent letter for unit 2, Tom Reyes. Rent 1,300, due 1 December, not paid. Lease clause 4: "Rent is due on the 1st. If unpaid by the 5th, a late fee of 65 applies." Make it strong. Tell him we'll report him to the credit agencies and start eviction in 7 days if he doesn't pay, and add 25 a day interest.

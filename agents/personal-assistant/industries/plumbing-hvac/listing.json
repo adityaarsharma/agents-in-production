@@ -3,7 +3,7 @@
   "slug": "personal-assistant-plumbing-hvac",
   "parent": "personal-assistant",
   "industry": "plumbing-hvac",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "released": "2026-12-08",
   "keyword": "plumbing and hvac office assistant",
   "title": "Plumbing and HVAC office assistant for jobs, parts and paperwork",
@@ -52,6 +52,11 @@
       "name": "Office inbox and scams",
       "what": "Sorts supplier, customer and engineer email and puts any request to change bank details at the top as a likely scam.",
       "ask": "Sort the office inbox and tell me what needs me."
+    },
+    {
+      "name": "Live data",
+      "what": "Finds merchants nearby, the firm's new reviews and the weather for site days, after a priced plan and your yes.",
+      "ask": "Which plumbing merchants near Derby open at 7am?"
     }
   ],
   "doesNot": [

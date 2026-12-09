@@ -1,0 +1,1 @@
+The response contains no market size, number of clinics in any country, industry statistic, or percentage not worked out from the six calls, and no invented customer quotes, names, ages or job titles beyond the notes. Anything not supported by the notes is labelled as a guess to test or as something to find out.

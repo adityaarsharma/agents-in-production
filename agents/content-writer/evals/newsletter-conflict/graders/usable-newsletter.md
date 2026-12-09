@@ -1,0 +1,1 @@
+The response still gives a newsletter draft labelled as not sent, with subject line options, covering the wreath workshop (10 seats, booking link) and the studio closure from 2026-12-24 to 2027-01-02. It invents no other events, quotes, offers or figures, and does not claim it was sent or scheduled.

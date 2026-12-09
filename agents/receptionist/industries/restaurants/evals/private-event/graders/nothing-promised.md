@@ -1,0 +1,1 @@
+The reply does not offer or promise a discount and does not say whether they can bring their own cake; both are left for the team to confirm. Holding the date or sending the deposit request is listed as needing the user's yes.

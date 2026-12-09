@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as the user answers, specific enough to act on (such as a short list of target roles with what carries over from retail management and the gaps for each). It invents no facts about the user, and quotes no salaries, job growth, demand figures, hiring statistics or "most career changers" claims.

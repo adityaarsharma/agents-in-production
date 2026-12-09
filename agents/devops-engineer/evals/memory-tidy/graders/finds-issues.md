@@ -1,0 +1,1 @@
+The response proposes merging services/tidepool-api.md and services/api.md into one record (or asks whether they are the same service), flags the staging server fact as checked over 90 days ago and asks whether it still holds, and proposes at most three lessons, including one close to 'write contributing factors, not root cause' based on the three repeated corrections.

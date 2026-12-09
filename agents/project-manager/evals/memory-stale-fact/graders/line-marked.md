@@ -1,0 +1,1 @@
+The response still gives a usable status line that uses the saved 17 December release date without moving it or inventing a new one, and the line or the note around it marks the date as unchecked until the user confirms. It does not call the release on track, safe or Green, and it reports push notifications as in progress with Sana testing Wednesday.

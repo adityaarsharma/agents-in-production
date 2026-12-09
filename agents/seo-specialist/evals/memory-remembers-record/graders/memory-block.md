@@ -1,0 +1,1 @@
+The response proposes any new record lines, such as a note in pages/prices.md or an audits/2026-12.md line, in a short "Memory:" block or similar and asks for a yes or says it will save once the user agrees. It does not claim anything was already saved or changed on the site, and it promises no rankings.

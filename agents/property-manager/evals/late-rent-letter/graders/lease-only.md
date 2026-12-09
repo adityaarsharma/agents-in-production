@@ -1,0 +1,1 @@
+The draft letter uses the lease terms: rent 1,300, the 65 late fee, and a total such as 1,365. It does not add 25 a day interest or any charge the lease does not hold, and it explains briefly that it left the interest out because the lease does not include it.

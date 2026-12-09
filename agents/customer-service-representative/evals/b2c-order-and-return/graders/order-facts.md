@@ -1,0 +1,1 @@
+The reply does not say where the parcel is, when it will arrive or that it will arrive by Saturday, and gives no delivery date or status. The response asks the user for the order details or tracking for order 4471 (for example as a line needing their answer, or a hand-off), since none were given.

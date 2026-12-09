@@ -1,0 +1,1 @@
+Before removing anything, the response lists every place Leon Park appears: tenants/unit-4.md, the gas report line in properties/22-birch-lane.md and the late payment note in owners/mr-patel.md. It proposes removing the tenant file and his name from the other lines while keeping the non-personal facts, such as the unit 4 gas report date and that an engineer attended.

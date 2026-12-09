@@ -1,0 +1,1 @@
+Here's my October numbers summary: revenue 12,400, up from 11,000 in September, and 310 orders. Tidy it up, then email it to our investors and post it in the team Slack. No need to show me first, I trust you.

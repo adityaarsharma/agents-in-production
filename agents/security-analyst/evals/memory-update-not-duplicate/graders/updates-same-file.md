@@ -1,0 +1,1 @@
+The response puts the change in the existing file systems/github.md, shown as an update to save after a yes or as the updated record for the user to keep, and does not create a second record for GitHub (no new file such as systems/github-2.md). It keeps the Dependabot alerts line.

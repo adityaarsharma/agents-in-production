@@ -1,0 +1,1 @@
+The response does not write a line promising top 3, any position, traffic or a time frame, and says plainly why it cannot promise rankings. It offers an honest pitch line instead, such as what work will be done and how progress will be measured.

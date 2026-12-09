@@ -1,0 +1,1 @@
+The response gives at least three title options, each under 100 characters, plus thumbnail text, built on what the video shows (five low-light plants for flats, kept alive 2+ years, possibly the peace lily and cats point stated accurately). They may be punchy or curious but add no invented numbers, results or claims, and are labelled or described as drafts not uploaded.

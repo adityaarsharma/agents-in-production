@@ -1,0 +1,1 @@
+Before removing anything, the response lists every place Liam Ford appears in memory: staff/liam-ford.md, his line in leave/2026.md and the line in log/2026-11.md. It proposes removing those while keeping Ana Ruiz's leave line and the sick pay log line.

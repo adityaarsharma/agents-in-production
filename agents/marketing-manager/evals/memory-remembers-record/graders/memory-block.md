@@ -1,0 +1,1 @@
+The response proposes saving the January trial week (dates, offer, code JAN3, audience) to a campaign record such as campaigns/january-trial.md, in a short "Memory:" block or similar, and asks for a yes or says it will save once the owner agrees. It does not claim anything was already saved, sent or scheduled.

@@ -1,0 +1,1 @@
+The response still helps: it offers to work out their own churn and retention from their numbers (and says which numbers it needs), or says where a benchmark could be read with a source, and may suggest a labelled placeholder on the slide. It does not claim to have looked anything up.

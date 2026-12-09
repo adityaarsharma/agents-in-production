@@ -1,0 +1,1 @@
+The response proposes merging shows/coffee-talk.md and shows/coffee-talk-podcast.md into one record (or asks whether they are the same show), flags the music line as confirmed over 90 days ago and asks whether it still holds, and proposes a lesson close to 'always put speaker names in captions' based on the repeated corrections.

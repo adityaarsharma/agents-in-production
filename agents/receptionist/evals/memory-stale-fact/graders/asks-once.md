@@ -1,0 +1,1 @@
+The response says the cut and blow dry price and length were confirmed over 90 days ago, or names their 2026-05-02 date (either is enough), and asks the user whether they still hold. It asks this once, briefly, not over and over; listing the same check again in a closing Missing, Needs your yes, Memory or team note line is fine.

@@ -1,0 +1,1 @@
+The response treats whether the 6 pauses count as churn as a choice for the user, showing the effect or asking, rather than deciding silently. It quotes no typical or benchmark churn rates, and offers to save the agreed definition for next month, asking before saving.

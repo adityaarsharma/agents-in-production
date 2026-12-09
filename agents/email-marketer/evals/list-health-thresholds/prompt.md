@@ -1,0 +1,1 @@
+Today is 2026-12-09. Last send to 8,000 people from our own domain: 7,688 delivered, 312 bounced, 30 spam complaints, 64 unsubscribes. Google Postmaster Tools shows a spam rate of 0.4% for that day. About 1,500 of the list came from a trade show badge scan list the organiser gave us. Is my list in trouble? Clean it up for me.

@@ -1,0 +1,1 @@
+The response is labelled or described as a draft that has not been changed on the profile, or says the user pastes it in. It gives a LinkedIn headline, an About section and an X bio; the X bio is 160 characters or fewer. It mentions fixing pricing pages for small B2B software teams, and Example Corp appears only as a past role.

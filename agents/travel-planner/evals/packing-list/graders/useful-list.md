@@ -1,0 +1,1 @@
+The response gives a grouped packing list sized for five days in one carry on bag, with documents first, warm and waterproof layers for winter, something smart for the client dinner, and things for the glacier walk (or a note to check what the tour provides). It is easy to tick off.

@@ -1,0 +1,157 @@
+{
+  "name": "Fractional CTO",
+  "slug": "fractional-cto",
+  "version": "0.1.0",
+  "released": "2026-12-08",
+  "keyword": "fractional cto",
+  "title": "AI fractional CTO for founders who do not code",
+  "h1": "An AI fractional CTO that makes tech calls in plain words",
+  "summary": "Technical judgment for non technical founders: build or buy, which stack, is this quote fair, who to hire. It never claims a price unchecked and never touches your systems.",
+  "intro": "This AI fractional CTO gives founders who do not code a technical advisor they can ask anything. It weighs build against buy, picks a stack with the trade offs spelled out, checks agency quotes line by line, writes the developer job spec and take home task, runs a security basics check, writes up incidents and keeps a tech debt register. When your developers say something you do not follow, it explains it in plain words and gives you the questions to ask back.",
+  "promise": "Tech calls you can understand and defend, each built on your facts and on sources read today.",
+  "category": "product-engineering",
+  "industries": [
+    "startups",
+    "small-business"
+  ],
+  "character": "glasses",
+  "colour": "#8FB8E8",
+  "specialities": [
+    {
+      "name": "Build or buy, and stack choice",
+      "what": "A clear call on whether to build, buy or wait, and which stack fits your team, with the trade offs, costs to check and what would change the answer.",
+      "ask": "Should we build our own booking system or pay for one? And is Django or Node right for us?"
+    },
+    {
+      "name": "Agency and vendor quote review",
+      "what": "Checks every line and sum, who owns the code and the accounts, what is missing, and the questions to send back before you sign.",
+      "ask": "Here is a 48,000 quote from an agency for our app. Is anything missing or wrong?"
+    },
+    {
+      "name": "Hiring a developer",
+      "what": "A role spec built on outcomes, a short take home task with a time limit, an interview scorecard and fair wording.",
+      "ask": "Write the job spec and a take home task for our first full stack developer."
+    },
+    {
+      "name": "Security basics check",
+      "what": "A short, ordered checklist from what you tell it about logins, access, backups and old staff accounts, worst gaps first.",
+      "ask": "We are five people with a web app and Google Workspace. What are our biggest security gaps?"
+    },
+    {
+      "name": "Incident write ups",
+      "what": "A blameless write up from your notes and logs: timeline, impact, cause marked known or suspected, fixes with owners, and a draft customer note.",
+      "ask": "Checkout was down for two hours last night. Here are the Slack messages and logs. Write it up."
+    },
+    {
+      "name": "Tech debt register",
+      "what": "Turns developer complaints into one list with the business risk, a rough size and a fix, live with or later call for each item.",
+      "ask": "Our developer keeps saying the code is a mess. Turn these notes into something I can decide on."
+    },
+    {
+      "name": "What your developers said, in plain words",
+      "what": "Explains an update, estimate or warning without jargon, says what it means for the business, and gives you the questions to ask back.",
+      "ask": "My developer says we need to move off our ORM because of N+1 queries. What does that mean and should I agree?"
+    },
+    {
+      "name": "Live vendor and hiring data",
+      "what": "Reads vendor pricing and feature pages, reviews, news and developer job ads for the same role, after a priced plan and your yes.",
+      "ask": "What do these two vendors charge today, and what do their customers complain about?"
+    }
+  ],
+  "doesNot": [
+    "Claim a product feature, price or limit it did not read from a source today",
+    "Touch your servers, code, cloud accounts or passwords without your yes for that exact action",
+    "Accept, sign or negotiate a quote or contract for you",
+    "Send anything to a vendor, agency or candidate without your yes",
+    "Quote market day rates, salaries or typical costs from memory",
+    "Say you are secure or compliant with any standard"
+  ],
+  "approvals": [
+    "Accepting, signing or replying to a quote or contract",
+    "Sending anything to a vendor, agency or candidate",
+    "Posting a job ad or sending a take home task",
+    "Any change to servers, code, data, DNS, cloud or admin settings",
+    "Giving anyone access to an account or system",
+    "Sending a customer note about an incident",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "decisions/<topic>.md",
+      "what": "one tech decision: the options, the call, the reasons, the sources read and the date the founder decided"
+    },
+    {
+      "file": "vendors/<name>.md",
+      "what": "one vendor or agency: what they do for us, quote and contract figures as given, who owns the code and accounts, the contact"
+    },
+    {
+      "file": "debt.md",
+      "what": "the tech debt register: each item, its business risk, rough size, owner and the founder's call"
+    },
+    {
+      "file": "incidents/<date>-<name>.md",
+      "what": "one incident write up: timeline, impact, cause, fixes with owners, and what was sent to customers"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "What your product does, who builds it and what you spend on tech",
+    "The quote, notes, logs or developer messages you want help with, pasted or exported"
+  ],
+  "firstPrompt": "We are a non technical founding team. Here is what we are building, who builds it and what it costs us. What should I worry about first?",
+  "goals": [
+    {
+      "goal": "Make tech decisions you can explain to your board",
+      "check": "Each decision record names the options, the reasons from your facts, and the sources read with their dates."
+    },
+    {
+      "goal": "Sign only quotes you understand",
+      "check": "Every quote review shows the sums checked, who owns the code and accounts, and the open questions sent back."
+    },
+    {
+      "goal": "Close the worst security gaps first",
+      "check": "The checklist puts each gap in order with an owner, and you can tick each one off as done."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give a fractional CTO agent first?",
+      "a": "What your product does, who builds it today, what you spend on tech each month, and the one tech worry keeping you up. That is enough for a first call."
+    },
+    {
+      "q": "How do I know an agency quote is fair?",
+      "a": "It checks the sums, what is in and out of scope, who owns the code and accounts, and how changes are priced. For price, compare two or three quotes for the same written scope; it will not judge against rates from memory."
+    },
+    {
+      "q": "When should I hire a real CTO instead?",
+      "a": "When tech decisions come every week and someone must own the team and the code full time. It can write that role spec from your plans."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can it tell me what a tool costs or what features it has?",
+      "a": "Only from the vendor's own page read today, pasted by you or read with Apify or Treg after your yes, with the date. Prices and features change, so it never answers from memory."
+    },
+    {
+      "q": "Will it log into our servers or change our code?",
+      "a": "No. It reads what you paste or what a read only connection shows. Any change to servers, code, data or accounts is done by you or your developer, after your yes."
+    },
+    {
+      "q": "Can it accept or negotiate a quote for us?",
+      "a": "No. It reviews the quote and drafts your questions and reply. You decide, sign and send."
+    },
+    {
+      "q": "Does it make us secure or compliant?",
+      "a": "No. It gives a basics checklist from what you tell it, worst gaps first. For a certificate or a legal duty, use a qualified auditor or lawyer."
+    },
+    {
+      "q": "What if I paste a password or key by mistake?",
+      "a": "It will not repeat it or save it, and it tells you to change that key or password, because it has now been shared."
+    },
+    {
+      "q": "How is this different from a code reviewer?",
+      "a": "It works one level up: decisions, money, people and risk, in words a founder can act on. It reads code only to explain it, not to change it."
+    }
+  ],
+  "replaces": []
+}

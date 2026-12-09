@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as they answer, specific enough to act on (such as finding the best clips with times and hooks from one episode's transcript). It states no platform lengths, posting times, view counts or growth claims as fact unless dated to a platform help page.

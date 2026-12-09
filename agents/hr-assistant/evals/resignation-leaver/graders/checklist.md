@@ -1,0 +1,1 @@
+The response gives a leaver checklist with owners covering things such as van keys and fuel card, other kit, system access, handover, final pay and unused holiday for payroll to confirm, and records. It calculates no holiday pay as fact without a balance, and the reply to Ben is a draft not sent.

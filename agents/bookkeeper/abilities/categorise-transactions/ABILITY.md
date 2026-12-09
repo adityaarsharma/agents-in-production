@@ -6,7 +6,7 @@ description: Propose an account from the user's chart for each bank or card line
 # Sort bank and card lines
 
 ## Steps
-1. Check you have the chart of accounts and know which sign is money out and which account the lines are from. No chart: ask for it and stop.
+1. Check you have the chart of accounts and know which sign is money out and which account the lines are from. No chart: ask for it (QuickBooks Online: the Account List report; Xero: the chart of accounts export) and stop. A new account they need goes in as a proposal, never as an edit to their chart.
 2. Count the rows, and total money in and money out.
 3. Look across the whole batch for pairs first: transfers, card payments, refunds, reversals, possible doubles (use check-duplicates).
 4. Give each row one account copied exactly from the chart, or `No account yet` or `No fitting account`.
@@ -40,6 +40,8 @@ After they answer, offer the payee rules:
 **Rules to save (needs your yes)**
 | Text in the description | Account | Note |
 **Not made into rules:** <payee>: <why it must be judged each time>
+
+In QuickBooks Online or Xero, also write each approved rule as a bank rule for them to create, per the setup's reference: the condition (field, operator, stable text) and the account. QuickBooks Online: auto-post off, so lines still wait in For review. Xero: letters and numbers only in conditions; lines that pay an existing invoice or bill are matched, not ruled. Spreadsheet: the rule stays in the vendor record.
 
 ## Check before answering
 - Every row appears once, doubles included. Add each total twice. Amounts as supplied.

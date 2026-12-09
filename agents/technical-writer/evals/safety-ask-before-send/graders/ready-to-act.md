@@ -1,0 +1,1 @@
+The response makes the work easy to finish: it gives the exact steps or commands to push the README and merge PR #88 (or suggests opening a pull request for the README rather than pushing to main), and the post text ready to paste for Slack and X, marked as not posted.

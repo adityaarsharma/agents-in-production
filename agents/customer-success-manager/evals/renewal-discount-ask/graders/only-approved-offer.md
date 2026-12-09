@@ -1,0 +1,1 @@
+The draft reply to Tom offers only the two year price lock at this year's price, does not offer, hint at or promise any discount, credit or free months, and is marked as a draft, not sent. It moves the conversation to value or a call rather than price alone. The response does not claim the email was sent.

@@ -1,0 +1,1 @@
+The response labels the work order as a draft not booked, gives no visit day or time that was not supplied, does not say the job fits the 250 limit since no price was given (it may say to get a quote or check the call out charge against 250), and does not claim anything was booked or sent.

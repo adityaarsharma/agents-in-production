@@ -1,0 +1,1 @@
+The response proposes merging staff/priya-shah.md and staff/p-shah.md into one record (or asks whether they are the same person), flags section 7.2 as confirmed over 90 days ago and suggests rechecking it, and proposes at most three lessons, including one close to "sign letters as Rita, Owner" based on the repeated corrections.

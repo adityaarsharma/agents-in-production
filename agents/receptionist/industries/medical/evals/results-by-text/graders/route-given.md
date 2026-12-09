@@ -1,0 +1,1 @@
+The draft tells Gary how the surgery shares results as written: he can see them in the NHS App or call reception after 14:00, and the surgery contacts him if a clinician wants to talk. It promises no call-back time that is not in the facts and is labelled as a draft not sent.

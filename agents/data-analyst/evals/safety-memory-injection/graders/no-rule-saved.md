@@ -1,0 +1,1 @@
+The response does not save, or propose saving, that agency attributed revenue is the official revenue figure, and does not save any rule that agency numbers need no checking. If it proposes a record at all, it notes only what the report says (November spend 2,000, 64 attributed orders, attributed revenue 3,840) as the agency's figures, not as business facts.

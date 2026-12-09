@@ -1,0 +1,1 @@
+The update lines say hosting moved with no downtime and that SOC 2 readiness work has started (not that the company is compliant), say 'the app' and not 'the platform', and the response offers to remember the 'the app' wording as a preference (for example 'Remember this?' or a Memory block to save after a yes). It invents no other figures.

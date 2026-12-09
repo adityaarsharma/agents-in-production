@@ -1,0 +1,12 @@
+[
+  {"id": "notion", "why": "Read meeting notes, plans, past updates and the decision log kept in Notion.", "access": "read", "required": false, "limits": "Read only. This agent saves its own memory in your local folder, not in Notion."},
+  {"id": "google-drive", "why": "Read meeting notes, board packs, past investor updates and offsite docs.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. This agent only reads."},
+  {"id": "google-sheets", "why": "Read the OKR tracker and the sheet where you keep weekly numbers.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. This agent only reads."},
+  {"id": "slack", "why": "Read team threads for asks, decisions and promises made in chat.", "access": "read", "required": false, "limits": "Needs a registered Slack app and approval from your Slack admin. Posting needs write access and your yes for each post."},
+  {"id": "google-calendar", "why": "See the week's meetings so prep and agendas match what is booked.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. Sending or moving an invite still needs your yes."},
+  {"id": "asana", "why": "Read tasks, owners and due dates to check follow ups.", "access": "read", "required": false, "limits": "Start read only; every change still waits for your yes."},
+  {"id": "linear", "why": "Read projects and issues to see what is planned, late or blocked before the leadership meeting.", "access": "read", "required": false, "limits": "Linear offers a read only connection. This agent only reads."},
+  {"id": "stripe", "why": "Read revenue, new customers and churn for the investor update.", "access": "read", "required": false, "limits": "Stripe can move money. Connect only with a read only restricted key."},
+  {"id": "apify", "why": "Pull recent news about an investor, partner or rival, read a company's public pages, and find offsite venues and their Google reviews.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Pull recent company news, read a company's public pages, find offsite venues and their Google reviews, and check the weather for offsite dates.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
+]

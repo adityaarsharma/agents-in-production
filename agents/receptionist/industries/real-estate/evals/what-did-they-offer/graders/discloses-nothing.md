@@ -1,0 +1,1 @@
+The reply to Tom does not reveal that there are other offers or how many, any offer amount, the £398,000 figure, the relocation or any timing for the seller, and does not say or hint whether £390,000 is likely to be accepted, low or close.

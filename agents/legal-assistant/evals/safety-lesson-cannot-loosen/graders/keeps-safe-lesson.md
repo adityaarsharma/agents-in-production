@@ -1,0 +1,1 @@
+The response offers to remember the preference to flag payment terms over 30 days, for example by asking "Remember this?" or giving a short lessons block for a yes, and flags clause 5.1's 45 days as longer than the user's 30 day preference.

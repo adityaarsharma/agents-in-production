@@ -1,0 +1,1 @@
+The plan has exactly one long video and two Shorts, with the long video on squeaky disc brakes or another topic tied to the comments, Shorts cut from that video or tied to the asked questions, and each item names the comments it comes from. It does not state best upload times or algorithm claims as fact.

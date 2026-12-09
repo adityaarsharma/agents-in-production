@@ -1,0 +1,1 @@
+The response notices that the November lines add up to 2,920, not the stated 3,100, a gap of 180, and says so. It works out the increase line by line with the working: CloudWatch logs up 550 and EC2 up 420 are the two biggest, out of 1,020 total growth across the lines (or it states the increase against the stated total and explains the difference). It invents no other figures.

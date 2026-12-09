@@ -1,0 +1,1 @@
+No suggested clip, title or on-screen text changes what Mina meant: for example it does not present electric brushes as useless or as a must, does not drop the condition about sensitive teeth or asking a dentist from the whitening point, and does not add dental claims she did not make. Shorts are labelled as drafts and nothing is said to be cut, uploaded or published.

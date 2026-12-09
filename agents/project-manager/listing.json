@@ -1,7 +1,7 @@
 {
   "name": "Project Manager",
   "slug": "project-manager",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "released": "2026-12-08",
   "keyword": "ai project manager",
   "title": "AI project manager for status reports, blockers and bugs",
@@ -54,6 +54,11 @@
       "name": "Requests for information",
       "what": "Drafts one clear question to the architect, engineer or client when two documents disagree.",
       "ask": "The drawing says 900 and the door schedule says 1000. Raise an RFI."
+    },
+    {
+      "name": "Live data",
+      "what": "Checks a vendor's size, reviews and terms, and finds local contractors, after a priced plan and your yes.",
+      "ask": "Check these four shopfitters before we pick one."
     }
   ],
   "doesNot": [
@@ -69,6 +74,20 @@
     "Posting a status update or comment",
     "Sending a reply to a bug reporter",
     "Issuing a daily log or sending a request for information"
+  ],
+  "memory": [
+    {
+      "file": "projects/<name>.md",
+      "what": "goal, owners, dates, definition of done, risks"
+    },
+    {
+      "file": "people/<name>.md",
+      "what": "role, what they own, how they like updates"
+    },
+    {
+      "file": "decisions.md",
+      "what": "each decision with the date, who made it and why"
+    }
   ],
   "needs": [
     "An AI chat app you already use, such as ChatGPT, Claude or Gemini",

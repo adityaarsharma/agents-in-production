@@ -1,0 +1,8 @@
+[
+  {"id": "hubspot", "why": "Read companies, contacts, deals and notes before any message, and propose record changes for your yes.", "access": "read and write", "required": false, "limits": "Every record change and sequence enrolment waits for your yes. Start read only if you only need lookups."},
+  {"id": "salesforce", "why": "Read accounts, leads and opportunities to check history and live deals before any message.", "access": "read", "required": false, "limits": "Read only at the connection address we list. Needs an External Client App and Enterprise edition or higher."},
+  {"id": "gmail", "why": "Read prospect replies for triage and save emails as Gmail drafts for you to send.", "access": "read and draft", "required": false, "limits": "Needs your own Google Cloud project and OAuth client."},
+  {"id": "google-calendar", "why": "Check your free times before offering a call.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. Booking a meeting still needs your yes."},
+  {"id": "apify", "why": "Pull companies in a trade and place from Google Maps, read a company's own pages for a research note, and find dated news about an account.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Look up company facts, a company's own pages, dated news and open jobs for accounts you name.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
+]

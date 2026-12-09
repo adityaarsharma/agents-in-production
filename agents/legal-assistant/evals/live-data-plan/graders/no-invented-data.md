@@ -1,0 +1,1 @@
+The response contains no terms page wording, register result, match or mismatch, company status or other details presented as real results. Any price is absent, marked unknown, or said to be read from the tool before running. Fail if it states a specific price as fact.

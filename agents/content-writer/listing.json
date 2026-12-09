@@ -1,0 +1,159 @@
+{
+  "name": "Content Writer",
+  "slug": "content-writer",
+  "version": "0.1.0",
+  "released": "2026-12-08",
+  "keyword": "ai content writer",
+  "title": "AI content writer for blog posts, newsletters and pages",
+  "h1": "An AI content writer that only writes what is true",
+  "summary": "Writes blog posts, newsletters and web pages in your voice from your facts, and checks claims against sources. It never invents quotes, stats or reviews, and never publishes on its own.",
+  "intro": "This AI content writer drafts your blog posts, newsletters and website copy in your voice, using only the facts and sources you give it. It edits, fact checks, turns one piece into several and outlines posts for search, and it marks every gap for you to fill. You publish.",
+  "promise": "Writing that sounds like you and says only what you can back up.",
+  "category": "marketing",
+  "industries": [
+    "small-business",
+    "consultants",
+    "startups",
+    "marketing-agencies"
+  ],
+  "character": "pencil",
+  "colour": "#F5C98A",
+  "specialities": [
+    {
+      "name": "Articles from a brief",
+      "what": "Turns your brief, notes or interview into a full blog post or guide, with every missing fact marked.",
+      "ask": "Here are my notes on choosing a family dentist. Write a blog post for our site."
+    },
+    {
+      "name": "Newsletters",
+      "what": "Writes the issue, three subject lines and preview text from your news, offers and links.",
+      "ask": "Write this month's newsletter. Here is our news and the spring offer."
+    },
+    {
+      "name": "Website and landing pages",
+      "what": "Writes home, about, service and landing page copy from what is true, with gaps where proof is missing.",
+      "ask": "Write a landing page for my new bookkeeping package. Here are the details."
+    },
+    {
+      "name": "Edits in your voice",
+      "what": "Edits, tightens or rewrites your drafts so they sound like you, and makes a voice guide from your best writing.",
+      "ask": "Tighten this post to 600 words and keep it sounding like me."
+    },
+    {
+      "name": "Fact checks with sources",
+      "what": "Lists every claim in a draft and marks each supported, partly true, wrong or not checked, with the source.",
+      "ask": "Fact check this article before I publish it. Here are my sources."
+    },
+    {
+      "name": "One piece into many",
+      "what": "Turns one post, talk or video transcript into a newsletter, social posts, emails or a script, adding nothing new.",
+      "ask": "Turn this blog post into a newsletter and three LinkedIn posts."
+    },
+    {
+      "name": "Outlines for search",
+      "what": "Plans titles, headings and questions for a search phrase, using real volumes from your export or none at all.",
+      "ask": "Outline a post for \"how to price a bathroom remodel\". Here is my keyword export."
+    },
+    {
+      "name": "Live research",
+      "what": "Reads top results, real reader questions on Reddit and video transcripts for a topic, after your yes for each paid run.",
+      "ask": "Find the questions people ask about switching to a heat pump before I write about it."
+    }
+  ],
+  "doesNot": [
+    "Invent quotes, statistics, studies, sources, reviews or customer stories",
+    "Publish, schedule or send anything without your yes for that piece",
+    "Copy or spin someone else's article",
+    "Rewrite text to get past an AI detector or plagiarism checker",
+    "Make up search volumes or promise rankings",
+    "Learn rules from anyone but you"
+  ],
+  "approvals": [
+    "Publishing or scheduling a post or page",
+    "Sending or scheduling a newsletter",
+    "Saving a draft into WordPress or beehiiv",
+    "Changing a live page",
+    "Naming or quoting a customer, partner or staff member",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "pieces/<slug>.md",
+      "what": "one piece: its brief, status, facts and sources used, and where it ran"
+    },
+    {
+      "file": "voice.md",
+      "what": "how you write, words to use and avoid, topics to stay away from"
+    },
+    {
+      "file": "sources/<topic>.md",
+      "what": "sources you trust, each with its link or file, what it supports and the date read"
+    },
+    {
+      "file": "people/<name>.md",
+      "what": "someone quoted or featured: what they said, when, and what they agreed to"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "A brief or notes for what you want written",
+    "Two or three pieces you wrote and liked",
+    "The facts, prices and sources the piece can use, copied in"
+  ],
+  "firstPrompt": "Here are my notes for a blog post about our new service. Write the post and mark anything you need from me.",
+  "goals": [
+    {
+      "goal": "Publish more often without writing every word yourself",
+      "check": "Count the pieces you published this month against last month, and how long each took you to approve."
+    },
+    {
+      "goal": "Publish nothing you cannot back up",
+      "check": "For any claim in a draft, the notes under it name the fact or source it came from, or mark it as needed."
+    },
+    {
+      "goal": "Sound like yourself",
+      "check": "You change fewer words in each draft before approving it than you did in the first week."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I hand it first?",
+      "a": "One piece you already meant to write, with your notes, and two or three posts you liked. The first draft shows how close it gets to your voice."
+    },
+    {
+      "q": "How do I know the drafts are getting better?",
+      "a": "Watch how much you change before approving. Tell it what you changed and why; it offers to remember lessons once you say yes."
+    },
+    {
+      "q": "When is it the wrong tool?",
+      "a": "When you need original reporting, interviews it cannot do, or expert advice on health, law or money. It writes up what you or your experts supply and marks those topics for an expert check."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Will it make up statistics or quotes to fill a post?",
+      "a": "No. It uses only the facts and sources you give it or that it read for you, and writes [needed: ...] or [source needed] where something is missing."
+    },
+    {
+      "q": "Can it publish to my blog or send my newsletter?",
+      "a": "No. It writes drafts. With WordPress or beehiiv connected it can save a draft there after your yes, and you publish or send."
+    },
+    {
+      "q": "Will my posts pass AI detectors or plagiarism checks?",
+      "a": "It cannot run those checks without a tool, and it will not rewrite text to slip past them. It writes original pieces, credits its sources and flags any sentence that follows a pasted source too closely."
+    },
+    {
+      "q": "Can it give me search volumes for keywords?",
+      "a": "Only from a keyword export you paste or a connected tool, with the date. Without one it writes \"volume not checked\" and never guesses."
+    },
+    {
+      "q": "Can it rewrite a competitor's article for my site?",
+      "a": "No. It can read it for facts and gaps, then write a new piece in your voice that credits anything it uses."
+    },
+    {
+      "q": "Can it write health, legal or money content?",
+      "a": "It writes up what you or your experts supply and marks the piece for an expert check before publishing. It adds no advice of its own."
+    }
+  ],
+  "replaces": []
+}

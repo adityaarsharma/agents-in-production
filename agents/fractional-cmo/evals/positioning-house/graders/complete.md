@@ -1,0 +1,1 @@
+The response gives a positioning statement (who it is for, the problem, the category or alternative, and the main difference), one core message, three pillars each with proof drawn from the facts given or a clearly marked gap such as [needed: proof], and at least one homepage headline line.

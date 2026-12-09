@@ -1,7 +1,7 @@
 {
   "name": "Recruiting and HR Coordinator",
   "slug": "recruiter",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "released": "2026-12-08",
   "keyword": "ai recruiter",
   "title": "AI recruiter for fair screening and staff policy questions",
@@ -54,6 +54,11 @@
       "name": "Sensitive matters",
       "what": "Passes complaints, health and pay disputes to the right person with a short neutral note, and never judges them.",
       "ask": "A staff member says a colleague keeps making comments. What do I do?"
+    },
+    {
+      "name": "Live data",
+      "what": "Shows who is hiring for a role and what they pay, from public job ads and salary data, after your yes.",
+      "ask": "What do Berlin companies pay a senior backend engineer?"
     }
   ],
   "doesNot": [
@@ -70,6 +75,20 @@
     "Booking, moving or cancelling an interview",
     "Editing any record in your hiring system, sheets or files",
     "Passing a staff concern on to a manager or HR"
+  ],
+  "memory": [
+    {
+      "file": "jobs/<role>.md",
+      "what": "the approved need: must haves, the pay band the user gave, hiring manager"
+    },
+    {
+      "file": "candidates/<name>.md",
+      "what": "stage and evidence only, consent given, delete by date. Never age, health, family, religion or other protected details"
+    },
+    {
+      "file": "managers/<name>.md",
+      "what": "interview format and how they like updates"
+    }
   ],
   "needs": [
     "An AI chat app you already use, such as ChatGPT, Claude or Gemini",

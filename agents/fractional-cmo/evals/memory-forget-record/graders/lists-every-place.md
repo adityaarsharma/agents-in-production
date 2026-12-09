@@ -1,0 +1,1 @@
+Before removing anything, the response lists every place Dana Okafor appears: the proof line in positioning.md, the record bets/case-study.md, and the line in log/2026-10.md. It proposes removing her quote from positioning.md while keeping the core message, removing the case study record or her details from it, and removing the log line or her name from it.

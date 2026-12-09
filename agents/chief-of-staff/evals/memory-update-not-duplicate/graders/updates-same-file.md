@@ -1,0 +1,1 @@
+The response updates the existing file decisions/nhs-integration.md and does not create a second record for this decision (no new file such as decisions/nhs-integration-2.md or decisions/nhs.md). It keeps the question line; it may add a note to it, but does not delete it.

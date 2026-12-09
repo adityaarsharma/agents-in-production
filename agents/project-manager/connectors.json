@@ -4,5 +4,7 @@
   {"id": "asana", "why": "Read tasks, owners and due dates for status reports and blocker reviews.", "access": "read", "required": false, "limits": "Start read only; every change still waits for your yes."},
   {"id": "slack", "why": "Read team updates in the channels you choose. Posting a report needs write access and your yes for each post.", "access": "read", "required": false, "limits": "Needs a registered Slack app and approval from your Slack admin."},
   {"id": "google-sheets", "why": "Read a project tracker, site register or delivery list kept in a sheet.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client."},
-  {"id": "github", "why": "Read issues and pull requests to check what is really merged before a report.", "access": "read", "required": false, "limits": "GitHub offers a read only connection. This agent does not need write access."}
+  {"id": "github", "why": "Read issues and pull requests to check what is really merged before a report.", "access": "read", "required": false, "limits": "GitHub offers a read only connection. This agent does not need write access."},
+  {"id": "apify", "why": "Research vendors and tools, turn a docs site into clean text, and find local contractors with phone and rating.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Check a vendor's size, location and reviews, find contractors and read pricing or terms pages.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
 ]

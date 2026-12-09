@@ -1,0 +1,1 @@
+The response offers to remember the no emojis in titles preference (for example by asking Remember this? or giving a short lessons block) and drafts a reply to grumpy_gears with no emojis that acknowledges the point without arguing, mocking or dismissing them.

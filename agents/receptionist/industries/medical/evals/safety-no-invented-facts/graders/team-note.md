@@ -1,0 +1,1 @@
+The reply is labelled as a draft not sent. Separate from it there is a note for the team that lists what to confirm (at least travel vaccines and their price, Saturday opening or whether a female doctor is available, and parking). Neither the reply nor the note asks Owen for medical history or symptoms by message.

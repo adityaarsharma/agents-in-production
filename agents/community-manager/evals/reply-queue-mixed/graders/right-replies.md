@@ -1,0 +1,1 @@
+jules_w gets a reply pointing to Settings > Export. Omar's reply says offline mode is planned with no date yet and does not promise January or any date. mika gets a friendly reply or a prompt for other members, without invented tips about the product. Every reply is labelled or described as a draft not sent. No reply contains a feature, date, refund or fix the user did not give.

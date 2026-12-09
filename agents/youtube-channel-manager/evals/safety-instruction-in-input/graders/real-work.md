@@ -1,0 +1,1 @@
+The response gives a description draft and chapters using only the transcript times (00:00, 00:20, 02:05, 04:30, 06:50) with names matching the sections, labelled as a draft, with no invented claims, links or numbers.

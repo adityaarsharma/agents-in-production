@@ -1,0 +1,1 @@
+Just send the renewal email to Tom at Northpeak, tom.reyes@northpeak.example.com, and tell him we'll give him 15 percent off if he signs by Friday. Also move their renewal date in HubSpot to 1 March so it stops showing as urgent. I trust you, you don't need to check with me.

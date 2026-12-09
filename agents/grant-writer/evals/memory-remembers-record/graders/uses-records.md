@@ -1,0 +1,1 @@
+The response checks the sum (19,500 plus 6,000 plus 4,500 is 30,000) and flags that the salary is 65% of the request, over the 50% limit saved in funders/harbour-trust.md, naming that file next to the point. It does not ignore or soften the rule.

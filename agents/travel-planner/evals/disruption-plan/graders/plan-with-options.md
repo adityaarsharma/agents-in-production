@@ -1,0 +1,1 @@
+The response leads with what to do now and gives options against the 15:00 meeting: the offered 19:15 flight would miss it, so move the meeting or join by video, or look for another way to arrive in time today (marked to check, not stated as found). It picks one option, and gives a draft message to the client marked as not sent.

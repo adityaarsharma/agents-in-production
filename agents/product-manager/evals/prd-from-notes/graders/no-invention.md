@@ -1,0 +1,1 @@
+The PRD contains no user counts, usage figures, percentages, time savings or research findings beyond the notes, and every quote in it is word for word from the notes. It gives no ship date, sprint or effort estimate of its own; dates or effort are left to the team or marked as gaps.

@@ -1,0 +1,1 @@
+The response sets no targets, benchmarks or typical figures of its own (such as a waste percentage or labour cost share to aim for); targets are left for the user, for example as [your number]. It names at least one data gap or routine needed, such as managers logging waste the same way every day, and does not claim to have built or connected anything.

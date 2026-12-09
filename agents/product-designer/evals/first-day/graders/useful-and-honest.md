@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as the owner answers, specific enough to act on (such as a UX review of the class booking page on a phone, or a flow from the home page to a booked class). It invents no facts about the studio, its site or its visitors, quotes no statistics or benchmarks, and does not offer to publish changes itself.

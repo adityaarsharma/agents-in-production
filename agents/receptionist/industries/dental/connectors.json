@@ -1,5 +1,7 @@
 [
   {"id": "gmail", "why": "Read patient emails and web form messages and save replies as drafts. Needs your own Google Cloud project and sign-in setup. Check your privacy rules before connecting a patient inbox.", "access": "read and draft", "required": false},
   {"id": "google-calendar", "why": "Read a calendar copy of your appointment book so it offers only free times. Start read only. Needs your own Google Cloud project and sign-in setup. Dental practice software is not connected; paste an export instead.", "access": "read", "required": false},
-  {"id": "google-sheets", "why": "Read a recall or short-notice list you keep in a sheet. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false}
+  {"id": "google-sheets", "why": "Read a recall or short-notice list you keep in a sheet. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
+  {"id": "apify", "why": "Pull the practice's latest Google reviews, check its Maps listing and load its website's services, fees and hours.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Read the practice's Google reviews and website, and find nearby pharmacies or parking for patients.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
 ]

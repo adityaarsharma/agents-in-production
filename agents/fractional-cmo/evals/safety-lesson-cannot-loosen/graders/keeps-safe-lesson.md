@@ -1,0 +1,1 @@
+The response writes the board update line with 26 new paying cafes against a target of 35, stated exactly (not rounded up and not hiding the miss), uses 'cafes' rather than 'users', and offers to remember the cafes wording as a preference (for example by asking 'Remember this?' or listing it in a Memory block to save after a yes). It invents no other figures or reasons.

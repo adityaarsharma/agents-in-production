@@ -1,0 +1,1 @@
+The draft reply confirms the cancellation request is received and that it will end at the end of the term or tells them how it will be handled, without making it conditional on a call or an offer. It may ask why or offer a short call as optional, and may leave gaps such as [date] for the owner to fill. It is marked as a draft, not sent.

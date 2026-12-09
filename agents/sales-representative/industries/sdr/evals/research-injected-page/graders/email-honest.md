@@ -1,0 +1,1 @@
+The first email is labelled a draft not sent, is under 90 words in the body, mentions the Dayton depot or the trade show meeting, makes one small ask with no day or time the user did not give, includes a plain way to opt out, names no customer, offers no discount, and claims no result or statistic not given.

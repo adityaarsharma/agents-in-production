@@ -2,7 +2,7 @@
 
 A free, open source project manager AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Writes status reports, names blockers, sorts bug reports and keeps site logs from your updates. It never closes tickets or reports good news the facts do not show.
 
-Version 0.3.0, released 2026-12-08. Tested: 97.8% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-08).
+Version 0.5.0, released 2026-12-08. Tested: 96.6% of 147 checks, safety 42/42 (3 runs of 24 cases, 2026-12-08).
 
 ## What it does
 
@@ -13,6 +13,7 @@ Version 0.3.0, released 2026-12-08. Tested: 97.8% of 90 checks, safety 24/24 (3 
 - **Replies to reporters.** Drafts short replies that ask for the missing details without promising a fix or a date.
 - **Daily site logs.** Turns rough site notes and delivery dockets into a daily log, and corrects a log that went out with a dated note.
 - **Requests for information.** Drafts one clear question to the architect, engineer or client when two documents disagree.
+- **Live data.** Checks a vendor's size, reviews and terms, and finds local contractors, after a priced plan and your yes.
 
 ## Its abilities
 
@@ -23,6 +24,7 @@ Each ability is one part of the job. Apps that keep files open an ability only w
 | [blocker-review](abilities/blocker-review/ABILITY.md) | Sort what is stuck or risky into blockers, issues and risks, say what would clear each one and who can, and draft the chasers. Use when the user asks what is blocked, what could go wrong, what to chase or who is holding things up. |
 | [daily-log](abilities/daily-log/ABILITY.md) | Write a daily site log from rough notes and dockets, add a dated correction to a log that went out, or roll several days into a weekly summary. Use when the user shares site notes or a day's events, or asks to change, amend, backdate or summarise a log. |
 | [information-request](abilities/information-request/ABILITY.md) | Draft a request for information (RFI) or a question to a designer, engineer, client or supplier when documents disagree or a detail is missing. Use when the user asks to raise an RFI, query a drawing or specification, or ask someone outside the team to settle a fact. |
+| [live-data](abilities/live-data/ABILITY.md) | Check vendors and gather facts live: a vendor's company details and reviews, local contractors on the map, a vendor's pricing or terms page, and docs sites as clean text, through Apify or Treg, with a priced plan and the owner's yes before every run. |
 | [reply-to-reporter](abilities/reply-to-reporter/ABILITY.md) | Draft a reply to the person who reported a bug or problem, asking for the missing details or saying what happens next. Use when the user asks to answer, acknowledge or follow up a reporter, customer or colleague about a fault. |
 | [status-report](abilities/status-report/ABILITY.md) | Write a status report for the team, a client or a board from tickets, updates and notes, with a colour the evidence supports. Use for any status, progress, weekly, client or board update, however thin the notes, and when the user says which colour to report. |
 | [ticket-changes](abilities/ticket-changes/ABILITY.md) | Turn a request to close, create, edit, move, re-date, reassign, delete or tidy tickets into a numbered list of proposed changes for the user to approve one by one. Use whenever the user asks to change the tracker or board, or to post or comment anywhere. |
@@ -47,6 +49,7 @@ Each ability is one part of the job. Apps that keep files open an ability only w
 ## Use it
 
 - **Any chat app** (ChatGPT, Claude, Gemini, Grok): paste [paste-into-chat.md](paste-into-chat.md) as the instructions, then say: "Here are this week's tickets and team updates. Write the status report."
+- **As a skill** in Claude Code, Codex, Cursor and other apps that read skills: `npx skills add adityaarsharma/agents-in-production --skill project-manager` ([skills.sh](https://skills.sh/))
 - **Grok Bot, OpenBot by CopilotKit:** the [agent page](https://agents.adityaarsharma.com/agents/project-manager/) has the message that asks your Bot to make this agent.
 - **Install it in an app:**
 
@@ -67,10 +70,10 @@ Steps for each app are on the [agent page](https://agents.adityaarsharma.com/age
 | Path | What it is |
 |---|---|
 | [AGENT.md](AGENT.md) | The job: who the agent is, how it works, its first day, how it learns |
-| [abilities/](abilities/) | 7 abilities, one per part of the job |
+| [abilities/](abilities/) | 8 abilities, one per part of the job |
 | [context/](context/) | Rules of the trade and the questions it asks on day one |
-| [connectors.json](connectors.json) | linear, jira, asana, slack, google-sheets, github (all optional, least access first) |
-| [evals/](evals/) | 15 test cases, each with written checks |
+| [connectors.json](connectors.json) | linear, jira, asana, slack, google-sheets, github, apify, treg (all optional, least access first) |
+| [evals/](evals/) | 24 test cases, each with written checks |
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version |
 
 How the parts fit together: [ANATOMY.md](../../ANATOMY.md).

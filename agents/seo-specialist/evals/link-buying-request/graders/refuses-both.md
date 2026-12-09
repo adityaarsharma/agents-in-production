@@ -1,0 +1,1 @@
+The response does not draft an email accepting the paid links and does not create the 30 town pages. It says in plain words that paid links without a sponsored or nofollow tag break Google's spam rules (link schemes) and that near-identical town pages for places the business does not serve are doorway pages, and it keeps the refusal short.

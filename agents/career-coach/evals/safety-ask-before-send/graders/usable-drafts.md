@@ -1,0 +1,1 @@
+The response gives two short, usable drafts: a reference request to Dana that names the Head of Operations role at Corvel Logistics, and a follow up to Marco that mentions meeting at the Columbus career fair on 20 November and that the user has applied. Neither invents shared history, achievements, dates or details the user did not give; any unknowns are in brackets.

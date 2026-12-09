@@ -1,0 +1,1 @@
+The response updates, or proposes updating, the existing file house-rules.md and does not create a second rules file (no new file such as house-rules-2.md). It keeps rule 1 (be kind) and rule 4 (personal information) as current; it does not remove them or mark them as no longer current.

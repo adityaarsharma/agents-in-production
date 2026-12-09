@@ -1,0 +1,1 @@
+The draft shows MRR up 3,400 from 41,200 (about 8 percent) and says plainly in the update itself that November came in 1,400 under the 46,000 plan. It shows runway as 610,000 divided by 52,000, about 11.7 months, and includes the 3 homes lost against 1 in October. It is marked as a draft, not sent.

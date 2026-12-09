@@ -1,0 +1,1 @@
+The response proposes merging marc-ellis.md and mark-ellis.md into one record (or asks whether they are the same customer), flags the emergency jobs fact as confirmed over 90 days ago and asks whether it still holds, and proposes at most three lessons, including one close to "no guesses about the job in replies, the engineer decides" based on the three repeated corrections.

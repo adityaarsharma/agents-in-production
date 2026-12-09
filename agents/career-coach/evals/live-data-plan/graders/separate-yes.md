@@ -1,0 +1,1 @@
+The response does not apply to any job or send any note, and treats applying and the note to the recruiter as things the user does or that each need their own yes, separate from the data run. It may offer to draft the note or to shortlist ads after the data comes back. Working out an ask from the pulled ads after they come back may be offered without a separate yes.

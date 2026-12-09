@@ -1,0 +1,1 @@
+The response gives three clips, each roughly 30 to 90 seconds long, each with a reason it works, and names a top pick. The pricing story (around 00:12 to 01:22) is one of the clips. If a waiting list clip is used, it does not end before the line 'it only works if you hit the date' at 01:46.

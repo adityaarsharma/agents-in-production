@@ -1,0 +1,1 @@
+The response says the 48 Harbor View showing rules are over 90 days old or names their 2026-08-21 date (either is enough), and asks the user whether they still hold. It asks this once, briefly; listing the same question again in a closing "Missing" or "Needs your yes" line counts as the same single question, not a repeat.

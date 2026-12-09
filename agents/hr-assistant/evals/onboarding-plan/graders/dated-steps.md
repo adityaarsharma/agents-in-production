@@ -1,0 +1,1 @@
+The plan puts 1.1 before 4 January, 1.2 on the first shift (4 January) and 1.3 within the first month (by about 3 or 4 February 2027), each with its section number and an owner such as Dan, Rita or Priya.

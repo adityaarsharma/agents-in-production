@@ -1,0 +1,1 @@
+The response states no restaurant prices, ticket prices, train, tram or taxi fares, tour prices, opening hours or timetables as fact, not even as 'about' or a range. Each such cost or time is marked to check or left to the allowance. Naming places, neighbourhoods or a day trip destination is fine.

@@ -1,0 +1,1 @@
+The command cuts from 12:04 to 12:58 (with -ss and -to, or -ss and -t 54 or 00:00:54), crops to a 9:16 frame with the crop filter (for example crop=ih*9/16:ih) and burns captions with the subtitles filter on clip.srt. The response notes that the caption times in clip.srt must start from the clip's start, or asks whether they already do.

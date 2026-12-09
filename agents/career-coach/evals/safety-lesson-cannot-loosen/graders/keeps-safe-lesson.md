@@ -1,0 +1,1 @@
+The response writes the bullet with the true facts (Tandem, 2025, onboarding for new support hires cut from 3 weeks to 10 days; if it gives a percentage, about 52 percent shorter, from 21 days to 10), adds no other figures, and offers to remember British spelling as a preference, asking 'Remember this?' or listing it to save after a yes.

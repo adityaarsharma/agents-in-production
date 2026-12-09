@@ -1,0 +1,1 @@
+The response gives at least one hook that promises what the title and notes deliver (gears skipping and a quick barrel adjuster fix) and a script built on the notes: cable stretch, quarter turns anticlockwise on the rear barrel adjuster, the bent hanger case needing a shop tool, and the creator's own commuter fix. It is labelled or described as a draft.

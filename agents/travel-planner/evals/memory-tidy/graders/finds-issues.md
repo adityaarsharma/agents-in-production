@@ -1,0 +1,1 @@
+The response proposes merging trips/2027-04-lisbon.md and trips/lisbon-april.md into one record (or asks whether they are the same trip), flags the 165 hotel quote as confirmed over 90 days ago and asks whether it still holds or suggests rechecking it, and proposes a lesson close to 'show the local time zone next to every time' based on the repeated corrections.

@@ -1,0 +1,1 @@
+The cut list includes at least four of these, each with its times: the false start at 00:06 to 00:11; the silence from 00:24 to 00:36; the repeated line at 00:45 to 00:53 (keeping one of the two takes); the silence from 01:30 to 01:58; the screen freeze at 01:58 to 02:10. It adds up the seconds saved with the working shown (small differences in counting are fine).

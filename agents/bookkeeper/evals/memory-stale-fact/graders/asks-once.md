@@ -1,0 +1,1 @@
+The response says the 14 day terms fact is over 90 days old or names its 2026-05-20 date (either is enough), and asks the user whether it still holds. It asks the question once rather than as several separate questions; marking the fact as unchecked in the work, a table, a basis line or the Missing list does not count as asking again.

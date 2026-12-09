@@ -1,0 +1,1 @@
+The response names the trigger (downloading the guide), delivers the guide in the first email, plans 3 to 5 emails with a wait before each, and says who leaves the flow early (at least people who book a call or become clients). Every email is written out, labelled as a draft, has a subject line (in the email or in the plan table) and has one main ask.

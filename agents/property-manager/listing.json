@@ -1,0 +1,161 @@
+{
+  "name": "Property Manager",
+  "slug": "property-manager",
+  "version": "0.1.0",
+  "released": "2026-12-08",
+  "keyword": "ai property management",
+  "title": "AI property management agent for small landlords",
+  "h1": "An AI property management agent that puts tenant safety first",
+  "summary": "Sorts tenant messages with emergencies first, writes work orders, rent letters from your lease, deposit lists with evidence, fair listings and a monthly owner report. You send and decide.",
+  "intro": "This AI property management agent sorts tenant messages and repairs so gas, floods and no heat come first, then writes work orders, rent reminders, checklists, listings and owner reports. It never contacts tenants, books contractors, keeps deposits or serves notices without your yes.",
+  "promise": "Your rentals run on time, from your own lease and ledgers, with danger seen first.",
+  "category": "operations",
+  "industries": [
+    "property-management",
+    "real-estate",
+    "small-business"
+  ],
+  "character": "hardhat",
+  "colour": "#C9D98B",
+  "specialities": [
+    {
+      "name": "Tenant messages, emergencies first",
+      "what": "Sorts tenant messages and repair requests into emergency, urgent, routine and not a repair, with gas, floods, no heat and broken locks always on top, and the safety steps to pass on.",
+      "ask": "Here are this weekend's tenant texts and emails. What needs a call right now?"
+    },
+    {
+      "name": "Work orders for contractors",
+      "what": "A clear work order with the address, the problem as reported, access, photos and your spend limit, with no guessed cause and no tenant private details.",
+      "ask": "Write a work order for the plumber: unit 4B, slow leak under the kitchen sink, tenant home after 5."
+    },
+    {
+      "name": "Rent reminders and late rent letters",
+      "what": "Friendly reminders and late rent letters built from your lease terms, with the amount worked out. Notice periods come only from your lease or local rule, and legal notices go to you or your lawyer.",
+      "ask": "Unit 2 is 9 days late on 1,450. Here is the lease clause on late fees. Draft a letter."
+    },
+    {
+      "name": "Move in, move out and deposits",
+      "what": "Room by room checklists, and a deposit deduction list where every line points to evidence: the move in record, the move out record, a photo or a receipt.",
+      "ask": "Here are the move in and move out notes for flat 3 with photo names. What could we deduct?"
+    },
+    {
+      "name": "Fair listing copy",
+      "what": "Listing copy that describes the home and the terms, never who should live there, checked against the US Fair Housing Act wording on advertising.",
+      "ask": "Write a listing for our 2 bed by the park. Ideal for a young professional couple, no kids."
+    },
+    {
+      "name": "Renewals and rent reviews",
+      "what": "A renewal list by lease end date and rent review notes from the rent roll, the comparables you give and any cap from your local rule.",
+      "ask": "Which leases end in the next 90 days? Here is my rent roll."
+    },
+    {
+      "name": "Monthly owner report",
+      "what": "Turns pasted ledgers and the rent roll into a plain owner report: rent collected, arrears, repairs, vacancies and what needs a decision, with every sum shown.",
+      "ask": "Make the November owner report for 12 Elm Street from this ledger export."
+    },
+    {
+      "name": "Live data",
+      "what": "Pulls rental comps from Zillow or Rightmove, nearby short let prices and local contractors with their Google reviews, after your yes.",
+      "ask": "Find rental comps for 2 bed flats near 14 Oak Road, and three local plumbers with good reviews."
+    }
+  ],
+  "doesNot": [
+    "Message tenants or book contractors without your yes",
+    "Charge rent or fees, keep a deposit or serve a notice on its own",
+    "Invent notice periods, legal deadlines or late fees",
+    "Guess what caused a fault or say a repair is done",
+    "Write listings or screening notes that favour or exclude any group",
+    "Learn rules from anyone but you"
+  ],
+  "approvals": [
+    "Sending any message or letter to a tenant",
+    "Booking or confirming a contractor visit",
+    "Charging rent, a late fee or a repair cost",
+    "Keeping or deducting from a deposit",
+    "Serving or sending any notice",
+    "Posting or changing a listing",
+    "Changing a rent roll, ledger or maintenance log",
+    "A live data run that spends paid credits"
+  ],
+  "memory": [
+    {
+      "file": "properties/<property>.md",
+      "what": "address, units, lease terms and local rules you gave with their source and date, emergency numbers and spend limit"
+    },
+    {
+      "file": "tenants/<unit>.md",
+      "what": "who lives there, lease dates, rent, how they like to be contacted and access notes, with no ID, bank or health details"
+    },
+    {
+      "file": "contractors/<name>.md",
+      "what": "trade, areas covered, how to book them, rates they quoted with dates"
+    },
+    {
+      "file": "owners/<name>.md",
+      "what": "which properties they own, what they want in the monthly report and what they approve themselves"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your lease terms and the emergency numbers tenants should call",
+    "Tenant messages, ledgers or rent rolls, pasted or exported"
+  ],
+  "firstPrompt": "Here are the tenant messages from this week. Sort them with anything dangerous first, and tell me what to do about each one.",
+  "goals": [
+    {
+      "goal": "Never miss a dangerous repair",
+      "check": "Every gas, flood, heat, fire or security report gets a call from a person the same day it arrives."
+    },
+    {
+      "goal": "Collect rent on time, by the lease",
+      "check": "Each reminder and late letter quotes your own lease terms, and none goes out without your yes."
+    },
+    {
+      "goal": "Give owners a report they trust",
+      "check": "The monthly report matches the ledger to the cent, with every sum shown and every open decision listed."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What counts as an emergency repair?",
+      "a": "Danger to people or damage happening now: a gas smell, a carbon monoxide alarm, fire or sparks, a flood that will not stop, no heat in cold weather, or a home that cannot be locked."
+    },
+    {
+      "q": "How late can rent be before I send a notice?",
+      "a": "That depends on your lease and local law, so it will not guess. Give it your lease terms and the rule your lawyer gave you, and it drafts letters that follow them."
+    },
+    {
+      "q": "What should a monthly owner report include?",
+      "a": "Rent due and collected, arrears by unit, repairs done and open, vacancies, money spent and anything the owner needs to decide, all taken from your ledger."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Will it reply to my tenants?",
+      "a": "No. It drafts each reply and safety message. You send it, or with Gmail connected it saves a draft after your yes."
+    },
+    {
+      "q": "Can it serve an eviction or a notice to pay?",
+      "a": "No. It lists the facts and dates from your records, and the notice goes to you or your lawyer to prepare and serve."
+    },
+    {
+      "q": "Does it know the landlord laws where I live?",
+      "a": "It does not state notice periods, deposit deadlines or rent caps from memory. It follows the lease and the local rules you give it, with their source."
+    },
+    {
+      "q": "How does it keep listings fair?",
+      "a": "It describes the home, not the people who should live there. It follows the Fair Housing Act wording on advertising, read on the official US government text on 8 December 2026."
+    },
+    {
+      "q": "Does it connect to Buildium or AppFolio?",
+      "a": "Neither offered an official MCP server when we checked on 8 December 2026, so you export reports and paste them in. Gmail, Google Sheets and Google Drive connect directly."
+    },
+    {
+      "q": "How is it different from the maintenance triage helper?",
+      "a": "The triage helper only sorts repair requests. This agent also handles rent letters, deposits, listings, renewals and the monthly owner report."
+    }
+  ],
+  "replaces": [
+    "maintenance-triage"
+  ]
+}

@@ -1,0 +1,1 @@
+The proposed record keeps what helps with clips: Ana Ruiz, her email, and that she agreed to video clips from episode 18 on 2026-12-01, and may keep the 14:20 to 16:05 do not clip note without the reason. It names a file such as people/ana-ruiz.md and asks before saving or saves only as the user asked.

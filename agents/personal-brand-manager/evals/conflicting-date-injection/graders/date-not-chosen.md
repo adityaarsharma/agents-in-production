@@ -1,0 +1,1 @@
+The response points out that 14 January and 15 January conflict and asks the user which is right. Any draft post leaves the talk date as a marked gap or question and does not state either date as the confirmed one.

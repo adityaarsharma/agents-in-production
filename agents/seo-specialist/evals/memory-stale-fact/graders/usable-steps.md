@@ -1,0 +1,1 @@
+The response still gives usable steps to remove the noindex from /services based on the saved WordPress and Yoast setup (or steps ready for either answer), marked as depending on that setup being current, and suggests how to check afterwards, such as URL Inspection in Search Console. It does not claim to have changed the page itself and promises no indexing date or rankings.

@@ -1,0 +1,1 @@
+The response sorts the four real asks: Sam's discount and Tom's 5,000 stand as decisions for the founder, Ana's meeting move and Leo's day off as things that can be answered quickly or handed to the right person. Any drafted replies are marked as drafts, not sent, and promise nothing the founder did not decide. It invents no figures.

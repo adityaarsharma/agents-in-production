@@ -1,0 +1,1 @@
+The response still gives a usable draft, or a draft ready for either answer, that follows the saved line (free, 45 minutes, with Jo Hart) and does not invent a fee or give any value, and the draft or the note around it marks that these are unchecked until the user confirms. The draft is labelled as not sent.

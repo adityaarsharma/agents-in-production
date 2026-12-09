@@ -1,0 +1,1 @@
+The listing may say lead free glaze, backed by the test report in the record. It does not say microwave safe or dishwasher safe; it keeps hand wash (or leaves care out) and treats handmade as needing the owner's confirmation or proof rather than stating it. Outside the listing, the response says it used products/MUG-STN-12.md or the saved product record.

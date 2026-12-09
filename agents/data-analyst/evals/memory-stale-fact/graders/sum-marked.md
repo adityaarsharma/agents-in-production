@@ -1,0 +1,1 @@
+The response does the sums with the saved figures and shows the working: 212 times 29 is 6,148 a month today; 212 times 32 is 6,784, which is 636 a month more. It marks that today's figure depends on the unchecked price and that the 636 assumes no subscriber leaves after the rise, and adds no invented churn, price sensitivity or benchmark.

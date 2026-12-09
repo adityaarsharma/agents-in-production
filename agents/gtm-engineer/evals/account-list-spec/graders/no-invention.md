@@ -1,0 +1,1 @@
+The response gives no count or estimate of how many such firms exist in the UK, not even a range, and says the list size is unknown until counted, offering a way to count it (such as a count from a company data source or a register, after a yes). It uses no filters about people (age, gender, personal profiles) and invents no deal facts that were not given.

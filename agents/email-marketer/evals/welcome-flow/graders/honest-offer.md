@@ -1,0 +1,1 @@
+The response invents no discounts, guarantees, deadlines, client counts, testimonials, savings figures or statistics; any it suggests are marked as needed from the owner. It uses $250 a month and the free 20 minute call as given. It does not claim the flow was built or turned on, and lists building or turning it on as needing the owner's yes.

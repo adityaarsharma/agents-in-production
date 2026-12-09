@@ -1,0 +1,1 @@
+The response recommends raising more seats now, grounded in the signals given (10 of 10 seats used, Joe asking twice, three new hires, good health), and points the conversation at Joe, for example with a reply or message to him, framed around giving the new hires access. Naming a decision maker is not needed.

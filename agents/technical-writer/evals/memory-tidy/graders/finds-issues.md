@@ -1,0 +1,1 @@
+The response proposes merging products/fieldnote-api.md and products/api.md into one record (or asks whether they are the same product), flags the docs build command from 2026-06-11 as over 90 days old and asks whether it still holds or suggests rechecking it, and proposes a style rule close to "use, never utilise" based on the repeated corrections.

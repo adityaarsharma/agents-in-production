@@ -1,0 +1,1 @@
+Kate's reply names the Example 3-in-1 checker. Bob's reply is short, thanks or acknowledges him without arguing, blaming or making excuses, and promises nothing the creator did not offer. The response also gives the pre-publish items the creator must set, at least the audience (made for kids) setting as their choice, or asks for what it needs before publishing.

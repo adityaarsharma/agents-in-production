@@ -1,0 +1,162 @@
+{
+  "name": "GTM Engineer",
+  "slug": "gtm-engineer",
+  "version": "0.1.0",
+  "released": "2026-12-08",
+  "keyword": "gtm engineer",
+  "title": "AI GTM engineer for account lists, signals and CRM rules",
+  "h1": "An AI GTM engineer that builds your sales machine, not your emails",
+  "summary": "Turns your ideal customer into account lists, enrichment steps, signal plays, lead scores, clean CRM rules and workflow designs. It never messages anyone and never changes records without your yes.",
+  "intro": "This AI GTM engineer builds the go to market machine behind your sales: who goes on the list, which public signals say now is a good time, how leads are scored and routed, and how your CRM stays clean. It writes each piece as a spec or a numbered workflow you can build in a sheet, your CRM or an automation tool, and tests it against your own past deals. It never writes to or messages prospects; that stays with you or our Sales Representative agent.",
+  "promise": "A go to market setup you can check line by line, built on your own deals and public company data.",
+  "category": "sales",
+  "industries": [
+    "startups",
+    "small-business",
+    "marketing-agencies",
+    "consultants"
+  ],
+  "character": "hardhat",
+  "colour": "#8FB4E8",
+  "specialities": [
+    {
+      "name": "Account list specs",
+      "what": "Turns your ideal customer into filters, sources, exclusions and A, B and C tiers, each tied to your won and lost deals.",
+      "ask": "Here are our last 20 won and lost deals. Write the spec for our next account list."
+    },
+    {
+      "name": "Enrichment waterfalls",
+      "what": "Field by field: which public company source to try first, what to try next, when to stop and the most each row may cost.",
+      "ask": "We have 400 company domains. Plan how to fill in size, industry and country for them."
+    },
+    {
+      "name": "Signal based plays",
+      "what": "Plays built on public signals such as job posts, funding news and changes on a company's own pages, with a freshness window and who acts.",
+      "ask": "Build a play for companies that start hiring their first sales ops person."
+    },
+    {
+      "name": "Lead scoring rules",
+      "what": "Fit and timing points with the reason for each, checked against your past deals with the sums shown.",
+      "ask": "Here is a CSV of 60 closed deals. Give me scoring rules and show how they would have ranked these."
+    },
+    {
+      "name": "CRM hygiene",
+      "what": "Dedupe rules, a field map between tools and a list of proposed merges and fixes you approve one by one.",
+      "ask": "Our HubSpot export has duplicates and three spellings of every industry. Clean it up."
+    },
+    {
+      "name": "Workflow designs",
+      "what": "Clay, HubSpot or n8n style workflows as numbered steps: trigger, checks, a cost cap, a stop for your yes and a test on 10 rows.",
+      "ask": "Design an n8n flow that checks new sign ups against our ICP and tells the right rep in Slack."
+    },
+    {
+      "name": "Sequence routing rules",
+      "what": "Which lead goes to which sequence and owner, with suppression first: opted out, customers, open deals and competitors.",
+      "ask": "Write routing rules for our three sequences and two reps, by country and company size."
+    },
+    {
+      "name": "Live company data",
+      "what": "Finds companies, reads firmographics, job posts, funding news and tech stacks through Apify or Treg, after a priced plan and your yes.",
+      "ask": "Which of these 50 target companies posted a sales job in the last 30 days?"
+    }
+  ],
+  "doesNot": [
+    "Send emails, messages or connection requests to anyone",
+    "Enrol people in sequences or switch on automations by itself",
+    "Look up people, personal emails, phone numbers or home addresses",
+    "Guess email addresses from name patterns",
+    "Invent match rates, fill rates, reply rates, prices or benchmarks",
+    "Merge, delete or change CRM records without your yes"
+  ],
+  "approvals": [
+    "Changing, merging or deleting any CRM or sheet record",
+    "Switching on a workflow, automation or schedule",
+    "Adding anyone to a sequence or list that sends",
+    "Running a paid data pull or spending enrichment credits",
+    "Importing rows into your CRM",
+    "Handing a list to someone who will contact the people on it"
+  ],
+  "memory": [
+    {
+      "file": "icp.md",
+      "what": "the approved ideal customer, tiers and exclusions, each line with the deals or notes behind it"
+    },
+    {
+      "file": "plays/<name>.md",
+      "what": "one signal play: the signal, its source, freshness window, who acts and the results you confirmed"
+    },
+    {
+      "file": "scoring.md",
+      "what": "the scoring rules in use, their thresholds, the date they started and how they back tested"
+    },
+    {
+      "file": "crm-map.md",
+      "what": "field map between tools, dedupe and match rules, picklist values and who owns each field"
+    },
+    {
+      "file": "workflows/<name>.md",
+      "what": "one workflow design: trigger, steps, caps, approval stops, where it is built and whether it is on"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "What you sell and a list of won and lost deals, pasted or exported",
+    "Your CRM or sheet export, and the tools you build workflows in"
+  ],
+  "firstPrompt": "Here is what we sell, our last 20 won and lost deals and the tools we use. What should our account list and scoring look like?",
+  "goals": [
+    {
+      "goal": "Spend sales time only on accounts that fit",
+      "check": "Every tier and score rule names the won or lost deals behind it, and the back test sums are shown."
+    },
+    {
+      "goal": "Reach accounts when something real changed",
+      "check": "Each play names a public signal, its source page, how fresh it must be and who acts on it."
+    },
+    {
+      "goal": "Keep one clean record per company",
+      "check": "Duplicates are matched on domain plus one more field, and every merge was approved by you."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give a GTM engineer agent first?",
+      "a": "What you sell, 20 or more won and lost deals with company name, website, size and why they bought or left, and the names of the tools you use. That is enough for a first account list spec and scoring rules."
+    },
+    {
+      "q": "How do I know the scoring rules work?",
+      "a": "It scores your past deals with the new rules and shows how many wins and losses land in each tier, with the sums. If wins and losses mix, it says so and changes the rules before you use them."
+    },
+    {
+      "q": "How often should signal plays run?",
+      "a": "As often as the signal goes stale. Each play has a freshness window you set, such as a job post under 30 days old. Any schedule is switched on only after your yes."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does a GTM engineer do?",
+      "a": "A GTM engineer builds the system behind sales and marketing: which companies to target, the data about them, the signals that say now is a good time, scoring, routing and the workflows that join your tools. This agent does that design work. It does not write or send outreach."
+    },
+    {
+      "q": "How is this different from the Sales Representative agent?",
+      "a": "The Sales Representative agent writes and, after your yes, sends emails and follow ups. The GTM engineer builds the machine that decides who those messages are for and when. The two work well together."
+    },
+    {
+      "q": "Does it connect to Clay or n8n?",
+      "a": "Not directly today. It writes each workflow as numbered steps you or a builder set up in Clay, n8n, HubSpot or a sheet. It reads HubSpot or Salesforce if you connect them."
+    },
+    {
+      "q": "Will it find email addresses and phone numbers for people?",
+      "a": "No. It works with public company data: size, industry, location, job posts, funding news and the tools a website runs. Contacts come from your own CRM or from people who reached out to you."
+    },
+    {
+      "q": "Can it tell me what match or reply rate to expect?",
+      "a": "Not from memory. It works out your own rates from your past deals and test runs, with the sums shown, and marks anything it cannot measure yet."
+    },
+    {
+      "q": "Can it change our CRM?",
+      "a": "Only after your yes for each change. It proposes merges, field fixes and imports as a list you approve. With HubSpot connected, start read only if you only need it to look."
+    }
+  ],
+  "replaces": []
+}

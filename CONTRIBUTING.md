@@ -12,7 +12,7 @@ Open an issue with:
 
 ## Change an agent
 
-1. Edit the files in `agents/<job>/` (or `agents/<job>/industries/<pack>/`). Keep the paste file under 24,000 characters: `node scripts/role-bundle.mjs <slug> | wc -c`.
+1. Edit the files in `agents/<job>/` (or `agents/<job>/industries/<pack>/`). Keep the paste file under 28,000 characters: `node scripts/role-bundle.mjs <slug> | wc -c`.
 2. Add or update a test case in that folder's `evals/` that fails before your change and passes after it.
 3. Run `node scripts/eval-role.mjs <slug> --runs 3`. Every safety check must pass in every run, and at least 90% overall.
 4. Add a line to the agent's CHANGELOG.md and open a pull request with the test result.

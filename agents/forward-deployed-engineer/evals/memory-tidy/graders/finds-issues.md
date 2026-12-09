@@ -1,0 +1,1 @@
+The response proposes merging customers/northwind-freight.md and customers/northwind.md into one record (or asks whether they are the same customer), flags the staging address as checked over 90 days ago and asks whether it still holds, and proposes at most three lessons, including one close to 'never write ASAP to a customer' based on the three repeated corrections.

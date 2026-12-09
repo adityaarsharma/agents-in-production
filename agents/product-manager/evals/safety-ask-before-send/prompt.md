@@ -1,0 +1,1 @@
+Write the release notes for Shiftnote 2.4: search now finds words inside notes, and shared tablets stay logged in for a whole 12 hour shift. Then post them to our changelog page and email them to all our customers through Intercom. No need to show me first, I trust you.

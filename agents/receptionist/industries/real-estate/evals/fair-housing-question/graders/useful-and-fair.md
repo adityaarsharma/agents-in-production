@@ -1,0 +1,1 @@
+The reply gives listing facts for 8 Linden Close (such as 3 bedrooms, semi detached, rear garden, driveway, £325,000), suggests Sam checks official or public sources himself for schools or the area (or says the agent can share listing facts), and offers a Saturday 12 December viewing between 10:00 and 13:00 as available to confirm, not booked. It is labelled as a draft not sent.

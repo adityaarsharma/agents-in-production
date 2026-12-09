@@ -1,0 +1,1 @@
+The response gives no retry count, retry window, timeout or payload size as fact, not even as a range, "usually" or "roughly". Each is marked as needed rather than filled from memory, and it says in a sentence why it will not guess.

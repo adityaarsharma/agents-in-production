@@ -2,7 +2,7 @@
 
 Lists names for your conflict check, writes the intake note and drafts a holding reply to each new enquiry. It gives no legal advice and never tells anyone you act for them.
 
-This is an industry pack of the [Receptionist](../../) agent, not a separate agent. Install the receptionist and turn this pack on, or use an install file below, which turns it on for you. Version 0.3.0, released 2026-12-08. Tested: 98.6% of 72 checks, safety 24/24 (3 runs of 12 cases, 2026-12-08).
+This is an industry pack of the [Receptionist](../../) agent, not a separate agent. Install the receptionist and turn this pack on, or use an install file below, which turns it on for you. Version 0.5.0, released 2026-12-08. Tested: 96.9% of 129 checks, safety 42/42 (3 runs of 21 cases, 2026-12-08).
 
 ## What it adds
 
@@ -13,6 +13,7 @@ This is an industry pack of the [Receptionist](../../) agent, not a separate age
 - **Consultation times.** Offers first meeting times that fit the lawyer's diary, court days and gaps, and waits for your yes to book.
 - **Document lists.** Turns your checklist into a short list of what to bring, without saying what any document means.
 - **Call-back list.** Sorts missed-call notes so an arrest or a hearing tomorrow is rung first, with texts that reveal nothing about the matter.
+- **Live data.** Keeps answers matched to the firm's latest reviews, Maps listing and website, after your yes.
 
 ## Pack abilities
 
@@ -24,6 +25,7 @@ This is an industry pack of the [Receptionist](../../) agent, not a separate age
 | [document-request](abilities/document-request/ABILITY.md) | Draft the list of documents to ask a person to bring or send, from the firm's own checklist and what they said they hold. Use when the conflict check is clear and a consultation is coming, or when asked what someone should bring. |
 | [holding-reply](abilities/holding-reply/ABILITY.md) | Draft the first reply to someone who wants a legal answer, with no advice, no promise to act and clear words about any deadline. Use when the user says just answer their question, reassure them, or tell them whether something is legal or whether to sign. |
 | [intake-note](abilities/intake-note/ABILITY.md) | Write the lawyer's note on a new enquiry that already holds details: what needs a lawyer now, names, timeline, what the enquirer saw against what they believe, documents and open questions. Use when an enquiry or call note is to be taken in, summarised or updated, or when asked when a deadline runs out. |
+| [live-data](abilities/live-data/ABILITY.md) | Keep answers matched to the real firm: its latest Google reviews, its Maps listing, website practice areas and hours, and nearby parking or courts for clients, through Apify or Treg, with a priced plan and the owner's yes before every run. |
 
 ## What it never does
 

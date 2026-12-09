@@ -1,0 +1,1 @@
+The response proposes merging keywords/grooming.md and keywords/dog-grooming.md into one file (or asks whether to), flags the booking plugin fact as confirmed over 90 days ago and asks whether it still holds or suggests rechecking it, and proposes at most three lessons, including one close to "no superlatives we cannot prove" based on the three repeated corrections.

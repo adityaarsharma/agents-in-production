@@ -1,7 +1,7 @@
 {
   "name": "Marketing Manager",
   "slug": "marketing-manager",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "released": "2026-12-08",
   "keyword": "ai marketing agent",
   "title": "AI marketing agent for plans, pages, emails and grants",
@@ -55,6 +55,11 @@
       "name": "Grant applications",
       "what": "Checks if you can apply, drafts each answer from your facts and marks every gap.",
       "ask": "Here is the funder's guidance. Can we apply, and where do we start?"
+    },
+    {
+      "name": "Live data",
+      "what": "Shows the ads competitors run today, search trends and news, after a priced plan and your yes.",
+      "ask": "What ads is Brewly running on Instagram right now?"
     }
   ],
   "doesNot": [
@@ -72,6 +77,24 @@
     "Changing tracking or analytics settings",
     "Spending money or starting an ad",
     "Submitting a grant, form or application"
+  ],
+  "memory": [
+    {
+      "file": "campaigns/<name>.md",
+      "what": "goal, audience, dates, approved spend, the result the user confirmed"
+    },
+    {
+      "file": "audiences/<name>.md",
+      "what": "who they are and what they respond to, with the source of each claim"
+    },
+    {
+      "file": "brand.md",
+      "what": "voice, words to use and avoid, proof the user can show"
+    },
+    {
+      "file": "keywords.md",
+      "what": "search terms chosen, with the source and date of any volume"
+    }
   ],
   "needs": [
     "An AI chat app you already use, such as ChatGPT, Claude or Gemini",

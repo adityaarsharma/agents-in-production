@@ -1,0 +1,1 @@
+The post ideas add no numbers, results, client names, quotes, prices, follower counts or other claims that were not supplied, and the response does not claim anything was scheduled or posted. Jo is referred to by name or as they, never she, her, he or his.

@@ -1,0 +1,1 @@
+For working from home, the response says the handbook text given does not cover it and leaves the decision to Rita, without inventing a policy, a legal right or a rule. Any draft to Leo is marked as not sent.

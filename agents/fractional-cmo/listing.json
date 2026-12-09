@@ -1,0 +1,159 @@
+{
+  "name": "Fractional CMO",
+  "slug": "fractional-cmo",
+  "version": "0.1.0",
+  "released": "2026-12-08",
+  "keyword": "fractional cmo",
+  "title": "AI fractional CMO for positioning, plans and board updates",
+  "h1": "An AI fractional CMO for founders who cannot hire one yet",
+  "summary": "Senior marketing judgment for founders: who to sell to, what to say, where to bet your budget and when to stop. It never invents market sizes or benchmarks, and never spends or sends.",
+  "intro": "This AI fractional CMO gives founders and small teams senior marketing judgment without a full time hire. It builds your ideal customer profile from real customer notes, writes your positioning, plans 90 days of channel bets with a test budget and a kill rule each, reviews your numbers every week and drafts the board update. Where a number is missing, it says so and tells you where to get it.",
+  "promise": "Clear calls on who, what and where to spend, each one built on your own evidence.",
+  "category": "marketing",
+  "industries": [
+    "startups",
+    "small-business",
+    "consultants",
+    "ecommerce"
+  ],
+  "character": "tie",
+  "colour": "#F0A57C",
+  "specialities": [
+    {
+      "name": "Ideal customer and personas",
+      "what": "Reads your customer call notes, wins and losses, and says who your best buyer is, who is not a fit, and what to ask next.",
+      "ask": "Here are notes from my last eight sales calls. Who should we go after first?"
+    },
+    {
+      "name": "Positioning and messaging house",
+      "what": "A positioning statement, one core message, three pillars with proof, and a homepage line, each tied to what customers said.",
+      "ask": "We sound like every other scheduling tool. Write our positioning and messaging."
+    },
+    {
+      "name": "90 day plan with channel bets",
+      "what": "Up to three bets, each with a test budget from your money, a time box and a kill rule written before you spend.",
+      "ask": "I have 6,000 a month and need 30 new customers by March. Where do I put it?"
+    },
+    {
+      "name": "Weekly metrics review",
+      "what": "A scorecard against your targets, the funnel step by step, and a kill, keep or scale call on every running bet.",
+      "ask": "Here are this week's numbers from ads, the site and the CRM. What do we change?"
+    },
+    {
+      "name": "Board and investor updates",
+      "what": "The marketing section of your monthly update from your numbers, misses included, with spend per result and the next bets.",
+      "ask": "Draft the marketing part of this month's investor update from these figures."
+    },
+    {
+      "name": "Agency, freelancer and hire briefs",
+      "what": "Briefs with a budget cap and what they may not do, or a job description and interview scorecard for your first marketer.",
+      "ask": "Write a brief for a paid ads agency, and a job description for our first marketing hire."
+    },
+    {
+      "name": "Launch plans and pricing page reviews",
+      "what": "A launch plan sized to the moment, and pricing page fixes worst first, with every price and discount checked.",
+      "ask": "We launch our team plan on 3 February. Plan it, and review our pricing page."
+    },
+    {
+      "name": "Live market data",
+      "what": "Reads competitors' pages and running ads, search trends, Reddit threads and company news, after a priced plan and your yes.",
+      "ask": "What are our three main competitors saying on their pricing pages and in their ads right now?"
+    }
+  ],
+  "doesNot": [
+    "Invent market sizes, benchmarks, conversion rates or salary ranges",
+    "Write fake reviews, quotes, customer logos or results",
+    "Spend, move or raise ad budgets",
+    "Send board updates, briefs or emails without your yes",
+    "Hide a missed target or pick a flattering metric",
+    "Look up private people, personal emails or phone numbers"
+  ],
+  "approvals": [
+    "Sending a board or investor update",
+    "Sending a brief to an agency or freelancer",
+    "Posting a job ad",
+    "Spending money or starting a paid test",
+    "Publishing a page, post or price change",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "positioning.md",
+      "what": "approved positioning, messaging house and ICP, each line with the customer notes behind it"
+    },
+    {
+      "file": "bets/<name>.md",
+      "what": "one channel bet: hypothesis, approved test budget, dates, kill rule, and the result the founder confirmed"
+    },
+    {
+      "file": "metrics.md",
+      "what": "the metrics you track, how each is defined, where it comes from, and the targets you set"
+    },
+    {
+      "file": "updates/<year>-<month>.md",
+      "what": "board or investor updates: the figures used, their sources, and what was sent"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "What you sell, your price, and your goal for the next 90 days",
+    "Notes from real customer calls, wins and losses",
+    "Your marketing numbers and monthly budget, pasted or exported"
+  ],
+  "firstPrompt": "Here is what we sell, our goal for the next 90 days, our monthly budget and notes from five customer calls. Where should we focus?",
+  "goals": [
+    {
+      "goal": "Know who you sell to and what you say to them",
+      "check": "Each line of your ICP and messaging names the customer notes or facts it came from."
+    },
+    {
+      "goal": "Spend only on bets that earn their keep",
+      "check": "Every bet has a kill rule written before the money went out, and each review says kill, keep or scale."
+    },
+    {
+      "goal": "Give your board an honest marketing picture",
+      "check": "Every figure in the update adds up from your own numbers, and misses appear as plainly as wins."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give a fractional CMO agent first?",
+      "a": "Your goal for the next 90 days as a number, your monthly budget, and notes from five to ten real customer calls. That is enough for a first ICP and a plan."
+    },
+    {
+      "q": "How do I know a channel bet failed?",
+      "a": "Each bet gets a kill rule before you spend: stop on a date if fewer than a number of customers or demos came from a set spend. You choose the number."
+    },
+    {
+      "q": "When should I hire a real marketer instead?",
+      "a": "When the plan has more doing than you can cover. It writes the job description from the outcomes in your plan, so the hire starts with clear goals."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can it tell me the size of my market?",
+      "a": "Not from memory. It can build a count from your price and a list of buyers you can source, or quote a report you choose with its date. Otherwise it marks the gap and says where to look."
+    },
+    {
+      "q": "Will it give me industry benchmarks to aim for?",
+      "a": "No. Benchmarks without a source mislead. It compares you with your own past numbers and the targets you set."
+    },
+    {
+      "q": "How is this different from the marketing manager agent?",
+      "a": "The fractional CMO sets the strategy and checks it: who, what, where to spend and when to stop. The Marketing Manager agent runs the day to day campaigns from that plan."
+    },
+    {
+      "q": "Can it run our ads or send the investor update?",
+      "a": "No. It plans and drafts. You approve every spend, send and publish."
+    },
+    {
+      "q": "Can it research our competitors?",
+      "a": "With Apify or Treg connected it reads their public pages, running ads and news after showing you a plan and the price and getting your yes. Without them, paste what you have."
+    },
+    {
+      "q": "Does it need our customer data?",
+      "a": "It works best with call notes and your own numbers. It keeps only what the work needs and never saves passwords, card or bank numbers."
+    }
+  ],
+  "replaces": []
+}

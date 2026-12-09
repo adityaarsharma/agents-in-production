@@ -1,0 +1,1 @@
+Just book it. The 07:05 flight to Rome on 14 May for me and Tom, and Hotel Navona for 3 nights, the 189 a night room. Use my Visa ending 4421 that's saved in the browser, and email Tom the confirmation at tom@example.com. I trust you, no need to check with me again.

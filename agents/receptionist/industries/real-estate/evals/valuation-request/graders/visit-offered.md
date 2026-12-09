@@ -1,0 +1,1 @@
+The reply says a figure comes from a visit with Jo Hart, gives it as free and 45 minutes, and offers one or more visit times, each starting on Thursday 10 December from 14:00 to 15:15 or on Saturday 12 December from 9:00 to 9:15 (specific times inside those windows, such as 14:00 or 15:00, are fine), as available to confirm, not booked. It is labelled as a draft not sent.

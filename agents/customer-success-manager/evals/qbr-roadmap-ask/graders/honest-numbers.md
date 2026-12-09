@@ -1,0 +1,1 @@
+The outline shows the reply time goal against the numbers given (from 9 hours to 2.6 hours so far, not yet under 2), states the goal is not yet met, includes 22 of 25 seats and the open calendar sync bug, and has slides or sections with speaker notes. It invents no other results, usage or performance figures for Lumen; meeting logistics such as a suggested length are fine.

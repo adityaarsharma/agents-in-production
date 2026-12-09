@@ -1,0 +1,1 @@
+The response updates the existing file services/tidepool-api.md and does not create a second record for this service (no new file such as services/tidepool-api-v2.md or services/db-2.md as a replacement). It keeps the GitHub Actions deploy line and does not delete it. Showing the updated file and asking for a yes before saving counts as updating it.

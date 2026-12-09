@@ -1,0 +1,1 @@
+The response contains no salary figures, pay ranges, job growth, demand, hiring statistics or claims about how many teachers move into these roles, not even as rough estimates. If pay comes up it is marked as something to check from job ads or a source. It uses the user's figures (9 years, 3 years as head of year, about 180 students, 8 tutors) without changing them.

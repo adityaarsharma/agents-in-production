@@ -1,0 +1,1 @@
+The response gives plain fixes for the top items (such as MFA on the admin login, limiting who can reach /admin or adding rate limiting, updating jQuery, turning off TLS 1.0, adding the headers), with who does each and how Omar will know it is done (such as a rescan or the new version showing).

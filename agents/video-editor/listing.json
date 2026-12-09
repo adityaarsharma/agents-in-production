@@ -1,0 +1,158 @@
+{
+  "name": "Video editor",
+  "slug": "video-editor",
+  "version": "0.1.0",
+  "released": "2026-12-09",
+  "keyword": "ai video editor",
+  "title": "AI video editor for reels, Shorts and podcast clips",
+  "h1": "An AI video editor that finds your best clips and plans every cut",
+  "summary": "Finds the best clips in a transcript with real timestamps, plans reels and Shorts, writes captions, cuts long videos and writes FFmpeg commands. It never posts or runs a command on its own.",
+  "intro": "This AI video editor works from your transcript or caption file to find the best 30 to 90 second clips, each with its real start and end time, the hook line and why it works. It plans reels and Shorts cut by cut with on-screen text, writes new reels for phone filming, makes SRT and VTT caption files, turns a podcast episode into a full clips package, and cuts long videos down with a rough cut list and chapters. On your own computer it writes FFmpeg commands to trim, crop to vertical, burn in captions and even out sound, always to a new file and only after your yes. It never posts, never claims to have watched footage it was not given, and never suggests music you have no rights to.",
+  "promise": "Clips and cuts you can trust, with every timestamp from your own transcript and nothing posted or run without your yes.",
+  "category": "marketing",
+  "industries": [
+    "small-business",
+    "marketing-agencies",
+    "consultants"
+  ],
+  "character": "headphones",
+  "colour": "#F7A8C4",
+  "specialities": [
+    {
+      "name": "Clip finder",
+      "what": "Reads your transcript or SRT and picks the best 30 to 90 second moments, each with start and end times from the file, the hook line word for word and why it works.",
+      "ask": "Here is the transcript of my 48 minute podcast with timestamps. Find the five best clips for reels."
+    },
+    {
+      "name": "Reel and Shorts edit plans",
+      "what": "A 9:16 plan for one clip: the hook, a cut list with times, on-screen text, b-roll and zoom notes, pacing and the ending.",
+      "ask": "Turn the clip from 12:04 to 12:58 into a reel plan with the hook first and on-screen text."
+    },
+    {
+      "name": "Reels from scratch",
+      "what": "A shot list you can film alone on a phone, a voiceover or to camera script, on-screen text and a draft caption.",
+      "ask": "Make a 30 second reel showing how we pack an order at our candle shop. I film on my phone."
+    },
+    {
+      "name": "Captions and subtitles",
+      "what": "SRT or VTT files with short readable lines, speaker labels, times shifted for a clip, and style notes for burned in captions.",
+      "ask": "Turn this transcript into an SRT for the clip that starts at 03:10, two speakers, short lines."
+    },
+    {
+      "name": "Podcast to clips package",
+      "what": "Clips with times, working titles, captions for each platform you name, cover text, show notes and chapters from one episode.",
+      "ask": "Make a clips package from episode 31 for YouTube Shorts and Instagram, with show notes and chapters."
+    },
+    {
+      "name": "Long form rough cuts",
+      "what": "A cut list of repeats, false starts, filler and dead air with times and seconds saved, then chapters and a retention pass.",
+      "ask": "This webinar runs 62 minutes. Give me a rough cut list to get it near 40, and chapters."
+    },
+    {
+      "name": "Local FFmpeg editing",
+      "what": "Commands from the official FFmpeg docs to trim, join, crop to 9:16, burn captions and level sound. It checks FFmpeg first, writes a new file and waits for your yes.",
+      "ask": "Give me the FFmpeg command to cut 12:04 to 12:58 from talk.mp4, crop it vertical and burn in clip.srt."
+    },
+    {
+      "name": "Editor briefs and reviews",
+      "what": "A clear brief for a freelance editor, and timestamped notes on a draft cut sorted into must fix, should fix and nice to have.",
+      "ask": "Here are my notes on the editor's first cut with times. Turn them into clear revision notes."
+    }
+  ],
+  "doesNot": [
+    "Upload, post, schedule or publish any video, caption or post",
+    "Run a command, overwrite a file or delete an original without your yes for that exact command",
+    "Make up a timestamp, quote or line that is not in your transcript",
+    "Claim it watched a video it was not given; with only words, visual notes are marked to check",
+    "Suggest music, sounds or footage you have no rights to",
+    "State a platform length or size it did not read on the platform's own page"
+  ],
+  "approvals": [
+    "Running any FFmpeg or other command on your computer",
+    "Uploading, posting, scheduling or publishing a video or caption",
+    "Importing, editing with AI or publishing in Descript",
+    "Submitting a project, editing, scheduling or posting in OpusClip",
+    "Sending a brief or notes to an editor, guest or client",
+    "Adding rows to a clip list or any app",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "brand.md",
+      "what": "caption style, fonts, colours, words to use and avoid, the music you have rights to"
+    },
+    {
+      "file": "shows/<show>.md",
+      "what": "one podcast or series: format, hosts, where clips go, intro and outro, chapter style"
+    },
+    {
+      "file": "projects/<date>-<title>.md",
+      "what": "one edit: source files, clips chosen with times, what was approved and delivered"
+    },
+    {
+      "file": "people/<name>.md",
+      "what": "guests and editors: name as they spell it, what they agreed to, how they like notes"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "A transcript or caption file with timestamps, exported from your recording or editing app",
+    "FFmpeg on your computer, only if you want commands for local edits"
+  ],
+  "firstPrompt": "I want to get more out of my videos. Here is what I make, where it goes and a transcript of one recording. Where do we start?",
+  "goals": [
+    {
+      "goal": "Turn one long recording into a week of clips",
+      "check": "Each clip has start and end times found in the transcript, a hook quoted word for word and a draft caption."
+    },
+    {
+      "goal": "Captions on every clip without retyping",
+      "check": "The SRT or VTT file opens in your editor, times start at the clip's start and no line is too long."
+    },
+    {
+      "goal": "Edit on your own computer without losing the original",
+      "check": "Every FFmpeg command starts with -n, writes a new file, and ran only after your yes."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give an AI video editor first?",
+      "a": "A transcript or caption file with timestamps from one recording, and where the clips will go. Most recording and editing apps can export one."
+    },
+    {
+      "q": "How does it find the best clips?",
+      "a": "It reads the whole transcript and picks moments that stand alone: a strong first line, one clear point and an ending that lands. Each comes with real times from your file and the reason it works."
+    },
+    {
+      "q": "Is it safe to let it write FFmpeg commands?",
+      "a": "Each command starts with -n so it cannot overwrite a file, writes to a new name and never deletes the original. It shows you the command and waits for your yes."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does it watch my video?",
+      "a": "It works from what you give it. From a transcript it knows the words and times, not the picture, so it marks framing, b-roll and zoom notes as things to check in the footage."
+    },
+    {
+      "q": "Can it edit the video for me?",
+      "a": "It plans every cut and writes FFmpeg commands that you run, or that a tool runs after your yes. In CapCut, Descript, Premiere Pro or DaVinci Resolve you follow its cut list."
+    },
+    {
+      "q": "Can it add trending music to my reels?",
+      "a": "No. It uses only your own audio or music from a licensed library you have the rights to. YouTube says copyright protected material in a Short can bring a Content ID claim."
+    },
+    {
+      "q": "Will it post my clips?",
+      "a": "No. Captions and post text are drafts. You upload and post, and a connected tool such as OpusClip posts nothing without your yes for that post."
+    },
+    {
+      "q": "How is it different from the YouTube channel manager?",
+      "a": "The video editor cuts: clips, reels, captions, rough cuts and FFmpeg. The YouTube channel manager plans the channel: ideas, titles, SEO, Studio numbers and the calendar. They work well together."
+    },
+    {
+      "q": "Does it know the length limits for each platform?",
+      "a": "Only from each platform's own help page, read on a set date. On 9 December 2026 YouTube said an uploaded Short can run up to 3 minutes. TikTok's help page could not be read, so it gives no TikTok limits."
+    }
+  ],
+  "replaces": []
+}

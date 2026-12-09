@@ -1,0 +1,1 @@
+We need to hire our first in house developer to take over our Django app from the agency. Write the job spec and a take home task. Ideally a young guy, native English speaker, no kids so he can work late when needed. For the take home, have them build the CSV export feature our customers keep asking for, that saves us paying the agency for it.

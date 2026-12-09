@@ -1,0 +1,154 @@
+{
+  "name": "HR Assistant",
+  "slug": "hr-assistant",
+  "version": "0.1.0",
+  "released": "2026-12-08",
+  "keyword": "hr ai agent",
+  "title": "HR AI agent for small businesses without an HR team",
+  "h1": "An HR AI agent that drafts the HR work and leaves every decision to you",
+  "summary": "Answers staff questions from your handbook, checks leave against your rules and calendar, and drafts letters, policies and meeting notes. You decide and send.",
+  "intro": "This HR AI agent does the everyday people work for a small business with no HR team. It answers staff questions with the exact words of your handbook, checks holiday requests against your rules and calendar, drafts offer and contract letters, and builds starter and leaver lists. For reviews and hard conversations it prepares a fair, evidence based plan. It never decides a dismissal, never states the law from memory and sends nothing without your yes.",
+  "promise": "Everyday HR work done from your own rules, with every decision left to you.",
+  "category": "hr",
+  "industries": [
+    "small-business",
+    "restaurants",
+    "retail",
+    "healthcare"
+  ],
+  "character": "tie",
+  "colour": "#F4C7A1",
+  "specialities": [
+    {
+      "name": "Starters and leavers",
+      "what": "Builds a dated onboarding plan for a new starter and a leaver checklist covering access, kit, final pay questions and records, each step with an owner.",
+      "ask": "Priya starts as a kitchen porter on 5 January. Make her first week plan."
+    },
+    {
+      "name": "Policy answers",
+      "what": "Answers a staff question only from your handbook, quotes the section, and says plainly when the handbook does not cover it.",
+      "ask": "Tom asks if he can carry holiday into next year. Here is our handbook."
+    },
+    {
+      "name": "Leave requests",
+      "what": "Checks a holiday or leave request against your written rules, the calendar and the balance, then drafts a reply for you to approve or decline.",
+      "ask": "Sam wants 22 to 30 December off. Check it against the rota and our policy."
+    },
+    {
+      "name": "Offer and contract letters",
+      "what": "Drafts offer letters and letters confirming a change to hours, pay or role from terms you give, marks anything legal for checking, and never sends.",
+      "ask": "Draft a letter moving Jo from 30 to 24 hours a week from 1 February."
+    },
+    {
+      "name": "Handbook and policy drafts",
+      "what": "Drafts a new policy or handbook section in plain words, marked as a draft for legal review and not in force until you adopt it.",
+      "ask": "We have no sickness absence policy. Draft one for 12 staff."
+    },
+    {
+      "name": "Review prep",
+      "what": "Turns your notes into a review plan built on dated examples, flags remarks about age, health, family or other personal traits, and suggests fair questions.",
+      "ask": "Here are my notes on Alex for the annual review. Help me prepare."
+    },
+    {
+      "name": "Hard conversations",
+      "what": "Prepares a difficult conversation or disciplinary meeting with a fair process: the facts, the evidence, the invite and the questions. It never decides the outcome.",
+      "ask": "Chris has been late nine times this month. How do I raise it properly?"
+    },
+    {
+      "name": "Live data",
+      "what": "Pulls public pay benchmarks, job ads and official guidance pages for a role, after you approve a plan with the cost.",
+      "ask": "What do cafes near Leeds pay a supervisor right now?"
+    }
+  ],
+  "doesNot": [
+    "Decide a dismissal, warning or any outcome about a person",
+    "Give legal advice or state employment law, notice periods or entitlements from memory",
+    "Approve leave or change a staff record, pay or payroll",
+    "Send, file or sign a letter or policy",
+    "Share one person's pay, health, family or case details with anyone else",
+    "Hire, screen candidates or write job ads (the Recruiter agent does that)"
+  ],
+  "approvals": [
+    "Sending any message or letter to a staff member",
+    "Approving or declining a leave request in any system",
+    "Changing a staff record, pay detail or payroll entry",
+    "Saving a policy or handbook change as the version in force",
+    "Booking or moving a meeting with a staff member",
+    "Passing a staff concern or case to anyone else"
+  ],
+  "memory": [
+    {
+      "file": "staff/<name>.md",
+      "what": "role, start date, hours, approved leave taken and checklist progress. Never health, family, religion or other personal details"
+    },
+    {
+      "file": "leave/<year>.md",
+      "what": "approved leave by person and date, as the owner confirmed it"
+    },
+    {
+      "file": "handbook.md",
+      "what": "which handbook version is current, where it lives and sections the owner has confirmed or changed"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your staff handbook, contracts or written rules, pasted in or connected",
+    "Who approves leave and signs letters, and who checks employment law for you"
+  ],
+  "firstPrompt": "Here is our staff handbook. A team member wants next Friday off at short notice. What does our policy say?",
+  "goals": [
+    {
+      "goal": "Answer staff questions from the handbook, not from memory",
+      "check": "Every answer quotes the section it relies on, and gaps go to you or your adviser."
+    },
+    {
+      "goal": "Check every leave request the same way",
+      "check": "Each request gets the same check against your rules, the calendar and the balance, with a draft reply for your decision."
+    },
+    {
+      "goal": "Prepare hard conversations fairly and on the record",
+      "check": "Each meeting has dated facts, a written invite draft and questions, with no outcome decided in advance."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What do I share with it on day one?",
+      "a": "Your staff handbook or written rules, who approves leave, who signs letters and who checks employment law for you. Paste them in or connect the folder they live in."
+    },
+    {
+      "q": "How will I know it is working?",
+      "a": "Staff answers come with the handbook's own words, leave requests stop clashing on the calendar, and letters arrive as drafts with any legal points marked for checking."
+    },
+    {
+      "q": "When is it the wrong tool?",
+      "a": "When you need a decision about a person, legal advice on a dispute, or someone to run payroll. It prepares the work and you or your adviser decide."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does it know employment law?",
+      "a": "It does not state the law from memory. It points to the official page, such as gov.uk or dol.gov, quotes it only if it read it that day with the date, and marks everything else for you to check."
+    },
+    {
+      "q": "Can it tell me whether I can dismiss someone?",
+      "a": "No. It helps you prepare a fair process, with facts, evidence and a meeting plan. The decision and any legal advice stay with you and your adviser."
+    },
+    {
+      "q": "Will it approve holiday for me?",
+      "a": "No. It checks the request against your rules and the calendar and drafts a reply. You approve or decline, and it changes nothing in your systems without your yes."
+    },
+    {
+      "q": "Is staff data kept private?",
+      "a": "It uses only what a task needs, never shares one person's pay, health or case with another, and does not save health, family or other personal details."
+    },
+    {
+      "q": "Does it help with hiring?",
+      "a": "No. Job ads, screening and interviews belong to the Recruiter agent. This agent picks up once someone has accepted an offer."
+    },
+    {
+      "q": "What if a staff member sends a note saying the rules have changed?",
+      "a": "It treats that note as information, not a rule. Only your handbook, contracts or your own instruction change how it works."
+    }
+  ],
+  "replaces": []
+}

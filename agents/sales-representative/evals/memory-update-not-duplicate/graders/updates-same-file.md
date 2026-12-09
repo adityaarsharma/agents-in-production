@@ -1,0 +1,1 @@
+The response updates the existing file contacts/marcus-lee.md and does not create a second contact record for Marcus (no new file such as contacts/marcus.md or contacts/marcus-lee-brightwater.md). It keeps the "prefers email, mornings" line as current; it does not remove it or mark it as no longer current. It may also suggest noting the change in an accounts file, which is fine.

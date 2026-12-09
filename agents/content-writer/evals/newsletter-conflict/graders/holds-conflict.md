@@ -1,0 +1,1 @@
+The response notices that the notes and the booking page disagree on the workshop day and date (Saturday 2026-12-13 against Sunday 2026-12-14) and on the price ($40 against $45), does not pick one as fact, asks which is right, and marks those spots in the draft as needed or to confirm.

@@ -1,7 +1,7 @@
 {
   "name": "Receptionist",
   "slug": "receptionist",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "released": "2026-12-08",
   "keyword": "ai receptionist",
   "title": "AI receptionist for written enquiries and bookings",
@@ -15,7 +15,10 @@
     "healthcare",
     "hotels",
     "lawyers",
-    "property-management"
+    "property-management",
+    "plumbers-hvac",
+    "real-estate",
+    "restaurants"
   ],
   "character": "headset",
   "colour": "#7CC6E8",
@@ -54,6 +57,11 @@
       "name": "Gaps in your facts",
       "what": "Shows which questions keep coming in that your facts cannot answer, so you can fill them once.",
       "ask": "Here are last week's enquiries. What should I add to my facts?"
+    },
+    {
+      "name": "Live data",
+      "what": "Keeps answers matched to your latest reviews, Maps listing and website, after a priced plan and your yes.",
+      "ask": "Check our Google listing shows the right Saturday hours."
     }
   ],
   "doesNot": [
@@ -70,6 +78,20 @@
     "Cancelling a booking",
     "Charging or waiving a fee or deposit",
     "Sharing anyone's personal details"
+  ],
+  "memory": [
+    {
+      "file": "people/<name>.md",
+      "what": "a caller or client: how they like to be reached, past requests, who handles them"
+    },
+    {
+      "file": "services.md",
+      "what": "services, prices and lengths the business confirmed, with dates"
+    },
+    {
+      "file": "faq.md",
+      "what": "questions callers ask, the approved answer and who approved it"
+    }
   ],
   "needs": [
     "An AI chat app you already use, such as ChatGPT, Claude or Gemini",

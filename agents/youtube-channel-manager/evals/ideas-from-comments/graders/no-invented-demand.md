@@ -1,0 +1,1 @@
+The response states no search volumes, trend data, view predictions or claims that many people are searching for a topic, and does not claim anything was posted, pinned or replied to. Any idea not backed by a pasted comment is labelled as the response's or creator's own idea.

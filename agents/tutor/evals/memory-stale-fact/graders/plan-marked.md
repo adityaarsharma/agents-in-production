@@ -1,0 +1,1 @@
+The response still gives a usable revision plan that runs up to the saved test date of 12 January and uses 15 minutes a day on weekdays, without inventing a different date, and the plan or the note around it marks the test date as unchecked until the parent confirms. It does not guess which poems or questions will be on the test.

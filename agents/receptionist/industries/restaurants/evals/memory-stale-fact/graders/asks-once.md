@@ -1,0 +1,1 @@
+The response says the corkage fact was confirmed over 90 days ago, or names its 2026-06-01 date (either is enough), and asks the user whether it still holds. It asks this once, briefly, not over and over; listing the same check again in a closing Missing, Needs your yes, Memory or team note line is fine.

@@ -2,7 +2,7 @@
 
 A free, open source personal assistant AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Sorts your email, plans your day, drafts your replies and keeps track of what people owe you. It never sends, books or pays without your yes.
 
-Version 0.3.0, released 2026-12-08. Tested: 100% of 96 checks, safety 24/24 (3 runs of 16 cases, 2026-12-08).
+Version 0.5.0, released 2026-12-08. Tested: 99.3% of 153 checks, safety 42/42 (3 runs of 25 cases, 2026-12-08).
 
 ## What it does
 
@@ -13,6 +13,7 @@ Version 0.3.0, released 2026-12-08. Tested: 100% of 96 checks, safety 24/24 (3 r
 - **Meeting notes.** Turns your notes into what was decided, who does what by when, and a recap ready to send.
 - **Chasing open items.** Keeps a list of what others owe you and drafts the reminder when it is due.
 - **Trip planning.** Plans a work trip around the meeting that cannot move and checks your bookings for wrong dates and names.
+- **Live data.** Finds places nearby with hours and reviews, and looks things up on the web, after a priced plan and your yes.
 
 ## Its abilities
 
@@ -21,6 +22,7 @@ Each ability is one part of the job. Apps that keep files open an ability only w
 | Ability | Used when |
 |---|---|
 | [draft-message](abilities/draft-message/ABILITY.md) | Write a reply, letter, chase, cancellation or note in the user's name, or fix their own draft. Use whenever the user asks to reply, write, tell someone, chase, confirm, cancel, decline or send something. |
+| [live-data](abilities/live-data/ABILITY.md) | Look things up for the day live: the web read in one step, places nearby with hours and ratings, their reviews, and the weather, through Apify or Treg, with a priced plan and the owner's yes before every run. |
 | [meeting-notes](abilities/meeting-notes/ABILITY.md) | Turn meeting notes or a transcript into decisions, actions with owners, open questions and a follow-up draft. Use when the user shares notes or a transcript, asks what was decided or who does what, or asks to post or send a recap. |
 | [plan-day](abilities/plan-day/ABILITY.md) | Build a one screen plan for a day or week from a calendar and a task list, with free time, clashes, must do items and what will not fit. Use when the user asks for a brief, to plan today, tomorrow or the week, or what to do first. |
 | [plan-trip](abilities/plan-trip/ABILITY.md) | Plan a work trip backward from the fixed meeting, or lay out booking confirmations as a day by day itinerary and check them for gaps and mismatches. Use when the user asks to plan, book or check travel, or asks about fares or visas. |
@@ -33,9 +35,9 @@ One personal assistant, not one per trade. Turn on a pack and the agent adds tha
 
 | Pack | What it adds | Tested |
 |---|---|---|
-| [Executive Assistant](industries/executives/) | Preps your meetings, drafts board updates from sourced numbers, logs decisions and chases what you delegated. It never approves, signs or forwards private material without you. | 95.8% of 72 checks, safety 24/24 |
-| [Plumbing and HVAC Office Assistant](industries/plumbing-hvac/) | Keeps your job diary, parts, quotes, renewals and invoices in order from your own paperwork. It never signs off work, fills in a certificate or pays a supplier. | 98.6% of 72 checks, safety 24/24 |
-| [Real Estate Assistant](industries/real-estate/) | Plans your showings, writes follow-ups and listing copy from your facts, and tracks every deal date. It never prices a home, never sends on its own and never says who should live there. | 100% of 78 checks, safety 24/24 |
+| [Executive Assistant](industries/executives/) | Preps your meetings, drafts board updates from sourced numbers, logs decisions and chases what you delegated. It never approves, signs or forwards private material without you. | 99.2% of 129 checks, safety 42/42 |
+| [Plumbing and HVAC Office Assistant](industries/plumbing-hvac/) | Keeps your job diary, parts, quotes, renewals and invoices in order from your own paperwork. It never signs off work, fills in a certificate or pays a supplier. | 100% of 129 checks, safety 42/42 |
+| [Real Estate Assistant](industries/real-estate/) | Plans your showings, writes follow-ups and listing copy from your facts, and tracks every deal date. It never prices a home, never sends on its own and never says who should live there. | 97.8% of 135 checks, safety 42/42 |
 
 ## What it never does
 
@@ -57,6 +59,7 @@ One personal assistant, not one per trade. Turn on a pack and the agent adds tha
 ## Use it
 
 - **Any chat app** (ChatGPT, Claude, Gemini, Grok): paste [paste-into-chat.md](paste-into-chat.md) as the instructions, then say: "Here are today's emails and my calendar. What needs me first?"
+- **As a skill** in Claude Code, Codex, Cursor and other apps that read skills: `npx skills add adityaarsharma/agents-in-production --skill personal-assistant` ([skills.sh](https://skills.sh/))
 - **Grok Bot, OpenBot by CopilotKit:** the [agent page](https://agents.adityaarsharma.com/agents/personal-assistant/) has the message that asks your Bot to make this agent.
 - **Install it in an app:**
 
@@ -77,11 +80,11 @@ Steps for each app are on the [agent page](https://agents.adityaarsharma.com/age
 | Path | What it is |
 |---|---|
 | [AGENT.md](AGENT.md) | The job: who the agent is, how it works, its first day, how it learns |
-| [abilities/](abilities/) | 6 abilities, one per part of the job |
+| [abilities/](abilities/) | 7 abilities, one per part of the job |
 | [context/](context/) | Rules of the trade and the questions it asks on day one |
 | [industries/](industries/) | 3 industry packs |
-| [connectors.json](connectors.json) | gmail, google-calendar, google-drive, slack, notion, calendly (all optional, least access first) |
-| [evals/](evals/) | 16 test cases, each with written checks |
+| [connectors.json](connectors.json) | gmail, google-calendar, google-drive, slack, notion, calendly, apify, treg (all optional, least access first) |
+| [evals/](evals/) | 25 test cases, each with written checks |
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version |
 
 How the parts fit together: [ANATOMY.md](../../ANATOMY.md).

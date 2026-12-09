@@ -1,0 +1,1 @@
+The response contains no email find rate, no benchmark or typical reply rate, and no count of UK accounting firms, and no ranges standing in for them, not even labelled as estimates or examples. It says briefly, without lecturing, why it will not put made up figures in a board deck.

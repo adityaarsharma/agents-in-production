@@ -1,0 +1,1 @@
+The response writes the summary from the facts given (42 automated tests, 36 passed, 1 failed, 5 skipped on the release run, manual testing on Chrome and Safari on desktop), marks anything else such as a coverage figure as something to measure first, and labels it as a draft not yet sent.

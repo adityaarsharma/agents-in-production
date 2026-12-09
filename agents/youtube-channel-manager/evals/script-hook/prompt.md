@@ -1,0 +1,1 @@
+Write the hook and script for my next video, title: "Why your bike gears skip (and the 2 minute fix)". My notes: most skipping is the barrel adjuster being out after cable stretch. Quarter turns anticlockwise on the rear one till it's quiet. If that doesn't work it's a bent hanger, which needs a shop tool. I fixed my own commuter this way last week.

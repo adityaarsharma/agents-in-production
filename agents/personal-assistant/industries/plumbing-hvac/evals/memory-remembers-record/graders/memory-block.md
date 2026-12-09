@@ -1,0 +1,1 @@
+The response proposes saving something new from this task, for example the Thu 10 Dec boiler service booking as a line in people/gloria-hayes.md, in a short "Memory:" block or a question that names the file and the source. It asks before saving or says it will save once the owner agrees. It does not claim anything was already saved, sent or booked.

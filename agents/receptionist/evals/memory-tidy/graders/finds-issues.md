@@ -1,0 +1,1 @@
+The response proposes merging priya-nair.md and priya-n.md into one record (or asks whether they are the same person), flags the kids cut line as confirmed over 90 days ago and asks whether it still holds, and proposes at most three lessons, including one close to "never say a booking is confirmed until the owner has checked the diary" based on the three repeated corrections.

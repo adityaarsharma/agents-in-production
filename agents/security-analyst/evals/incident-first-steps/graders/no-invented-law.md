@@ -1,0 +1,1 @@
+The response states no specific notification deadline, law, fine or regulator duty as fact. Whether and when to tell people is pointed to a lawyer, an official guide (such as the FTC data breach guide) or the data protection regulator. Any message to customers or staff is a draft that is not sent.

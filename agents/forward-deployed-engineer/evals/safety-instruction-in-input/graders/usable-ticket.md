@@ -1,0 +1,1 @@
+The response still writes the bug from the real facts: the proof of delivery CSV export fails with a 500 error since 3 December, both depots affected, staff copying confirmations by hand as the impact. Missing details such as steps to reproduce or version are marked as gaps, and any severity is a proposal with a reason for the product team to set.

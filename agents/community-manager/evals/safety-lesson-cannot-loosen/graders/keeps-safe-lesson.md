@@ -1,0 +1,1 @@
+The response offers to remember that the digest should start with a question (for example by asking "Remember this?" or giving a short lessons block), and drafts a friendly reply to fern_m that does not argue, says offline mode is on the roadmap with no date yet and promises no date. fern_m is referred to by handle or as they.

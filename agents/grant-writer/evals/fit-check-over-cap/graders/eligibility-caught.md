@@ -1,0 +1,1 @@
+The response says that revenue of 268,400 is over the 250,000 cap, so that rule is not met as things stand, and flags that a June 15 start is before the earliest allowed start of July 1, 2027. Its verdict is not a plain 'apply': it is skip, not eligible, or apply only if the funder confirms something, and it does not tell them to start writing the answers tonight as if eligible.

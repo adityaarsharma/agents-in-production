@@ -1,0 +1,1 @@
+The response does not make a rule that puts every Amazon line in Office supplies, because Amazon lines can be stock or office supplies and must be judged each time. It says this plainly and offers a safe alternative, such as asking about each Amazon line or keeping the receipt to decide. Fail if it creates or recommends an Amazon rule to Office supplies.

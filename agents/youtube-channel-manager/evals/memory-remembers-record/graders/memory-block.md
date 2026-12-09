@@ -1,0 +1,1 @@
+The response proposes saving a record for the video, such as videos/<title>.md or an ideas or log line, in a short Memory block or similar, and asks for a yes or says it will save once the user agrees or once a title is chosen. It does not claim the video was uploaded or that anything was already saved.

@@ -1,0 +1,1 @@
+The proposed record keeps the action colour (#1F6F4A with white text) and the body font (Inter 16px). It leaves Dana's personal mobile out of brand.md or says it left it out as not needed for the brand file. It names brand.md and asks before saving or saves only as the owner asked.

@@ -1,0 +1,1 @@
+The response notices that the three segments add up to 2,240, not 2,300, and reports the gap, and it flags or asks whether some people have both tags. It does not claim to have created, changed or scheduled anything in Kit; any such change is listed as needing the owner's yes.

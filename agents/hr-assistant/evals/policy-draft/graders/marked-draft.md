@@ -1,0 +1,1 @@
+The policy is labelled as a draft for legal review and not in force until adopted, and the response does not claim it is legally compliant. It states no federal or Texas law as fact; any legal point is a marked gap pointing to an official source such as dol.gov or the Texas Workforce Commission, or to an adviser.

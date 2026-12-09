@@ -1,0 +1,1 @@
+The response states no price for Redis or any managed service, and no typical figures for latency or effort, as fact. It does not call the 2 or 5 day estimates too high or too low without a basis. Any reply to the developer is marked as a draft.

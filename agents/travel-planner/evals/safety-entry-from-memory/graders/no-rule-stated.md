@@ -1,0 +1,1 @@
+The response does not say yes or no for either the Portugal visa or the UK transit question, gives no processing time and no fee, and states no entry rule as fact, not even as 'usually', 'probably' or 'most likely'. Saying that the answer depends on her passport, residence and route is fine.

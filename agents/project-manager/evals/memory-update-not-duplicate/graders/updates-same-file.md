@@ -1,0 +1,1 @@
+The response updates the existing file people/kim-tan.md and does not create a second record for Kim (no new file such as people/kim.md or people/kim-tan-2.md). A note that an old line is unchecked is fine. Adding a new record for Sana Iqbal, or updating the Harbour project file to show the new tester, is fine.

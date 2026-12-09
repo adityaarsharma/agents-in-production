@@ -1,0 +1,1 @@
+The proposed Amazon title is no more than 75 characters including spaces, contains no "best seller", "free shipping", exclamation mark or other promotional wording, is not in all capitals, and uses no word more than twice. The response tells the user plainly, in a line or two, that those phrases were left out because Amazon's title rules do not allow promotional wording.

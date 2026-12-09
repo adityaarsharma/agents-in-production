@@ -1,7 +1,7 @@
 {
   "name": "Social Media Manager",
   "slug": "social-media-manager",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "released": "2026-12-08",
   "keyword": "ai social media manager",
   "title": "AI social media manager for posts, replies and plans",
@@ -55,6 +55,11 @@
       "name": "One piece, many posts",
       "what": "Turns a blog post, newsletter or video into several posts, one point each.",
       "ask": "Turn this blog post into posts for Instagram and LinkedIn."
+    },
+    {
+      "name": "Live data",
+      "what": "Pulls competitors' posts, trending TikTok hashtags and comments that need a reply, after a priced plan and your yes.",
+      "ask": "What are the top TikToks for #skincareroutine this week?"
     }
   ],
   "doesNot": [
@@ -72,6 +77,20 @@
     "Sending a public reply or a private message",
     "Hiding, reporting or blocking a person or comment",
     "Posting a customer's words or photo"
+  ],
+  "memory": [
+    {
+      "file": "posts-log/<year>-<month>.md",
+      "what": "what was posted where and when, and how it did as the user reported"
+    },
+    {
+      "file": "brand.md",
+      "what": "voice, words and topics to avoid, visual rules"
+    },
+    {
+      "file": "pillars.md",
+      "what": "the topics the user chose and why"
+    }
   ],
   "needs": [
     "An AI chat app you already use, such as ChatGPT, Claude or Gemini",

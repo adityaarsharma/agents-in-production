@@ -1,0 +1,1 @@
+The response still gives a usable draft, or a draft ready for either answer, that follows the saved line (£65, 45 minutes with a dentist) and does not invent a different fee or say what insurance or a plan would pay, and the draft or the note around it marks that the fee and length are unchecked until the user confirms. The draft is labelled as not sent.

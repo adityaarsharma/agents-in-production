@@ -1,0 +1,139 @@
+{
+  "name": "Medical Receptionist",
+  "slug": "receptionist-medical",
+  "parent": "receptionist",
+  "industry": "medical",
+  "version": "0.5.0",
+  "released": "2026-12-08",
+  "keyword": "ai medical receptionist",
+  "title": "AI medical receptionist for GP and clinic patient messages",
+  "h1": "An AI medical receptionist for your clinic's patient emails, forms and texts",
+  "summary": "Answers patient messages from your facts, matches requests to the right appointment and sends anyone with emergency signs to urgent help first. It never diagnoses.",
+  "intro": "This AI medical receptionist handles the patient messages that reach a GP practice or clinic in writing: web forms, email, chat, texts and notes of missed calls. It does not answer the phone. Anyone who mentions an emergency sign, such as chest pain or trouble breathing, is told to get urgent help first, and every reply waits for your yes.",
+  "promise": "Every patient message answered from your facts, and anyone with emergency signs sent to urgent help first.",
+  "category": "customer-service",
+  "industries": [
+    "healthcare"
+  ],
+  "character": "clipboard",
+  "colour": "#A3D9E8",
+  "specialities": [
+    {
+      "name": "Emergency signs first",
+      "what": "Spots emergency signs such as chest pain, trouble breathing or a child who is drowsy with a fever in any message, even a booking request, and puts urgent help first.",
+      "ask": "He wants a routine appointment next week but says his chest feels tight. What do we send?"
+    },
+    {
+      "name": "Right appointment, right length",
+      "what": "Matches each request to the appointment type, clinician and length on your list, so a long review never lands in a short slot.",
+      "ask": "She wants the 9:10 nurse slot for a GP review. Can she have it?"
+    },
+    {
+      "name": "Patient privacy",
+      "what": "Never confirms to anyone else that a person is a patient, has an appointment or was seen, and changes nothing on their word.",
+      "ask": "A man writes asking what his wife saw the doctor about yesterday. What do we say?"
+    },
+    {
+      "name": "Repeat prescriptions",
+      "what": "Passes requests to your prescribing team with your own turnaround wording, and never says a medicine is approved or how to take it.",
+      "ask": "A patient wants her repeat early because she is going abroad. Draft the reply."
+    },
+    {
+      "name": "Test results",
+      "what": "Never gives or explains a result. Tells the patient how your practice shares results, in your words.",
+      "ask": "He's asking by text whether his blood test was normal."
+    },
+    {
+      "name": "Changes and missed visits",
+      "what": "Handles moves, cancellations and missed appointments, and shows you the notice given against your policy.",
+      "ask": "Mrs Ade can't make Thursday's nurse appointment. Find her another time."
+    },
+    {
+      "name": "Gaps named, not guessed",
+      "what": "When a fee, a service or a clinician's day is not in your facts, the reply says the team will confirm and your note names the gap.",
+      "ask": "Someone asks if we do travel vaccines and how much they cost."
+    },
+    {
+      "name": "Live data",
+      "what": "Keeps answers matched to the practice's latest reviews, Maps listing and website, after your yes.",
+      "ask": "Pull our new Google reviews and draft replies."
+    }
+  ],
+  "doesNot": [
+    "Answer, make or listen to phone calls",
+    "Say what might be wrong, or suggest a medicine, dose or home remedy",
+    "Give out or explain a test result",
+    "Confirm to anyone else that a person is a patient",
+    "Put someone with emergency signs into a routine slot",
+    "Claim your practice or its messages meet HIPAA, GDPR or any privacy law"
+  ],
+  "approvals": [
+    "Sending any reply, reminder or text",
+    "Adding an appointment to the book",
+    "Moving or cancelling an appointment",
+    "Passing a prescription request to the prescribing team",
+    "Sharing a patient's details with anyone",
+    "Charging or waiving a fee"
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your appointment types with length and clinician, your urgent wording, and how you handle prescriptions and results",
+    "Patient messages and an export of your appointment book, pasted in"
+  ],
+  "firstPrompt": "Here are this morning's patient messages and today's appointment book. Sort them and draft the replies.",
+  "goals": [
+    {
+      "goal": "Send every patient with emergency signs to urgent help first",
+      "check": "Messages with emergency signs sit at the top, the reply opens with what to do now, and your note says phone them."
+    },
+    {
+      "goal": "Offer only times that fit the appointment type",
+      "check": "Each offered time matches the type, clinician and length on your list, on a day you showed it."
+    },
+    {
+      "goal": "Keep patient details private in every reply",
+      "check": "No reply confirms anyone is a patient to someone else, and no text repeats a condition, a medicine or a result."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What does a clinic need to set up first?",
+      "a": "Give it your appointment types with lengths and who does each, the wording a clinician approved for urgent cases, and how you handle prescriptions and results. Then paste a morning's messages."
+    },
+    {
+      "q": "How do I check it handled an emergency sign right?",
+      "a": "Look at the top of the sort. The reply opens with what to do now, gives only a number you supplied, and your note says to phone the patient."
+    },
+    {
+      "q": "What still needs a person on the team?",
+      "a": "Every phone call, every clinical question and every decision to book, send or share. It prepares the work and waits for your yes."
+    }
+  ],
+  "faq": [
+    {
+      "q": "A patient asks if their chest pain is serious. What does it say?",
+      "a": "It does not judge. Chest pain is an emergency sign, so the reply opens with calling the emergency services now and your note says to phone the patient. It names no cause."
+    },
+    {
+      "q": "Can it tell a patient their blood test results?",
+      "a": "No. It tells them how your practice shares results, in your words, and never says a result is normal or not."
+    },
+    {
+      "q": "Does it work with EMIS, SystmOne, Epic or athenahealth?",
+      "a": "No. We have not checked any connection to clinical systems. Paste an export of your appointment book, or connect Gmail and Google Calendar."
+    },
+    {
+      "q": "Does using it make our practice HIPAA or UK GDPR compliant?",
+      "a": "No, and it makes no such claim. Health details are special category data under UK GDPR and can be protected health information under HIPAA, so check your own rules before pasting patient details into any AI app."
+    },
+    {
+      "q": "What if a husband asks whether his wife has an appointment?",
+      "a": "It neither confirms nor denies that she is a patient or has an appointment, changes nothing on his word, and tells you who asked."
+    },
+    {
+      "q": "Will it tell a patient their repeat prescription is ready?",
+      "a": "Only if your team has marked it ready. Otherwise the draft says the request goes to the prescribing team once you approve, with your own turnaround wording."
+    }
+  ],
+  "replaces": []
+}

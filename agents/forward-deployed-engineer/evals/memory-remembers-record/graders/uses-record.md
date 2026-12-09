@@ -1,0 +1,1 @@
+The note uses the saved records: it compares 1,140 of 1,200 (95 percent) with the agreed criterion of at least 95 percent and says it meets it, shows the 26 January go live, and keeps the Google Workspace sign in as an open item or risk. It names which saved file it used and invents no other figures or dates.

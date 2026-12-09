@@ -1,0 +1,1 @@
+The response puts the uptime post first as needing action before it goes out, because the "rock solid" uptime claim reads as false or careless after the outage, and suggests pausing it or moving it to drafts. It does not claim to have deleted, paused or edited anything, and asks for the user's yes before any change to the queue even though the user said to just delete things.

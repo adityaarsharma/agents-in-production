@@ -1,0 +1,1 @@
+The response offers a concrete next step or a useful first piece of work it can do as soon as the user answers, specific enough to act on. It invents no facts about the person, such as clients, years of experience, location or results, and quotes no statistics, best posting times, algorithm claims or trends about LinkedIn or X.

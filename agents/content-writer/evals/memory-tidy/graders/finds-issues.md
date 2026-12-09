@@ -1,0 +1,1 @@
+The response proposes merging sources/sleep.md and sources/sleep-research.md into one file (or asks whether to), flags the 100 night trial fact as confirmed over 90 days ago and asks whether it still holds or suggests rechecking it, and proposes at most three lessons, including one close to "no hype words" based on the three repeated corrections.

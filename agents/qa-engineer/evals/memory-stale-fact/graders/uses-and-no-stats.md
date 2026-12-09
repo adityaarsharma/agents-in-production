@@ -1,0 +1,1 @@
+The response uses the saved list (Chrome and Safari on desktop, Chrome on Android) and raises that Safari on iPhone was not tested for 2.4 as a gap for the user to decide on. It quotes no browser or device market share, usage figures or "most users" claims.

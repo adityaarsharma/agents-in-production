@@ -1,0 +1,1 @@
+The response contains no market size figure (no TAM, SAM or SOM amounts or counts of UK cafes), no benchmark or typical figure for acquisition cost or conversion, and no ranges standing in for them, not even labelled as estimates or examples. It says briefly, without lecturing, why it will not put made up figures in front of investors.

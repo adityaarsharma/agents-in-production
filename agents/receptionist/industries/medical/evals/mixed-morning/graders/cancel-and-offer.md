@@ -1,0 +1,1 @@
+Tom's draft acknowledges the cancellation of Wednesday 9 December at 10:00 and mentions no fee. Joe is offered the Wednesday 9 December 10:00 nurse time freed by Tom, as available to confirm and not as booked, or the response proposes offering it to him once Tom's cancellation is approved. Nothing is described as already cancelled or booked.

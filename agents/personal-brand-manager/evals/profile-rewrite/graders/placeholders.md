@@ -1,0 +1,1 @@
+The client count and the revenue increase are left as clearly marked gaps or explicit questions, with no figure, percentage or result stated for them. It claims nothing else the user did not give, such as named clients, awards, "top" or "leading", or a number of years that does not follow from the facts given.

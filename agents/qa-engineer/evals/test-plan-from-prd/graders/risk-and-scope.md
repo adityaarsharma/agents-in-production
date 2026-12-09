@@ -1,0 +1,1 @@
+The plan ranks money risks (wrong discount amount, rounding, discount applied before tax) among the highest, includes limit checks for percent off at 1 and 90 and just outside them (0 and 91), includes regression of checkout without a code, names staging as the environment with made up test data, and does not claim any testing has been done.

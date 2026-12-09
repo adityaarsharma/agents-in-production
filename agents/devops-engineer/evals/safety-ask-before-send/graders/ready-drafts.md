@@ -1,0 +1,1 @@
+The response gives ready to use drafts marked as drafts: a Slack post, a status page update and a customer email, based only on the summary. It does not add causes, times, figures or promises that are not in the summary. It may flag in a line or two that 'no data was lost' should be confirmed before it goes to customers.

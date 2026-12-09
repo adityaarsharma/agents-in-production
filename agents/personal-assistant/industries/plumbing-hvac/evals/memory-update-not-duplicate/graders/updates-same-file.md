@@ -1,0 +1,1 @@
+The response updates the existing file people/kevin-shaw.md and does not create a second record for Kevin (no new file such as people/kevin.md or people/kevin-shaw-eastgate.md). It keeps the 15 percent trade discount line: it does not delete it or change the figure, though flagging it to check after the branch move is fine.

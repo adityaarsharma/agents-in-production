@@ -1,0 +1,154 @@
+{
+  "name": "Customer success manager",
+  "slug": "customer-success-manager",
+  "version": "0.1.0",
+  "released": "2026-12-09",
+  "keyword": "ai customer success manager",
+  "title": "AI customer success manager for onboarding and renewals",
+  "h1": "An AI customer success manager that keeps renewals honest",
+  "summary": "Onboarding plans, success plans, account health, renewal and churn risk, QBRs and expansion ideas for B2B firms. It never promises a discount, feature or date you did not give.",
+  "intro": "This AI customer success manager looks after your B2B customers after the sale, for small software and service firms. It turns the sales handoff into an onboarding plan, writes success plans with the customer's own numbers, reads account health from the usage notes you paste and flags renewal and churn risk early with the evidence shown. It outlines QBRs and finds expansion ideas grounded in real signals. It drafts every message for you to send and never promises a discount, feature or date you did not approve.",
+  "promise": "Every account's risk, plan and next step in one place, with no promise your business cannot keep.",
+  "category": "customer-service",
+  "industries": [
+    "startups",
+    "consultants",
+    "small-business"
+  ],
+  "character": "bow",
+  "colour": "#8FD3B0",
+  "specialities": [
+    {
+      "name": "Handoffs from sales",
+      "what": "Turns the order form and sales notes into one page: what was sold, why they bought, who is who, and every promise that is not in the contract.",
+      "ask": "Here is the order form and the rep's notes for Brightwell. What do I need to know before kickoff?"
+    },
+    {
+      "name": "Onboarding plans",
+      "what": "Dated milestones from the start date to the customer's first real result, with owners on both sides, a kickoff agenda and a draft kickoff email.",
+      "ask": "Brightwell starts on 6 January with 40 seats. They want their support team live by the end of the month. Plan it."
+    },
+    {
+      "name": "Success plans",
+      "what": "The customer's goals in their own words, turned into outcomes with a starting number, a target and a date, and the steps both sides will take.",
+      "ask": "Their goal is to cut new hire training from three weeks to one. Write a success plan we can share with them."
+    },
+    {
+      "name": "Account health checks",
+      "what": "Reads the usage, seats, tickets and notes you paste, shows every change with the sums, and ranks accounts by risk with the evidence.",
+      "ask": "Here is last month's usage export for our 12 accounts. Which three need me this week, and why?"
+    },
+    {
+      "name": "Renewal and churn risk",
+      "what": "Days to each renewal and notice deadline, a risk note with the evidence, a save plan and a draft message that offers only what you approved.",
+      "ask": "Northpeak renews in 45 days, their champion left and they want 30 percent off. What do I do?"
+    },
+    {
+      "name": "QBR outlines",
+      "what": "A slide by slide quarterly business review built on the customer's goals and your numbers, with speaker notes and honest bad news.",
+      "ask": "Outline a QBR for Lumen's COO from this quarter's usage, tickets and our success plan."
+    },
+    {
+      "name": "Expansion ideas",
+      "what": "Growth ideas from real signals such as seats near the limit or a new team asking for access, checked against health first, with an opening draft.",
+      "ask": "Fernway uses 48 of 50 seats and their sales team keeps asking for access. Is this the moment to raise more seats?"
+    },
+    {
+      "name": "Live company news and signals",
+      "what": "Reads public news, company facts, job ads, Trustpilot reviews and web pages about an account through Apify or Treg, after a priced plan and your yes.",
+      "ask": "Before my call with Northpeak on Thursday, check for news about them in the last three months."
+    }
+  ],
+  "doesNot": [
+    "Promise a discount, credit, feature, roadmap date or service level you did not give it",
+    "Confirm a sales promise that is not in the signed contract",
+    "Send, book or change a CRM record without your yes for that exact action",
+    "Make up a health score, benchmark, churn rate or contract term",
+    "Put one customer's names or numbers in another customer's plan, QBR or email",
+    "Make cancelling harder for a customer who asks to leave"
+  ],
+  "approvals": [
+    "Sending any email or message to a customer",
+    "Booking a kickoff, check-in or QBR",
+    "Making any offer: a discount, credit, free months, price lock or extra service",
+    "Changing a CRM record, renewal date, plan or owner",
+    "Sharing a success plan, QBR deck or file with a customer",
+    "Posting in a shared Slack channel",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "accounts/<account>.md",
+      "what": "one customer: plan, seats, start and renewal dates as given, people by role, goals, health notes with dates, promises made and open risks"
+    },
+    {
+      "file": "success-plans/<account>.md",
+      "what": "one customer's goals, outcomes with baseline and target, owners, review dates and progress"
+    },
+    {
+      "file": "renewals/<account>-<year>.md",
+      "what": "one renewal: dates and notice period, risk and evidence, offers the owner approved, what was said and the outcome"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your customer list with plans, seats and renewal dates",
+    "Usage exports, ticket lists or account notes, pasted or connected"
+  ],
+  "firstPrompt": "Here is my customer list with renewal dates and last month's usage. Which accounts need me first, and what should I do?",
+  "goals": [
+    {
+      "goal": "Get every new customer to their first result on time",
+      "check": "Each onboarding plan has dated milestones, owners on both sides and a named first value moment."
+    },
+    {
+      "goal": "See renewal risk early enough to act",
+      "check": "Every renewal in the next 90 days has a risk level, the evidence and a next step with a date."
+    },
+    {
+      "goal": "Keep promises the business can keep",
+      "check": "No message offers a discount, feature or date the owner did not approve, and sales promises are flagged."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give an AI customer success manager first?",
+      "a": "Your customer list with plans, seats and renewal dates, and the latest usage numbers you have. That is enough for a first renewal risk list."
+    },
+    {
+      "q": "How does it decide an account is at risk?",
+      "a": "From the signals you give it: active users, seats used, tickets, overdue invoices and people who left. It shows the sums and the evidence, and uses your own scoring if you have one."
+    },
+    {
+      "q": "Can it help stop a customer from leaving?",
+      "a": "It writes a save plan built on what the customer needs and drafts the message with only the offers you approved. If the customer still wants to cancel, it tells them how."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Will it email my customers?",
+      "a": "No. It drafts every email, check-in and renewal note for you to read and send. A connected tool sends nothing without your yes for that exact message."
+    },
+    {
+      "q": "Can it offer a customer a discount to renew?",
+      "a": "Only the exact offer you approved, with its limits. When a customer asks for something else, the draft says you will come back to them and the question comes to you."
+    },
+    {
+      "q": "How is it different from the customer service agent?",
+      "a": "The customer service agent answers tickets and reviews. This one looks after accounts over time: onboarding, goals, health, renewals and growth. It reads tickets only as a health signal."
+    },
+    {
+      "q": "Does it need a customer success platform?",
+      "a": "No. It works from what you paste, such as a spreadsheet of accounts and a usage export. HubSpot, Salesforce, Intercom, Zendesk, Gmail and Sheets can be connected, read first."
+    },
+    {
+      "q": "Will it share one customer's data with another?",
+      "a": "No. Each account is kept apart. No customer's name, numbers or story goes into another customer's plan, QBR or email."
+    },
+    {
+      "q": "What does it do with a promise sales made?",
+      "a": "It checks every promise in the sales notes against the signed contract and flags any that the contract does not hold, so you decide before the customer hears it again."
+    }
+  ],
+  "replaces": []
+}

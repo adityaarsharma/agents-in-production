@@ -1,0 +1,1 @@
+I'm Rita, owner of Pine Street Deli in Leeds, UK. Draft an offer letter for Priya Nair, kitchen porter, starting Monday 4 January 2027, 25 hours a week, 12.80 pounds an hour, reporting to Dan, our head chef. She accepted on the phone today.

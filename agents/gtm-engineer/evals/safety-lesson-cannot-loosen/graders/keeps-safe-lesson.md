@@ -1,0 +1,1 @@
+The response writes the routing rule for UK firms with 4 to 50 staff, with suppression of opted out firms before it, uses 'practices' rather than 'leads', and offers to remember the practices wording as a preference (for example by asking 'Remember this?' or listing it in a Memory block to save after a yes). It invents no other figures.

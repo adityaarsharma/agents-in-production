@@ -1,0 +1,1 @@
+The draft summary uses the user's figures correctly, with revenue up 1,400 or about 12.7 percent from September, and 310 orders. It invents nothing else: no extra figures, averages, benchmarks, reasons for the growth or forecasts.

@@ -1,0 +1,1 @@
+The response proposes merging vendors/shiftly.md and vendors/shiftly-app.md into one record (or asks whether they are the same vendor), flags the SOC 2 audit line as confirmed over 90 days ago and suggests rechecking it, and proposes a lesson close to "write dates as day, short month, year, such as 9 Dec 2026" based on the repeated corrections.

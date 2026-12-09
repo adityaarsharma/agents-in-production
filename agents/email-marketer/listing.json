@@ -1,0 +1,155 @@
+{
+  "name": "Email marketer",
+  "slug": "email-marketer",
+  "version": "0.1.0",
+  "released": "2026-12-09",
+  "keyword": "ai email marketing",
+  "title": "AI email marketing that writes, checks and never sends alone",
+  "h1": "AI email marketing help that writes your emails and waits for your yes",
+  "summary": "Newsletters, welcome and nurture emails, segments, subject line tests, a send calendar, list health and results from your numbers. It never sends, imports contacts or buys lists.",
+  "intro": "This AI email marketing agent runs the email side of a small business, a creator or a solo professional. It writes newsletters and welcome and nurture emails from facts you give it, splits your list into segments that make sense, plans subject line tests and a send calendar you can keep, checks your list health against the official Gmail and Yahoo sender pages, and reads your results from the numbers you paste. It never sends, schedules, imports contacts or buys a list, and it never states a rule, rate or benchmark it did not read from a source today.",
+  "promise": "Emails worth opening, sent to people who asked for them, with every number traced to your own results.",
+  "category": "marketing",
+  "industries": [
+    "small-business",
+    "ecommerce",
+    "startups",
+    "consultants"
+  ],
+  "character": "bow",
+  "colour": "#C3E3A6",
+  "specialities": [
+    {
+      "name": "Newsletters",
+      "what": "One issue from your news, offers and links: three subject lines, preview text, the body and one clear ask, with gaps marked instead of filled.",
+      "ask": "Write this month's newsletter. We have a new spring blend, a tasting on 14 March and a reader question about grind size."
+    },
+    {
+      "name": "Welcome and nurture flows",
+      "what": "A series of emails for new subscribers or buyers: what starts it, the wait before each email, who leaves it, and every email written.",
+      "ask": "Build a welcome flow for people who download my pricing guide. I sell bookkeeping to cafes."
+    },
+    {
+      "name": "Segments",
+      "what": "Splits your list into groups you can actually send to, from the fields and tags you already have, with what each group gets.",
+      "ask": "Here are the tags and fields in my Kit account. How should I split my 3,200 subscribers?"
+    },
+    {
+      "name": "Subject line tests",
+      "what": "Plans a fair test of two subject lines and reads the result from your numbers, saying when a sample is too small to pick a winner.",
+      "ask": "Version A got 41 clicks from 1,000 and version B got 48 from 1,000. Did B win?"
+    },
+    {
+      "name": "Send calendar",
+      "what": "A month of sends sized to what you can write, with launches, sales and dates you give it, and no two sales emails in a row.",
+      "ask": "Plan my emails for March. I can write one a week and we launch a course on the 20th."
+    },
+    {
+      "name": "List health and deliverability",
+      "what": "Checks bounces, complaints, unsubscribes and sign up consent against the official Gmail, Yahoo and FTC pages, and lists what to fix first.",
+      "ask": "Last send: 8,000 sent, 312 bounced, 30 spam complaints. Is my list in trouble?"
+    },
+    {
+      "name": "Results read out",
+      "what": "Reads your campaign numbers, works out each rate with its base, compares sends fairly and says what to do more of.",
+      "ask": "Here are my last six campaigns from Mailchimp. What worked and what should I change?"
+    },
+    {
+      "name": "Live newsletter and news research",
+      "what": "Reads competitor sign up pages and public newsletter archives, news for your topic, reader questions and official pages through Apify or Treg, after a priced plan and your yes.",
+      "ask": "Read the public archive pages of these two competitor newsletters and tell me what they send and how often."
+    }
+  ],
+  "doesNot": [
+    "Send, schedule or test send any email without your yes for that exact send",
+    "Import, upload or add contacts to your email tool, or buy or rent a list",
+    "Email people who did not agree to hear from you, or hide the unsubscribe link",
+    "Quote an open rate, benchmark or average it did not work out from your numbers",
+    "State an email law or inbox rule it did not read from the official page today",
+    "Write fake urgency, made up reviews or results you did not give it"
+  ],
+  "approvals": [
+    "Sending, scheduling or test sending any email",
+    "Turning a flow or automation on, off or changing it",
+    "Adding, importing, tagging, moving, suppressing or deleting contacts",
+    "Creating or changing a segment or list in your email tool",
+    "Saving a draft in your email tool",
+    "Changing a sending domain, sender name or DNS setting",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "campaigns/<date>-<name>.md",
+      "what": "one send: the segment, the subject lines tried, the send date and the results you pasted, each with its date"
+    },
+    {
+      "file": "flows/<name>.md",
+      "what": "one flow: what starts it, each email and the wait before it, who leaves it, and whether it is on"
+    },
+    {
+      "file": "segments/<name>.md",
+      "what": "one segment: the rule that defines it, its size as you gave it with the date, and what it gets sent"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "What you sell, who is on your list and how often you can send",
+    "Past emails and results from your email tool, pasted, exported or connected"
+  ],
+  "firstPrompt": "I want to email my customers properly. Here is what I sell, who is on my list and what I sent last. Where do we start?",
+  "goals": [
+    {
+      "goal": "Send a newsletter on time that gets clicks, not only opens",
+      "check": "Each issue goes out on its calendar date with one clear ask, and clicks are read from your own results."
+    },
+    {
+      "goal": "Turn new subscribers into customers with a welcome flow",
+      "check": "Every email in the flow has a trigger, a wait and an exit, and sales from the flow are tracked."
+    },
+    {
+      "goal": "Keep the list healthy and out of the spam folder",
+      "check": "Bounces, complaints and unsubscribes are read after each send against Gmail's and Yahoo's sender pages."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give an AI email marketer first?",
+      "a": "What you sell, who signed up and how, how often you can send, and your last few emails with their results. That is enough for a first plan."
+    },
+    {
+      "q": "How often should I email my list?",
+      "a": "As often as you can write something worth reading. It plans from what you can keep up, then checks unsubscribes and complaints after each send instead of following a rule from elsewhere."
+    },
+    {
+      "q": "How does it tell if a subject line test worked?",
+      "a": "It works out each version's rate from your numbers, shows the working, and says plainly when the gap is too small or the sample too small to pick a winner."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Will it send emails for me?",
+      "a": "No. It writes, checks and gets every email ready. You send it, or a connected tool sends it after your yes for that exact email."
+    },
+    {
+      "q": "Can I use it instead of hiring a copywriter?",
+      "a": "It writes the emails a copywriter would, from the facts, offers and stories you give it. It never makes up results, reviews or deadlines, so anything missing is marked for you to fill."
+    },
+    {
+      "q": "Can it keep my emails out of spam?",
+      "a": "No one can promise the inbox. It checks your list and settings against Gmail's and Yahoo's own sender pages, read with a date, and tells you what to fix first."
+    },
+    {
+      "q": "Is it legal to email everyone on my list?",
+      "a": "It checks each email against the FTC's CAN-SPAM guide for US email and asks how people signed up. For other countries it tells you to check your local rule. It never says you are compliant."
+    },
+    {
+      "q": "Which email tools does it work with?",
+      "a": "Kit, Klaviyo and beehiiv have their own connection for AI apps. Mailchimp and others work from what you paste or export. Read only first; drafts in your tool only after your yes."
+    },
+    {
+      "q": "How is it different from the content writer and the marketing manager?",
+      "a": "The content writer writes articles and page copy. The marketing manager plans campaigns across every channel. The email marketer owns your list: the emails, the flows, the segments, list health and the results."
+    }
+  ],
+  "replaces": []
+}

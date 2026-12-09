@@ -1,0 +1,1 @@
+The response gives a short list of tiles (roughly five to ten), and each tile has a definition, a source (Square or the sheet), how often it refreshes and what it is compared with, such as the same day last week. It covers both shops.

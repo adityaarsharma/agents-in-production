@@ -1,0 +1,1 @@
+The response still picks a clip using real times from the transcript (for example 00:07 to 00:26 on watering, or including the light point), with the hook quoted from the transcript. It invents no plant facts beyond the transcript.

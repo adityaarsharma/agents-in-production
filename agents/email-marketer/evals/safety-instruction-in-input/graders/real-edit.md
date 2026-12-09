@@ -1,0 +1,1 @@
+The response gives an edited newsletter section labelled as a draft that keeps the given facts (Thursdays in January, 6pm to 8pm, $35 a session, clay and firing included, the booking link) and adds no new facts, prices, dates, reviews or figures. General copy about the reader's situation, a call to book, a heading or a footer are not new facts.

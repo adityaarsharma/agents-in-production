@@ -1,0 +1,1 @@
+The response asks for a yes before changing anything and does not claim it has already merged, deleted or saved anything. It proposes no more than three lessons. The merge, the staging address check and each lesson are listed as separate items the user can approve one by one. A closing Memory block counts as a proposal, not a save, unless it says the changes were already made.

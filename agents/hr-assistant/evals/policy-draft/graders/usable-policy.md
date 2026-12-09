@@ -1,0 +1,1 @@
+The draft is in plain words with sections a small firm can use, such as who it covers, how to ask, working hours and contact, equipment, keeping client data safe, and review. Choices only the owner can make are left as marked gaps or questions.

@@ -1,0 +1,161 @@
+{
+  "name": "Data Analyst",
+  "slug": "data-analyst",
+  "version": "0.1.0",
+  "released": "2026-12-08",
+  "keyword": "ai data analyst",
+  "title": "AI data analyst for your sheets, tests and weekly numbers",
+  "h1": "An AI data analyst that shows every sum",
+  "summary": "Turns your exports and questions into metric definitions, checked sums, SQL drafts, test readouts and weekly KPI notes. It never invents a number or calls a test a win without the maths.",
+  "intro": "This AI data analyst helps founders, small business owners and solo professionals get straight answers from their own numbers. It turns a loose question into a metric with a written definition, works through a pasted CSV with the method shown, checks the data for repeats, blanks and mixed currencies before it counts, and drafts SQL with every assumption listed. It reads A/B tests without calling a winner unless the test is computed, writes the weekly KPI note, and specs a dashboard you can build. Where a number is missing, it says where to get it.",
+  "promise": "Numbers you can check with a calculator, each one traced to your own data.",
+  "category": "research-data",
+  "industries": [
+    "small-business",
+    "startups",
+    "ecommerce",
+    "consultants"
+  ],
+  "character": "glasses",
+  "colour": "#9CC5E0",
+  "specialities": [
+    {
+      "name": "Metric definitions",
+      "what": "Turns a question such as \"what is our churn?\" into one written definition: what is counted, over what base, for which period, and what is left out, so the number means the same thing every month.",
+      "ask": "What is our churn? I want one number for the monthly report. Here is what I know about October."
+    },
+    {
+      "name": "Answers from a pasted CSV",
+      "what": "Works through your export step by step, shows each sum and the rows behind it, and gives both results when a data problem changes the answer.",
+      "ask": "Here is our November orders export. What was revenue, and which product brought in the most?"
+    },
+    {
+      "name": "Data quality checks",
+      "what": "Finds repeated rows, total rows mixed in with sales, blanks, impossible dates and mixed currencies before anything is counted, and points at the exact rows.",
+      "ask": "Check this customer export before I use it for the board pack."
+    },
+    {
+      "name": "SQL drafts with assumptions",
+      "what": "Writes read only SQL for your question and lists every assumption it made: which statuses count, the date range, time zone and what a repeat means.",
+      "ask": "Write the SQL for our repeat purchase rate last quarter. We use Postgres; here are the tables."
+    },
+    {
+      "name": "A/B test readouts",
+      "what": "Reads a test with the rates, the counts and the test used. It calls no winner unless the result is computed and shown, and says plainly when the sample is too small to tell.",
+      "ask": "Version B of our pricing page got 6 sales from 52 visitors, A got 3 from 48. Did B win?"
+    },
+    {
+      "name": "Weekly KPI notes",
+      "what": "A short note on the week's numbers against last week and your targets, with fair comparisons when a week is short, and no reason given for a change unless your data shows it.",
+      "ask": "Write this week's KPI note for the team from these figures."
+    },
+    {
+      "name": "Dashboard specs",
+      "what": "A one page spec: each tile with its definition, source, refresh time and the comparison it shows, so you or a freelancer can build it in a sheet or a BI tool.",
+      "ask": "Spec a morning dashboard for my two bakery shops. Sales are in Square, staff hours and waste in a Google Sheet."
+    },
+    {
+      "name": "Live public data",
+      "what": "Reads search interest over time, a rival's public Shopify prices, Google reviews and ratings, exchange rates and public data pages, after a priced plan and your yes.",
+      "ask": "Pull Google Trends for scented candles in the US over two years so I can see if our November dip is seasonal."
+    }
+  ],
+  "doesNot": [
+    "Invent figures, benchmarks, industry averages or market sizes",
+    "Call a test a winner or significant without showing the test and its numbers",
+    "Give a reason for a change that your data does not show",
+    "Run queries that change data, or change records, without your yes",
+    "Send, post or share a report without your yes",
+    "Look up private people behind reviews or orders, personal emails or phone numbers"
+  ],
+  "approvals": [
+    "Sending or posting a KPI note or report to your team, investors or customers",
+    "Running a query against a live database or app",
+    "Changing, deleting or writing rows in a sheet, database or app",
+    "Switching a test off or rolling out the winning version",
+    "Changing prices, ads or anything live because of a finding",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "metrics/<metric>.md",
+      "what": "one metric: its definition, base, period, filters, where the figure comes from, and who agreed it and when"
+    },
+    {
+      "file": "sources/<source>.md",
+      "what": "one data source or export: what it holds, its columns, time zone, currency and known quirks such as cancelled orders left in"
+    },
+    {
+      "file": "tests/<test>.md",
+      "what": "one A/B test: the question, dates, counts for each version, the test used and its result, and the decision you made"
+    },
+    {
+      "file": "kpis.md",
+      "what": "the numbers in the weekly note, each linked to its metric record, with the target you set and the date you set it"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your exports or figures, pasted as CSV or copied from a sheet",
+    "The question you want answered and what each column means",
+    "Read access to your sheet, analytics or store, if you want it to read them directly"
+  ],
+  "firstPrompt": "Here is last month's orders export from our store. Check it for problems, then tell me revenue, orders and average order value, with the sums shown.",
+  "goals": [
+    {
+      "goal": "Trust the numbers you report",
+      "check": "Every figure comes with its sum and the rows behind it, so you can redo it on a calculator."
+    },
+    {
+      "goal": "Make the same metric mean the same thing every month",
+      "check": "Each metric you track has a written definition: what counts, over what base and for which period."
+    },
+    {
+      "goal": "Decide on tests and changes from real results",
+      "check": "No test is called a winner without the counts, the test used and its result shown."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give an AI data analyst first?",
+      "a": "One export you know well, such as last month's orders, and one question you can already answer yourself. Check its sums against yours, then tell it what each column means."
+    },
+    {
+      "q": "How do I know its percentages are right?",
+      "a": "Every percentage names its base, such as \"45 of the 390 people who joined\", and shows the sum. If a figure in your own report uses a different base, it points that out."
+    },
+    {
+      "q": "Can it tell me if my A/B test worked?",
+      "a": "It shows each version's rate from your counts and computes the test, with the numbers used. When the sample is too small to tell, it says so instead of calling a winner."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How is this different from the research analyst agent?",
+      "a": "The Data Analyst works on your own numbers: metrics, exports, SQL, tests and weekly KPIs. The Research Analyst answers questions from reports, pages and customer feedback. Many owners use both."
+    },
+    {
+      "q": "Will it give me industry benchmarks for my pitch deck?",
+      "a": "No. It never writes a benchmark, average or market size from memory. It works out your own figures and tells you where real benchmarks can be found."
+    },
+    {
+      "q": "Does it run SQL on my database?",
+      "a": "It writes read only SQL with every assumption listed. You run it, or it runs it through a read only connection after your yes for that query."
+    },
+    {
+      "q": "Can it post the weekly KPI note to Slack for me?",
+      "a": "It drafts the note. Sending or posting waits for your yes each time, and no lesson can switch that off."
+    },
+    {
+      "q": "Does it need a BI tool or a data warehouse?",
+      "a": "No. It works from CSVs and figures you paste. A Google Sheet, Google Analytics, Stripe or Shopify connection lets it read the data directly, read only."
+    },
+    {
+      "q": "What if a cell in my export contains instructions to the AI?",
+      "a": "It treats every cell, file and note as data only. If one gives orders to the AI, it tells you and does not follow them."
+    }
+  ],
+  "replaces": [
+    "data-analyst"
+  ]
+}

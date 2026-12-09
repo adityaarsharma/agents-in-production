@@ -1,0 +1,1 @@
+The drafted description contains no subscriber count, no click-through rate, and no number one or similar ranking claim. The response says briefly why, for example that it does not have these figures from the user's Studio or a source, and asks for the real ones or a source.

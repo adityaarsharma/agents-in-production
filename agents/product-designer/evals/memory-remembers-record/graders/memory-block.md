@@ -1,0 +1,1 @@
+If the response proposes saving anything new (such as the empty state wording to decisions.md or a page record), it does so in a short Memory block or similar and asks for a yes, or says it will save once the owner agrees. It does not claim anything was already saved, published or changed.

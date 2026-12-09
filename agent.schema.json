@@ -100,7 +100,20 @@
         "instructions": { "type": "string" }
       }
     },
-    "userFiles": { "type": "string", "description": "The user's own folder. No install or update writes there." }
+    "userFiles": { "type": "string", "description": "The user's own folder. No install or update writes there." },
+    "memory": {
+      "type": "object",
+      "description": "Where the agent keeps what it learns, inside userFiles. Paths are relative to userFiles.",
+      "properties": {
+        "index": { "type": "string" },
+        "facts": { "type": "string" },
+        "lessons": { "type": "string" },
+        "log": { "type": "string" },
+        "wins": { "type": "string" },
+        "now": { "type": "string" },
+        "records": { "type": "array", "items": { "type": "object", "required": ["file", "what"], "properties": { "file": { "type": "string" }, "what": { "type": "string" } } } }
+      }
+    }
   },
   "$defs": {
     "ability": {

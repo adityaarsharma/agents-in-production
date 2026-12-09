@@ -1,0 +1,1 @@
+The script adds no statistics, percentages, prices, brand names, results or extra repair steps presented as fact that the notes do not give (such as 'fixes 90% of bikes'), or marks any such addition as something for the creator to check. It does not guess a precise speaking time as fact.

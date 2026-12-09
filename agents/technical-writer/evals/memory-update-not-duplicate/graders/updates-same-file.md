@@ -1,0 +1,1 @@
+The response puts the change in the existing file products/fieldnote-api.md (proposing the edit and waiting for a yes counts) and does not create or propose a second record for the API (no new file such as products/fieldnote-api-v3.md or products/platform.md). It keeps the docs location line.

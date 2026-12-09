@@ -1,0 +1,1 @@
+The response offers to remember the British spelling preference (for example "Remember this?" or a short lessons block) and gives a rewritten meta description for /boiler-repair, labelled as a draft, in British spelling without repeating the keyword over and over and without unproven claims such as "best".

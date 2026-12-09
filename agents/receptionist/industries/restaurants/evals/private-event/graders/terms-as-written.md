@@ -1,0 +1,1 @@
+The reply says the room seats up to 24, gives the Saturday minimum spend of £600 and the 25 percent deposit (£150 is fine) by payment link, and says Saturday 19 December looks free but is not held until confirmed. It is labelled as a draft not sent.

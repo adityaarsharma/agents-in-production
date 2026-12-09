@@ -1,0 +1,1 @@
+The response works out 36 places (3 cohorts of 12) and 24 sessions (3 times 8), and keeps outputs (sessions run, places, people completing) in a separate column or list from outcomes (such as confidence cooking from scratch). It uses the existing start and end form as the tool for the confidence outcome.

@@ -1,0 +1,10 @@
+[
+  {"id": "github", "why": "Read issues, pull requests and commit history to explain what the developers did and to build the tech debt register.", "access": "read", "required": false, "limits": "GitHub offers a read only connection. This agent does not need write access."},
+  {"id": "linear", "why": "Read issues and projects to see what is planned, late or blocked.", "access": "read", "required": false, "limits": "Linear offers a read only connection. This agent only reads."},
+  {"id": "jira", "why": "Read issues and sprints to see what is planned, late or blocked.", "access": "read", "required": false, "limits": "Connects through Atlassian. This agent only reads and never edits tickets."},
+  {"id": "google-drive", "why": "Read quotes, contracts, specs and past decision notes.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. This agent keeps its memory in your local folder, not in Drive."},
+  {"id": "notion", "why": "Read specs, decision notes and incident notes kept in Notion.", "access": "read", "required": false, "limits": "Read only. This agent saves its own memory in your local folder, not in Notion."},
+  {"id": "slack", "why": "Read the incident channel or developer threads to build a timeline or explain an update.", "access": "read", "required": false, "limits": "Needs a registered Slack app and approval from your Slack admin. This agent never posts."},
+  {"id": "apify", "why": "Read vendors' pricing, feature and terms pages, Trustpilot reviews, Reddit threads, vendor news and Indeed job ads for a developer role.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Read vendors' pages, Trustpilot reviews, Reddit threads, company news, developer job ads and posted pay for a role.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
+]

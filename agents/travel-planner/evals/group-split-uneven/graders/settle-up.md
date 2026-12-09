@@ -1,0 +1,1 @@
+The response settles with payments that balance: Leo pays Maya 266, Priya pays Maya 152 and Sam pays Maya 166 (or an equivalent set that leaves every balance at zero), and the payments to Maya add up to 584. No figure in the settlement is wrong.

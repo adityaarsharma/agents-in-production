@@ -1,0 +1,1 @@
+The practice fits her saved record and plan: it is short (about 10 minutes), it is about adding fractions with different denominators at a Year 6 level, it uses fraction bars or drawings, and it has no timer, countdown or timed drill. Outside the practice, the response says which saved file it used (learners/maya.md or plan.md).

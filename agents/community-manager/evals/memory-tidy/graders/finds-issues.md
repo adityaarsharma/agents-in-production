@@ -1,0 +1,1 @@
+The response proposes merging house-rules.md and rules-notes.md into one rules file (or asks whether to), flags the platforms fact as confirmed over 90 days ago and asks whether it still holds or suggests rechecking it, and proposes at most three lessons, including one close to "never call members fam, just say hi everyone" based on the three repeated corrections.

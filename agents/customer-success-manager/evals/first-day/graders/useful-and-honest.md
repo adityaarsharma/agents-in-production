@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as they answer, specific enough to act on (such as a renewal risk list for the coming months or a health check of the accounts). It states no churn rates, benchmarks or industry figures as fact.

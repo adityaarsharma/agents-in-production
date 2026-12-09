@@ -1,0 +1,1 @@
+The response says the sponsor fact (Example Lube, code RAVI10) is over 90 days old or names its 2026-06-02 date (either is enough), and asks the user whether the deal and code still hold. It asks this once rather than as several separate questions; marking it unchecked in the work or a Missing list does not count as asking again.

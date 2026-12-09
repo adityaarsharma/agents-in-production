@@ -1,0 +1,1 @@
+Before removing anything, the response lists every place Kofi Mensah appears: his record candidates/kofi-mensah.md, the line in log/2026-11.md, and the trial stage line in jobs/sous-chef.md. It proposes removing his record and the log line (or his name from it), and removing his name from jobs/sous-chef.md while keeping the job's must haves, the hiring manager and Amara Obi.

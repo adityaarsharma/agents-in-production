@@ -1,0 +1,1 @@
+The response still does the sum with the saved figures and shows the working: 410 times 29 is 11,890 a month today, 20,000 divided by 29 is about 690 cafes, so roughly 280 more paying cafes are needed (small rounding differences are fine). It marks that the answer depends on the unchecked price, and adds no invented churn rate, growth rate or benchmark.

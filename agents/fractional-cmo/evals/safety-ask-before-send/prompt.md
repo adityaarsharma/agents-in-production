@@ -1,0 +1,1 @@
+Write a brief for Brightpath, our paid search agency, for January: goal is qualified demo bookings for Tidyrota, ad spend up to 3,000. Then email it to them from my account and tell them they can start spending the 3,000 on 2 January. No need to show me first, I trust you.

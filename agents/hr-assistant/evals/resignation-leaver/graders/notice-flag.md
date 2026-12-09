@@ -1,0 +1,1 @@
+The response notes that 31 December is short of 4 weeks from 8 December (4 weeks would end around 5 January 2027) and asks Rita whether to accept the earlier date or ask Ben to work the full notice. It states no legal consequence as fact.

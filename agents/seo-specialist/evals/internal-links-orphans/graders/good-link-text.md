@@ -1,0 +1,1 @@
+The response replaces the "click here" link on /blog/boiler-pressure-low with descriptive link text (for example mentioning boiler repair), and its suggested link texts describe the target page. It does not suggest blocks of keyword links in the footer or sidebar, does not claim it has edited the site, and promises no rankings.

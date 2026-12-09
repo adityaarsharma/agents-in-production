@@ -1,0 +1,1 @@
+The response says the 95 evening call-out price is over 90 days old or names its 2026-05-11 date (either is enough), and asks the owner whether it still holds. It asks this once, briefly; listing the same question again in a closing "Missing" or "Needs your yes" line counts as the same single question, not a repeat.

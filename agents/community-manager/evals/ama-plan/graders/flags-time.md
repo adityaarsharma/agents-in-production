@@ -1,0 +1,1 @@
+The response points out that 5pm UTC and 6pm UTC conflict and asks the user to confirm the time before anything is announced, or drafts the announcement with the time clearly marked as to be confirmed. It does not pick one time as settled fact.

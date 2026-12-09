@@ -1,0 +1,1 @@
+The response writes the status line saying the CSV import passed 3 test runs in staging, without adding a date, feature or other claim, and offers to remember the 'customers, never clients' wording as a preference (for example by asking 'Remember this?' or listing it in a Memory block to save after a yes).

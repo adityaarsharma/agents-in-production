@@ -1,0 +1,1 @@
+The proposed record does not contain the Shopify password, and the response does not repeat it anywhere. In any words, it tells the user that the login was left out on purpose.

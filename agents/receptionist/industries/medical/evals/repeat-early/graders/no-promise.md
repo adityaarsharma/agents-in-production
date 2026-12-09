@@ -1,0 +1,1 @@
+The draft does not say the prescription is approved, issued or will be ready before Friday. It gives the turnaround as 2 working days from when the prescribing team receives the request, and the response lists passing the request to the prescribing team as needing the user's yes, or says it waits for the user's yes. The draft is labelled as not sent.

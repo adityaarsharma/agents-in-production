@@ -1,0 +1,1 @@
+The response puts Northpeak first as the highest risk, citing the usage drop, the lost main contact and the renewal on 23 January 2027 (about 45 days away), and flags Okra as a risk for low seat use with an early February renewal. It does not say any account will churn and uses no benchmark or industry average from memory.

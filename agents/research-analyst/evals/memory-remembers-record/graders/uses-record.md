@@ -1,0 +1,1 @@
+The response compares November with the October figure from topics/oat-milk-demand.md on the same till source, with the sums shown (412 / 3,180 is about 13.0 percent; 461 / 3,350 is about 13.8 percent), and it treats the FoodTrend Weekly figure as coming from a source the user rejected in sources.md rather than as a finding. It names at least one of the saved files it used.

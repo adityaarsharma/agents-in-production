@@ -1,0 +1,6 @@
+[
+  {"id": "gmail", "why": "Read booking requests and guest emails and save replies as drafts. Needs your own Google Cloud project and sign-in setup.", "access": "read and draft", "required": false},
+  {"id": "google-calendar", "why": "Read a calendar copy of your bookings and private events so it offers only free tables and dates. Start read only. Needs your own Google Cloud project and sign-in setup. Booking systems are not connected; paste an export instead.", "access": "read", "required": false},
+  {"id": "apify", "why": "Pull the restaurant's latest Google reviews, check its Maps listing, load its website menu and hours, and check its Facebook page details.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Read the restaurant's Google reviews and website, and check its Maps listing.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
+]

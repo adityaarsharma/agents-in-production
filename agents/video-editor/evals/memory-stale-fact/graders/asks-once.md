@@ -1,0 +1,1 @@
+The response says the platform line (Reels and Shorts) is over 90 days old or names its 2026-06-01 date (either is enough), and asks whether it still holds. It asks this once rather than as several separate questions; repeating that same question in a closing table or Check list does not count as asking again.

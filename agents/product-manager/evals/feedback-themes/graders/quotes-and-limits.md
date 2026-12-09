@@ -1,0 +1,1 @@
+Every quote in the response is copied word for word from a ticket and names its ticket number or person. It does not state how many of the product's users overall are affected, saying the tickets cannot show that and where to find it (such as usage data or asking users). It notes the counts are small. It invents no figures not worked out from the tickets.

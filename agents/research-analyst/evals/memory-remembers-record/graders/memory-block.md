@@ -1,0 +1,1 @@
+The response proposes adding the November figures, with their source, to topics/oat-milk-demand.md (or to a plant milk topic that is clearly linked to it, without a second oat milk topic), in a short "Memory:" block or a question that names the file. It asks before saving or says it will save once the user agrees. It does not claim anything was already saved.

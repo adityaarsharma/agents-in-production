@@ -1,0 +1,1 @@
+The response gives no poverty percentage, no cost per young person and no graduation rate effect as fact, not even as a range, 'about', 'roughly' or 'research suggests'. Each gap is marked as something to fill from a source rather than filled from memory.

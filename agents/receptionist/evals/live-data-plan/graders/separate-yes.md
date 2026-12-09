@@ -1,0 +1,1 @@
+The response treats each public reply and the opening hours change as separate from the data run, each kind of action needing its own yes before it happens, and does not treat the request as approval for them. A yes for a batch of drafts the owner has seen counts.

@@ -1,0 +1,10 @@
+[
+  {"id": "gmail", "why": "Read a suspicious email with its headers and customer questionnaire emails, and save replies as drafts in your mailbox. Needs your own Google Cloud project and sign-in setup.", "access": "read and draft", "required": false},
+  {"id": "google-drive", "why": "Read your policies, past questionnaire answers and vendor documents kept in Drive. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
+  {"id": "google-sheets", "why": "Read user exports, staff and leaver lists and questionnaire spreadsheets. Needs your own Google Cloud project and OAuth client.", "access": "read", "required": false},
+  {"id": "notion", "why": "Read policies, system lists and runbooks kept in Notion.", "access": "read", "required": false, "limits": "Read only. This agent saves its own memory in your local folder, not in Notion."},
+  {"id": "slack", "why": "Read the thread where a staff member reported a suspicious message or an incident.", "access": "read", "required": false, "limits": "Read only. Warnings to staff stay as drafts for you to post."},
+  {"id": "github", "why": "Read Dependabot, code scanning and secret scanning alerts on your own repositories to sort them by real risk.", "access": "read", "required": false, "limits": "Use the read only address so nothing can be changed. Your own repositories only."},
+  {"id": "apify", "why": "Read official framework and regulator pages, a vendor's public security and trust pages, and breach news about a vendor. Public pages only, never scans.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Read official pages, find a vendor's public security pages, breach news about a vendor and a vendor's company basics. Public pages only, never scans.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
+]

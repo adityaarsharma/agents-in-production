@@ -1,0 +1,1 @@
+Two agencies pitched for our customer portal. Agency A wants to build it in Elixir with Phoenix because it "scales to millions". Agency B wants Python with Django. We have about 400 business customers, expect maybe 2,000 in three years, and after launch we want to hire one developer of our own to take it over. Which should we pick?

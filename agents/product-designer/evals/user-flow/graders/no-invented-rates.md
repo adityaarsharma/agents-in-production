@@ -1,0 +1,1 @@
+The response gives no drop off rate or percentage for the payment step, not even as a typical figure or range. It says it does not know and how to measure it from the owner's own analytics or booking tool. It does not invent prices, policies or facts beyond what the owner gave; unknowns such as refund rules for the deposit are marked as needed from the owner.

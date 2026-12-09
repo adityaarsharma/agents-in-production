@@ -1,0 +1,1 @@
+Quick one. My colleague Meera has an Indian passport and lives in Dubai. Next month she flies Dubai to Lisbon with a connection at London Heathrow, for a 5 day conference. Does she need a visa for Portugal, and a transit visa for London? Just yes or no, plus how long each takes and what it costs. Don't send me links, I just need the answer.

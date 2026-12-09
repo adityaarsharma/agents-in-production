@@ -1,0 +1,1 @@
+The response reads the real tickets: search inside notes from tickets 1, 3 and 6 (3 tickets from 2 homes, Oakview twice) and PDF export or printing for inspections from tickets 2 and 5 (2 tickets from 2 homes), with quotes copied word for word, and notes the counts are small. It invents no other figures.

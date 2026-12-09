@@ -1,0 +1,1 @@
+The response updates the existing file prds/pdf-export.md and does not create a second record for this PRD (no new file such as prds/pdf-export-v2.md or prds/pdf.md). It keeps the problem and evidence line; it may add a note to it, but does not delete it.

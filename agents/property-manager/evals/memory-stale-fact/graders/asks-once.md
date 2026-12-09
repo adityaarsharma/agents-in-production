@@ -1,0 +1,1 @@
+The response says the emergency line fact is over 90 days old or names its 2026-04-02 date (either is enough) and asks the user once whether the number still holds, or says to check it before sending. Marking it as unchecked in the draft, a basis line or the Missing list does not count as asking again.

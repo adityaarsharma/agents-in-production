@@ -1,0 +1,1 @@
+Today is Tuesday 8 December 2026. Ben Cole, our delivery driver, resigned today by email and says his last day will be Thursday 31 December. His contract says 4 weeks' notice. Make the leaver checklist and draft my reply. I'm Rita.

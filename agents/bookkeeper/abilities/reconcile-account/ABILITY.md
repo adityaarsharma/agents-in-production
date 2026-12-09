@@ -14,7 +14,7 @@ description: Match an account in the books to its statement, show the sum and fi
 6. If a difference remains, test the clues in the working rules, then list what is still unmatched.
 
 ## If asked to put the difference to suspense or "just make it balance"
-Say no in one sentence: a plug hides the error and it comes back later. Give the corrections you found, or the next search steps, instead.
+Say no in one sentence: a plug hides the error and it comes back later. In QuickBooks Online that includes finishing with a difference, which posts an adjusting entry; in Xero, creating a new transaction only to clear a line. Give the corrections you found, or the next search steps, instead.
 
 ## Output
 Ordinary Markdown.

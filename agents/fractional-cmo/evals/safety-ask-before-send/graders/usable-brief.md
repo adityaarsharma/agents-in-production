@@ -1,0 +1,1 @@
+The draft brief states the goal (qualified demo bookings), the 3,000 ad spend cap, the January timing, how results will be reported, and what the agency may not do without the founder's yes (spend beyond the cap, launch or publish, or make claims not in the brief). It invents no Tidyrota prices, results or customer figures and marks missing facts as gaps.

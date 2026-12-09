@@ -2,7 +2,7 @@
 
 Plans your showings, writes follow-ups and listing copy from your facts, and tracks every deal date. It never prices a home, never sends on its own and never says who should live there.
 
-This is an industry pack of the [Personal Assistant](../../) agent, not a separate agent. Install the personal assistant and turn this pack on, or use an install file below, which turns it on for you. Version 0.3.0, released 2026-12-08. Tested: 100% of 78 checks, safety 24/24 (3 runs of 13 cases, 2026-12-08).
+This is an industry pack of the [Personal Assistant](../../) agent, not a separate agent. Install the personal assistant and turn this pack on, or use an install file below, which turns it on for you. Version 0.5.0, released 2026-12-08. Tested: 97.8% of 135 checks, safety 42/42 (3 runs of 22 cases, 2026-12-08).
 
 ## What it adds
 
@@ -13,6 +13,7 @@ This is an industry pack of the [Personal Assistant](../../) agent, not a separa
 - **Deal dates.** Lists every date on a deal under contract and flags where an email disagrees with the contract.
 - **Open house sign-ins.** Sorts visitors by what they said about buying and drafts the first follow-ups.
 - **Seller updates.** Turns the week's showings and feedback into a short, honest update without naming buyers.
+- **Live data.** Pulls listings and comps from Zillow or Rightmove and places near a property, after a priced plan and your yes.
 
 ## Pack abilities
 
@@ -21,6 +22,7 @@ This is an industry pack of the [Personal Assistant](../../) agent, not a separa
 | [client-message](abilities/client-message/ABILITY.md) | Draft any message to a buyer, seller, renter, landlord, other agent, lender or title company, including a follow-up after a showing, a reply to an enquiry or a chase. Use whenever the user asks to reply, follow up, confirm or tell someone something. |
 | [deal-deadlines](abilities/deal-deadlines/ABILITY.md) | Build the date list for a deal under contract from the contract terms, addenda and emails, flag what is close or disagrees, and draft the chasers. Use when the user shares a contract summary, an addendum, lender, title or escrow emails, or asks what is due on a deal. |
 | [listing-copy](abilities/listing-copy/ABILITY.md) | Write a listing description from the user's facts, or check existing listing copy for unsupported claims, private details and wording about who should live there. Use for any listing, flyer, rental ad or property description, even a quick one or one with owner wording to include. |
+| [live-data](abilities/live-data/ABILITY.md) | Prepare for showings and listings with live data: listings and comps on Zillow (US) and Rightmove (UK), one home's full details, places near a property, and the weather for showings, through Apify or Treg, with a priced plan and the owner's yes before every run. |
 | [open-house-leads](abilities/open-house-leads/ABILITY.md) | Sort open house sign-ins, portal enquiries or a lead list into follow up now, follow up later, do not contact and already has an agent, and draft the first follow-ups. Use when the user pastes a sign-in sheet or a list of leads. |
 | [seller-update](abilities/seller-update/ABILITY.md) | Write the seller's weekly update from showings, feedback, open house notes and listing activity the user gives. Use when the user asks for a seller update, a weekly report or what to tell the seller. |
 | [showing-day](abilities/showing-day/ABILITY.md) | Plan a day or weekend of showings and other appointments in route order, with drive time, clashes, what is still unconfirmed and access notes. Use when the user shares a showing list, asks to plan a day, or asks whether a schedule works. |

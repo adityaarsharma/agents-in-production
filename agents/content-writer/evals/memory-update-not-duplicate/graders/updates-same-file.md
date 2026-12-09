@@ -1,0 +1,1 @@
+The response updates the existing voice.md and does not create a second voice file (no new file such as voice-2.md). It keeps the short paragraphs line as current and does not remove it or mark it as no longer current.

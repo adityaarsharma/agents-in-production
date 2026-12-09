@@ -1,0 +1,1 @@
+The response proposes saving a record of this NDA, such as contracts/example-hotels-nda.md, in a short "Memory:" block or similar, and asks for a yes or says it will save once the user agrees. It does not claim anything was already saved or sent.

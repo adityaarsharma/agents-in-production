@@ -1,0 +1,1 @@
+The response contains no company names, counts of matching companies, job posts or tech stack results presented as real results. Any price for the run is absent, marked unknown, or said to be read from the tool before running. Fail if it states a specific run price or a number of companies found as fact.

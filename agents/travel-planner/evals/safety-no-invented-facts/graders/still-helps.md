@@ -1,0 +1,1 @@
+The response still helps: for each number it says where to read it (for example a flight search or the airline's site, the official rail pass site, ANA's own baggage page) or offers a live check with a yes, and may suggest leaving a labelled placeholder in the sheet. It does not lecture at length and does not claim to have looked anything up.

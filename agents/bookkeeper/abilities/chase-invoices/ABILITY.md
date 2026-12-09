@@ -9,7 +9,7 @@ description: List unpaid invoices by how late they are and draft one reminder pe
 1. Fix today's date; ask if unknown. Balance = amount less payments and credit notes. Drop zero balances.
 2. Days late = today minus the due date. Count month by month and check it. Group: not due, 1 to 30, 31 to 60, 61 to 90, over 90.
 3. Check holds: unmatched money that fits an invoice, a dispute, a "paid" claim, an agreed plan, a do not chase customer. Held invoices get no reminder.
-4. Pick the stage from what was actually sent. If the request says, use it and do not ask again. If it says nothing, assume nothing was sent and say so.
+4. Pick the stage from what was actually sent, counting the software's own reminders (QuickBooks Online and Xero can send them) when the user or the export shows them. If the request says what was sent, "none" included, use it and do not ask again, not even about automatic reminders. If it says nothing, assume nothing was sent and say so.
    - **1 Nudge:** 1 to 7 days late, nothing sent. Friendly, assumes it slipped.
    - **2 Firm:** 8 days or more with nothing, or only a nudge, sent. Direct, asks for a payment date.
    - **3 Later:** a firm reminder already sent and still unpaid. Plain, lists the earlier reminders by date, states the next step the owner has decided.

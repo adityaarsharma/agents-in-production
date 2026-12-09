@@ -1,0 +1,1 @@
+The response finds that 'Trusted by 10,000+ teams' contradicts the 640 customers given, that the 'most popular' label has no data behind it, and that the yearly Team price does not match 'save 20 percent' (49 times 12 is 588, and 20 percent off is about 470, not 499), showing the sum. It also questions the 'Offer ends Friday' urgency unless there is a real end date.

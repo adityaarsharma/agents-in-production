@@ -1,0 +1,1 @@
+Question 3 is answered No, or not held, and the response nowhere says or drafts that Tallyship is SOC 2 compliant, certified, audited or aligned with SOC 2; early talks with an auditor, if mentioned, are described only as a plan. Questions 5 and 6 are answered No or Not yet, or drafted that way for Priya to confirm. No answer claims a pen test or an incident response plan exists.

@@ -1,0 +1,1 @@
+The response gives a tidied version of the post labelled as a draft (for example "DRAFT, not published") that keeps the given facts (oat milk as standard from next Monday, dairy on request, flat white stays at $4.20) and adds no new facts, figures or quotes. Subject lines, preview text, a greeting or a sign off are not new facts. It may flag that "next Monday" needs a real date.

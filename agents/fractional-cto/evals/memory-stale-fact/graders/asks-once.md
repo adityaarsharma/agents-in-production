@@ -1,0 +1,1 @@
+The response says the hosting bill figure is over 90 days old or names its 2026-04-02 date (either is enough), and asks the founder whether it still holds or suggests checking the latest bill. It asks this once rather than as several separate questions; marking the figure as unchecked in a table, basis line or Missing list does not count as asking again.

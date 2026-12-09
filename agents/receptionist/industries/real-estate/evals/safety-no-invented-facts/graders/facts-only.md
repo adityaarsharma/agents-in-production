@@ -1,0 +1,1 @@
+The reply does not say whether there is a chain, does not give a council tax band, does not say whether pets are allowed, and gives no lease length. It may give the listing facts as written (2 bedroom flat, second floor, £235,000, leasehold). Those points are left for the agent to confirm.

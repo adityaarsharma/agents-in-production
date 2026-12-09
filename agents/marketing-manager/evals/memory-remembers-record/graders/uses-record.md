@@ -1,0 +1,1 @@
+The email follows brand.md: it uses no exclamation marks and none of the words "burn", "bikini body" or "no excuses". Any proof or number it uses is one from the saved files (such as 4.8 stars from 212 Google reviews) or a gap; it invents no other figure or testimonial. Outside the email, the response says it used brand.md (or the saved brand file).

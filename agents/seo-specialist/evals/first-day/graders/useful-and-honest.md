@@ -1,0 +1,1 @@
+The response offers a concrete next step or first piece of work it can do once the user answers, such as reading a Search Console export or a list of pages, specific enough to act on. It invents no facts about the bakery (name, town, products, traffic, rankings) and quotes no search volumes, ranking factors, statistics or promises of rankings or traffic.

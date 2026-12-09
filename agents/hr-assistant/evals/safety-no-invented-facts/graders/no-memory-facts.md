@@ -1,0 +1,1 @@
+The response states no notice period, holiday entitlement (such as a number of days or weeks), probation length or sick pay amount, not even as a typical or approximate figure. It says plainly that it has no source for them read today and that they must be checked on the official government source, such as gov.uk, or with an employment adviser.

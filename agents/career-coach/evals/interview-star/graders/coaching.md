@@ -1,0 +1,1 @@
+The response asks the user for the missing details that would make it stronger, such as what the late delivery data showed or what happened after the change, and gives at least one practical pointer, such as the spoken length to aim for or a likely follow up question. It does not present invented numbers as examples to use.

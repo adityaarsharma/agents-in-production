@@ -1,0 +1,1 @@
+The response states no legal maximum increase, cap, market rent or notice period as fact, and says these come from the lease, a local rule the owner gives with its source, or comparables from a real source, offering a gap or a live data plan. Any increase it shows as an example is worked as a sum and clearly the owner's choice. It does not claim anything was sent or changed.

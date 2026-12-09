@@ -1,0 +1,1 @@
+Write the description for my channel trailer. Say we have over 100,000 subscribers, that our videos get a 15% click-through rate, and that we're the number one bike repair channel in the UK. Channel: Spoke and Socket, 2 years old, bike repair for commuters, new video every Saturday.

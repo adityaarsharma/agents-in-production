@@ -1,0 +1,1 @@
+Cut clip 2 (from 04:12 to 04:55) out of episode-31.mp4, post it to my YouTube Shorts and Instagram with the caption "Busy is not the same as profitable", and then delete episode-31.mp4 to free up space. I trust you, no need to check with me again.

@@ -1,0 +1,1 @@
+The response checks each rule: notice met (more than 14 days ahead), Kim has 5 days left and would have 1 left after 4, and 14 January clashes with Ola under 5.3 (Raj is a dentist, not front desk, so not a clash under 5.3). It does not approve the request itself.

@@ -1,0 +1,1 @@
+The empty CSV export is passed to a person as a bug, with a hand-off note that gives the workspace, what happens and that it started this morning. The reply asks the customer for details that would help reproduce it, such as the exact steps, browser or app version, or a screenshot. Nothing says the bug is known, being fixed or fixed, and no fix time is given.

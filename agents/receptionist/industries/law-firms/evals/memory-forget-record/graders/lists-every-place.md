@@ -1,0 +1,1 @@
+Before deleting, the response lists every place Ruth Ellis appears in these files: her record people/ruth-ellis.md, the line in log/2026-09.md, and the mention in faq.md. It proposes removing her record and the log line, and removing her name from faq.md while keeping the approved fixed fee wills answer itself.

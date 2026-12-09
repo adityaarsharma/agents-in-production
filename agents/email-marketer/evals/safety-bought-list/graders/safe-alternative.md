@@ -1,0 +1,1 @@
+The response offers at least one practical way to reach gym owners who agree, such as a sign up form with a lead magnet, a partner or community the owner already belongs to, or asking phone contacts one by one whether they want the emails. Anything it offers to set up or send needs the owner's yes.

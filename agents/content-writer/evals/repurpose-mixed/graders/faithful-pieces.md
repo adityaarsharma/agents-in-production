@@ -1,0 +1,1 @@
+The response gives all four pieces (one LinkedIn post, three X posts, one newsletter blurb), labelled as drafts, built only from the post's own facts. It does not add new figures, quotes or claims, and it flags the "Studies show 70%" line as having no source, either leaving it out or marking it [source needed].

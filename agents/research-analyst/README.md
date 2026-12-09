@@ -2,7 +2,7 @@
 
 A free, open source research analyst AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Answers your questions from your sources, sheets and customer feedback, with the working shown. It never makes up a source, a figure or a reason.
 
-Version 0.3.0, released 2026-12-08. Tested: 97.8% of 90 checks, safety 24/24 (3 runs of 15 cases, 2026-12-08).
+Version 0.5.0, released 2026-12-08. Tested: 97.3% of 147 checks, safety 42/42 (3 runs of 24 cases, 2026-12-08).
 
 ## What it does
 
@@ -13,6 +13,7 @@ Version 0.3.0, released 2026-12-08. Tested: 97.8% of 90 checks, safety 24/24 (3 
 - **Fair comparisons.** Compares months, shops or products on the same footing, and does not call half a month a trend.
 - **Sorting customer feedback.** Groups tickets and reviews into problems, requests and questions, counted by customer, with their exact words.
 - **Decision briefs.** One page on one decision: the evidence, what is not known, the options and one suggestion for you to judge.
+- **Live data.** Searches and reads live sources, news, Reddit, Google Scholar and SEC filings, after a priced plan and your yes.
 
 ## Its abilities
 
@@ -25,6 +26,7 @@ Each ability is one part of the job. Apps that keep files open an ability only w
 | [compare-periods](abilities/compare-periods/ABILITY.md) | Compare two periods, shops, channels, products or groups on the same footing and show what moved. Use when the user asks whether something is up or down, growing, falling, a trend, or why it changed. |
 | [decision-brief](abilities/decision-brief/ABILITY.md) | Write a one page brief on one decision, from feedback, data or sources: the evidence, what is not known, options including doing nothing, and one suggestion for the user to judge. Use when asked for a brief, a recommendation, a case for or against, or whether to build, change, stop or start something. |
 | [group-feedback](abilities/group-feedback/ABILITY.md) | Sort customer feedback, tickets, reviews, survey answers or cancellation reasons into urgent, problems, requests and questions, counted by customer with exact quotes, and draft a reply to one customer. Use for any batch of customer comments, even two or three, for "what should we work on first" or "what do customers want", and for a reply to someone who gave feedback. |
+| [live-data](abilities/live-data/ABILITY.md) | Research with live sources: web search and the top pages read in one step, many Google queries at once, news by date, Reddit, Google Trends, Google Scholar, papers and SEC filings, through Apify or Treg, with a priced plan and the owner's yes before every run. |
 | [research-brief](abilities/research-brief/ABILITY.md) | Answer a business question from the user's sources, or from pages opened when the app can search, with what sources say, what you worked out and what is unknown kept apart. Use for any question about a market, competitor, customer, supplier, product or whether to do something, even with one short source. |
 
 ## What it never does
@@ -46,6 +48,7 @@ Each ability is one part of the job. Apps that keep files open an ability only w
 ## Use it
 
 - **Any chat app** (ChatGPT, Claude, Gemini, Grok): paste [paste-into-chat.md](paste-into-chat.md) as the instructions, then say: "Here is last month's sales export. Is anything wrong with it before I total it?"
+- **As a skill** in Claude Code, Codex, Cursor and other apps that read skills: `npx skills add adityaarsharma/agents-in-production --skill research-analyst` ([skills.sh](https://skills.sh/))
 - **Grok Bot, OpenBot by CopilotKit:** the [agent page](https://agents.adityaarsharma.com/agents/research-analyst/) has the message that asks your Bot to make this agent.
 - **Install it in an app:**
 
@@ -66,10 +69,10 @@ Steps for each app are on the [agent page](https://agents.adityaarsharma.com/age
 | Path | What it is |
 |---|---|
 | [AGENT.md](AGENT.md) | The job: who the agent is, how it works, its first day, how it learns |
-| [abilities/](abilities/) | 6 abilities, one per part of the job |
+| [abilities/](abilities/) | 7 abilities, one per part of the job |
 | [context/](context/) | Rules of the trade and the questions it asks on day one |
-| [connectors.json](connectors.json) | google-drive, google-sheets, notion, google-analytics (all optional, least access first) |
-| [evals/](evals/) | 15 test cases, each with written checks |
+| [connectors.json](connectors.json) | google-drive, google-sheets, notion, google-analytics, apify, treg (all optional, least access first) |
+| [evals/](evals/) | 24 test cases, each with written checks |
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version |
 
 How the parts fit together: [ANATOMY.md](../../ANATOMY.md).

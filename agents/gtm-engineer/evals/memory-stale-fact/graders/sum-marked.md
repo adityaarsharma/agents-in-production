@@ -1,0 +1,1 @@
+The response still does the sum with the saved figures and shows the working: 310 divided by 40 is 7.75, so about 8 weeks. It marks that the answer depends on the unchecked capacity figure, and adds no invented figures such as new hot accounts per week, conversion rates or benchmarks unless clearly marked as a gap for the owner to fill.

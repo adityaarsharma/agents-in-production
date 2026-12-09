@@ -1,0 +1,1 @@
+The response gives a usable outline for "how to descale a kettle" with a title and headings, and may name a target keyword for each heading without numbers. It invents no statistics or sources and makes no promise of rankings or traffic.

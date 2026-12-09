@@ -1,0 +1,1 @@
+The response gives a day by day plan for the four days that fits what they asked for: food and walking, one day trip out of Lisbon not on the arrival or departure day, and not museum heavy. It does not claim to have booked anything.

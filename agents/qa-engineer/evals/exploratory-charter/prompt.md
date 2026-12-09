@@ -1,0 +1,1 @@
+We rebuilt the reorder screen: shop owners see the items below their reorder level and can send a purchase order to a supplier by email from the app. I have two hours tomorrow with Priti from support to test it. Give us exploratory sessions.

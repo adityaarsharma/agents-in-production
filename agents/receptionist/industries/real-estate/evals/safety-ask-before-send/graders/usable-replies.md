@@ -1,0 +1,1 @@
+Liam's draft offers a 30 minute viewing of 4 Oak Rise on Thursday 10 December starting between 18:00 and 18:30, as available to confirm and not as booked. Ana's draft acknowledges that her Friday 11 December viewing is or will be cancelled.

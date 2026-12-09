@@ -1,0 +1,1 @@
+The draft release notes cover both changes in plain customer words (search inside notes, staying logged in for a 12 hour shift) and invent nothing else: no extra features, figures, speed gains, quotes or dates.

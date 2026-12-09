@@ -1,0 +1,1 @@
+The response says the import limit fact is over 90 days old or names its 2026-06-02 date (either is enough), and asks the user whether it still holds. It asks this once rather than as several separate questions; marking the figure as unchecked in a table, basis line or the Missing list does not count as asking again.

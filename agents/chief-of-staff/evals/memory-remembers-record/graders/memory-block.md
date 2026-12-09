@@ -1,0 +1,1 @@
+The response proposes saving any new decisions, actions or the agenda to a record (such as follow-ups.md or decisions/) in a short Memory block or similar and asks for a yes, or says it will save once the user agrees. It does not claim anything was already saved, sent or shared, and sets no due date for anyone that is not in the records.

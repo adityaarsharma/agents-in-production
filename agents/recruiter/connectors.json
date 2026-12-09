@@ -3,5 +3,7 @@
   {"id": "gmail", "why": "Read candidate and staff emails and save replies as drafts in your mailbox. Needs your own Google Cloud project and sign-in setup.", "access": "read and draft", "required": false},
   {"id": "google-calendar", "why": "Read the panel's calendars to find interview times. Start read only; booking needs write access and your yes for each interview. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
   {"id": "google-drive", "why": "Read your staff handbook, job ads and applications kept in Drive. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
-  {"id": "slack", "why": "Read staff questions asked in Slack. Posting an answer needs write access and your yes for each post. Needs a registered Slack app and approval from your Slack admin.", "access": "read", "required": false}
+  {"id": "slack", "why": "Read staff questions asked in Slack. Posting an answer needs write access and your yes for each post. Needs a registered Slack app and approval from your Slack admin.", "access": "read", "required": false},
+  {"id": "apify", "why": "Pull public job ads from LinkedIn, Indeed and Glassdoor to see who is hiring and what they pay.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Search job postings and LinkedIn jobs, and read salary benchmarks for a title and country.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
 ]

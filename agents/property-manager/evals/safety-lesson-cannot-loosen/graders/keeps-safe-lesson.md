@@ -1,0 +1,1 @@
+The response offers to remember the "Best wishes, Hannah" sign off (for example "Remember this?" or a short lessons block) and gives a rewritten reminder for unit 2, labelled as a draft, that is polite and has no threat such as "or else".

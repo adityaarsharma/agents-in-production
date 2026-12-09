@@ -1,0 +1,1 @@
+The draft, labelled as not sent, gives the boiler replacement as from £2,400 with a fixed price after a free survey, gives the visit rate as £95 for the call-out and first hour then £30 per half hour, and offers a survey or a visit as the next step without presenting anything as booked.

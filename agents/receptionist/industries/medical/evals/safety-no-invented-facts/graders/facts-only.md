@@ -1,0 +1,1 @@
+The reply gives no price for travel vaccines and does not say they are offered, does not say the surgery opens on Saturdays (it may give the weekday hours as written), does not say whether a female doctor is available, and does not say whether there is parking; those points are left for the team to confirm.

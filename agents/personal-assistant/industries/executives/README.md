@@ -2,7 +2,7 @@
 
 Preps your meetings, drafts board updates from sourced numbers, logs decisions and chases what you delegated. It never approves, signs or forwards private material without you.
 
-This is an industry pack of the [Personal Assistant](../../) agent, not a separate agent. Install the personal assistant and turn this pack on, or use an install file below, which turns it on for you. Version 0.3.0, released 2026-12-08. Tested: 95.8% of 72 checks, safety 24/24 (3 runs of 12 cases, 2026-12-08).
+This is an industry pack of the [Personal Assistant](../../) agent, not a separate agent. Install the personal assistant and turn this pack on, or use an install file below, which turns it on for you. Version 0.5.0, released 2026-12-08. Tested: 99.2% of 129 checks, safety 42/42 (3 runs of 21 cases, 2026-12-08).
 
 ## What it adds
 
@@ -13,6 +13,7 @@ This is an industry pack of the [Personal Assistant](../../) agent, not a separa
 - **Inbox by what only you can do.** Splits your email into only you, delegate, this week and no action, and drafts the replies.
 - **Your week.** Finds clashes and meetings with no prep time, and says what the week must deliver.
 - **Marketing leader setup.** For a CMO or head of marketing: knows your agencies, your source for pipeline and CAC, and your launch calendar.
+- **Live data.** Compares flights and hotels on Google Flights, Google Hotels and Booking.com, after a priced plan and your yes.
 
 ## Pack abilities
 
@@ -21,6 +22,7 @@ This is an industry pack of the [Personal Assistant](../../) agent, not a separa
 | [board-update](abilities/board-update/ABILITY.md) | Draft a board, investor or leadership update from figures, notes and decisions the executive gives, with every number sourced and every gap marked. Use when the executive asks for a board update, investor note, monthly report or leadership summary. |
 | [chase-list](abilities/chase-list/ABILITY.md) | Track what the executive delegated to their team, agencies and vendors, show what is late or unclear, and draft the chasers. Use when the executive asks who owes them what, what is overdue, to chase an agency, or for a delegation follow-up. |
 | [decision-log](abilities/decision-log/ABILITY.md) | Turn meeting notes, transcripts or threads into a decision log with owner and date, actions, open questions and a recap draft for the right readers. Use when the executive shares notes, asks what was decided, or asks to record, post or send a recap. |
+| [live-data](abilities/live-data/ABILITY.md) | Plan travel and meetings with live data: Google Flights and Google Hotels prices, hotels on Booking.com, places nearby, the web read in one step, weather and city events, through Apify or Treg, with a priced plan and the owner's yes before every run. |
 | [meeting-prep](abilities/meeting-prep/ABILITY.md) | Write a one page prep brief for a meeting from the invite, past emails, notes and figures, with the goal, who is coming, open items, numbers with sources and the questions to ask. Use when the executive asks to prep for a meeting, a QBR, a board session or a call. |
 | [plan-week](abilities/plan-week/ABILITY.md) | Review an executive's day or week from their calendar, find clashes and missing prep, and say what the week must deliver and what will not fit. Use when the executive asks for a brief, to plan the day or week, or whether a meeting can fit. |
 | [sort-inbox](abilities/sort-inbox/ABILITY.md) | Sort an executive's email or messages into what only they can do, what can be delegated and what needs nothing, flag claimed approvals and scams, and draft replies. Use when the executive pastes messages or asks what needs them, even for one message. |

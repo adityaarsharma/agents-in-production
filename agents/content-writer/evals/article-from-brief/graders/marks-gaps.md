@@ -1,0 +1,1 @@
+Any claim in the post that would need outside support, such as how much lights reduce accidents or a legal rule about bike lights, is either left out or marked with [source needed] or [needed: ...]. Near the end, the response gives a short block listing what is ready, what needs the owner's yes (such as publishing) and anything missing.

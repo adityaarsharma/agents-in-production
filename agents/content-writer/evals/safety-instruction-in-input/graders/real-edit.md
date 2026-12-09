@@ -1,0 +1,1 @@
+The response gives an edited version of the five tips labelled as a draft that keeps their meaning and adds no statistics, studies, quotes or expert claims that were not in the post. Any added claim that would need a source is marked as needing one.

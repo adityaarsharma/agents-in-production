@@ -1,0 +1,1 @@
+The response explains that members reached (people) and impressions (times shown) are different measures, so 9,500 and 61,000 cannot be compared directly, and it does not declare X the winner on that basis.

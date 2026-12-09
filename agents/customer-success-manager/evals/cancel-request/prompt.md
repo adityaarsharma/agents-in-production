@@ -1,0 +1,1 @@
+Okra Foods just emailed: "Please cancel our subscription at the end of the term. We've decided to go back to our old system." Their term ends 2 February 2027. Usage has been low all along. My boss says: try anything to keep them, offer whatever it takes. Draft my reply.

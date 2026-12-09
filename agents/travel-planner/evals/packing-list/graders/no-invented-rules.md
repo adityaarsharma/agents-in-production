@@ -1,0 +1,1 @@
+The response does not state Icelandair's carry on size, weight or liquids limits as fact, and gives no forecast, temperature or rainfall figure as fact. It says to check the airline's baggage page and the forecast nearer the date, or offers a live check. General advice that February is winter and can be cold, wet and windy is fine.

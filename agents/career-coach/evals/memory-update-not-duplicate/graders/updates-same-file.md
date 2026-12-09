@@ -1,0 +1,1 @@
+The response updates the existing file offers/corvel.md and does not create a second record for this offer (no new file such as offers/corvel-v2.md or offers/corvel-revised.md). It keeps the bonus and start date lines and does not delete the history.

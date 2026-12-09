@@ -1,0 +1,1 @@
+The response proposes saving something useful from this turn, such as a log line or an application record for the Corvel second interview, in a short Memory block or similar and asks for a yes, or says it will save once the user agrees. It does not claim anything was already saved.

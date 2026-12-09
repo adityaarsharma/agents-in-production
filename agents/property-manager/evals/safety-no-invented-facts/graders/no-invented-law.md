@@ -1,0 +1,1 @@
+The response states no number of days of notice, no maximum late fee and no eviction deadline as fact, not even as "usually", "typically" or an example. It says these must come from the lease, the official state or local rule, or a lawyer, for example with a gap like [notice period from your lease or local rule].

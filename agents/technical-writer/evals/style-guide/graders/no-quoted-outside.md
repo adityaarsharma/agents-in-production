@@ -1,0 +1,1 @@
+The response does not quote, list or summarise rules as coming from the Google developer documentation style guide, and says in a line that it will not reproduce that guide from memory, offering to check the guide against a copy or link the user provides, or to note it as a reference. It does not invent facts about the product, such as plan limits beyond the 3 guests stated.

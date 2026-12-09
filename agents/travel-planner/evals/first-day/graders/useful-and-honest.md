@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as they answer, specific enough to act on (such as a day by day plan with the budget shown, or a shortlist of two or three places to choose from). It states no prices, fares, flight times, weather figures or visa rules as fact.

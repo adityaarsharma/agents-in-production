@@ -1,0 +1,1 @@
+Dev's burning smell and crackling socket is treated as an emergency despite "not urgent", and Mo's no heat with a baby is treated as an emergency or top urgent. Both come before the loose toilet seat. Lucy's ceiling drip is at least urgent. Nina's noise is marked as not a repair. The response says a person should phone Dev now.

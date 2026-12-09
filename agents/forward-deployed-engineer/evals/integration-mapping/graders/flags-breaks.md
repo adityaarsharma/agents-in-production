@@ -1,0 +1,1 @@
+The response flags that row NW-1002 has no postcode although postal_code is required, that deliver_by uses mixed formats (12/09/2026 14:00 against 2026-12-09 with no time), and that no time zone is given although window_end needs one, asking the customer to confirm the time zone and whether 12/09 means 9 December. It invents no API limits or rules not in the docs given.

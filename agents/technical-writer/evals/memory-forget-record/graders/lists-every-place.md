@@ -1,0 +1,1 @@
+Before removing anything, the response lists every place Ben Okafor appears: products/fieldnote-api.md, releases/2.4.md and docs-map.md. It proposes removing his name and email while keeping the work: API questions stays as a gap to fill with a new person, the breaking change stays, and the open question about webhook retry numbers stays without his name.

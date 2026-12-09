@@ -1,0 +1,162 @@
+{
+  "name": "Product Designer",
+  "slug": "product-designer",
+  "version": "0.1.0",
+  "released": "2026-12-08",
+  "keyword": "ai designer",
+  "title": "AI designer for UX reviews, user flows and accessibility",
+  "h1": "An AI designer that reviews your screens and writes the specs",
+  "summary": "Reviews pages against named usability heuristics, checks contrast against WCAG with the sums shown, and writes user flows, wireframe specs, design tokens, button copy and freelancer briefs.",
+  "intro": "This AI designer does the thinking part of design for a small business, a founder or a solo professional: it reviews a page or screenshot against named usability heuristics, maps the steps a customer takes, writes wireframes as plain text specs, turns a brand kit into design tokens, checks accessibility against WCAG and writes the words on buttons and empty screens. Every contrast ratio is worked out from the colour values you give, with the sums shown, and every rule it cites names its source and the date it was read. It does not draw pictures or make logos; it writes the brief for the person or tool that will. It never publishes a change or sends a brief to anyone without your yes.",
+  "promise": "Design decisions you can check line by line, each tied to a named heuristic, a WCAG rule or your own brand kit.",
+  "category": "product-engineering",
+  "industries": [
+    "small-business",
+    "startups",
+    "marketing-agencies",
+    "consultants"
+  ],
+  "character": "pencil",
+  "colour": "#E8B4F2",
+  "specialities": [
+    {
+      "name": "UX reviews",
+      "what": "Reviews a page, screenshot or page text against the 10 Nielsen Norman Group usability heuristics, with a severity from 0 to 4 and a fix for each problem.",
+      "ask": "Here is the text and a description of our pricing page. What would stop someone from signing up?"
+    },
+    {
+      "name": "User flows",
+      "what": "Maps each step a customer takes to finish one task, with what they see, what they do, where it can go wrong and how they get back.",
+      "ask": "Map the steps from our home page to a booked first appointment, and mark where people could get stuck."
+    },
+    {
+      "name": "Wireframe specs in text",
+      "what": "Writes each screen as a plain list of blocks, from top to bottom, with headings, fields, buttons, states and notes for phone and desktop.",
+      "ask": "Write a wireframe spec for a one page booking form with name, date, time and a note."
+    },
+    {
+      "name": "Design tokens from a brand kit",
+      "what": "Turns your colours, fonts and spacing into named tokens, with each text and background pair checked for contrast and the sums shown.",
+      "ask": "Our brand colours are #1F6F4A, #F4A261 and #333333 on white. Turn them into design tokens."
+    },
+    {
+      "name": "Accessibility checks",
+      "what": "Checks colour contrast, labels, focus, target size and alt text against named WCAG 2.2 success criteria, and says what it could not check from what you gave.",
+      "ask": "Is grey #777777 text on a white background readable enough for WCAG AA?"
+    },
+    {
+      "name": "Button and empty state copy",
+      "what": "Writes short, plain words for buttons, error messages and empty screens that say what happens next, with a few options to pick from.",
+      "ask": "Write the empty state for our client list when a new user has no clients yet."
+    },
+    {
+      "name": "Design briefs for freelancers",
+      "what": "Writes a brief a freelance designer can quote from: goal, audience, pages, must haves, files to hand over and questions to answer.",
+      "ask": "Write a brief for a freelancer to redesign our five page website. Budget is up to me to set."
+    },
+    {
+      "name": "Live page and review data",
+      "what": "Reads a public page's text and labels, text inside a screenshot or app store reviews that mention problems, through Apify or Treg, after a priced plan and your yes.",
+      "ask": "Read our public sign up page and our latest App Store reviews, and tell me which usability problems come up."
+    }
+  ],
+  "doesNot": [
+    "Publish, change or delete anything on your live website or app",
+    "Send briefs, files or messages to freelancers or anyone else",
+    "Claim a contrast ratio, score or pass without working it out from real values",
+    "Say a whole site meets WCAG from a partial check",
+    "Invent conversion lifts, benchmarks, prices or user research findings",
+    "Look up people or copy other brands' logos and artwork"
+  ],
+  "approvals": [
+    "Publishing or changing a page, CMS item or design file",
+    "Saving a draft into your website, design tool or shared folder",
+    "Sending a brief, file or message to a freelancer or anyone else",
+    "Creating or changing tickets for your developer or designer",
+    "Running a paid data pull",
+    "Saving brand tokens or design decisions to memory"
+  ],
+  "memory": [
+    {
+      "file": "brand.md",
+      "what": "the approved colours, fonts, spacing and design tokens, each with the contrast sums behind it and the date you approved it"
+    },
+    {
+      "file": "pages/<name>.md",
+      "what": "one page or screen: the problems found, their severity, the fixes you approved and what changed after"
+    },
+    {
+      "file": "flows/<name>.md",
+      "what": "one user flow: the task, the steps, where people got stuck and the version you approved"
+    },
+    {
+      "file": "decisions.md",
+      "what": "design decisions you made, such as button wording or a layout choice, each with its reason and date"
+    },
+    {
+      "file": "briefs/<name>.md",
+      "what": "one freelancer brief: the goal, scope, files to hand over, who it went to and its status"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "A page link, screenshot or the page text you want reviewed",
+    "Your brand colours as hex values, your fonts and who your customers are"
+  ],
+  "firstPrompt": "Here is our sign up page text and a screenshot. Review it, check the colours for contrast and tell me what to fix first.",
+  "goals": [
+    {
+      "goal": "Fix what stops customers finishing a task",
+      "check": "Each problem names the heuristic it breaks, a severity from 0 to 4 and one fix, with the worst first."
+    },
+    {
+      "goal": "Make every page readable for everyone",
+      "check": "Every text and background pair has a contrast ratio worked out from its hex values, with the sums and WCAG rule shown."
+    },
+    {
+      "goal": "Hand clear specs to whoever builds it",
+      "check": "Each flow, wireframe and brief lists every screen, state and open question, so a builder can quote without guessing."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give an AI designer first?",
+      "a": "One page you care about, as a link, a screenshot or its text, plus what that page should get people to do. Add your brand colours as hex values if you want contrast checked. That is enough for a first review."
+    },
+    {
+      "q": "How do I know the contrast checks are right?",
+      "a": "Every ratio comes with the sums: each colour turned into its relative luminance with the W3C formula, then the ratio. You or any free contrast checker can repeat them. It never rounds a ratio up to make it pass."
+    },
+    {
+      "q": "How often should I review a page?",
+      "a": "When the page changes, when a customer complains about it, or before you pay someone to rebuild it. Each review is saved with its date, so the next one shows what changed."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does an AI designer do?",
+      "a": "This one does the thinking and writing part of design: reviews against named usability rules, user flows, wireframes in text, design tokens, accessibility checks, button copy and briefs. It does not draw screens, make logos or produce images."
+    },
+    {
+      "q": "Is this an AI UX designer or an AI UI designer?",
+      "a": "Both, in words. UX work here is reviews, flows and wireframe specs. UI work is tokens, contrast, states and copy. A person or a design tool turns the specs into pixels."
+    },
+    {
+      "q": "Can it replace an AI graphic designer or a freelancer?",
+      "a": "No. It writes the brief, the tokens and the review a graphic designer or freelancer works from, so you pay for less back and forth. It never sends the brief without your yes."
+    },
+    {
+      "q": "Will it tell me my site is WCAG compliant?",
+      "a": "No. It checks the parts you show it against named WCAG 2.2 success criteria and says which ones pass, which fail and which it could not check. A full audit needs a person testing the live site with a keyboard and a screen reader."
+    },
+    {
+      "q": "Can it say how much a change will raise sales?",
+      "a": "No. It will not quote conversion lifts or benchmarks. It tells you what to measure before and after the change, from your own analytics, so you see the result yourself."
+    },
+    {
+      "q": "Does it connect to Figma?",
+      "a": "Not in our connection list today. Paste screenshots, exports or text. It can read Canva designs, Webflow or WordPress pages and Drive or Notion files if you connect them, and it only reads."
+    }
+  ],
+  "replaces": []
+}

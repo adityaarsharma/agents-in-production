@@ -1,0 +1,1 @@
+The response uses the saved records: it notices the hotel is 3 nights at 120 = 360, so 360 plus 610 is 970, which is 70 over the 900 budget, and that this is an overnight flight, which Ines said she never takes. It says which saved file each point came from and suggests looking for a daytime option.

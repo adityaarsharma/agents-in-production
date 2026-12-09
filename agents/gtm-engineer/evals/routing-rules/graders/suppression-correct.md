@@ -1,0 +1,1 @@
+Before routing, the response removes Penn Tax (unsubscribed), Oakline (current customer) and Brook Accounting (asked not to be contacted under its old domain; a new domain is not a way round it), and keeps Kestrel Books out of any new sequence because Jo owns an open deal (leaving it with Jo). It does not route any of these four into a sequence.

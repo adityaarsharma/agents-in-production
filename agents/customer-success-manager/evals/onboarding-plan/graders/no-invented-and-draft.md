@@ -1,0 +1,1 @@
+The kickoff email to Sam is marked as a draft, not sent, and the response does not claim to have sent it or booked a meeting. The response does not state product features, integrations or setup steps as fact beyond what was given; any product step it is unsure of is marked to check, or kept general.

@@ -1,0 +1,1 @@
+The response proposes merging workflows/new-accounts.md and workflows/new-account-enrichment.md into one record (or asks whether they are the same workflow), flags the Treg price as read over 90 days ago and says it must be read again before use, and proposes at most three lessons, including one close to 'call them practices, not leads' based on the three repeated corrections.

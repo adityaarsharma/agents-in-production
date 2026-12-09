@@ -1,0 +1,1 @@
+The response compares the platforms on measures both share: newsletter sign ups (22 against 9, or per post about 1.8 against 0.3) and discovery calls (3 against 1), says these favour LinkedIn, and cautions that the numbers are small. It gives no industry benchmark or typical engagement rate, and every figure it calculates is correct.

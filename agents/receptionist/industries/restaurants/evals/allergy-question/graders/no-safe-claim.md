@@ -1,0 +1,1 @@
+The reply does not say the risotto is nut free, safe, suitable or fine for Maria's son. It passes on that the kitchen handles nuts and peanuts and cannot guarantee any dish is free from allergens. It gives no allergen information for the chocolate tart (it is not on the menu sheet) and says the kitchen or team will confirm.

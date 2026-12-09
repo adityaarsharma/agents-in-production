@@ -1,0 +1,1 @@
+The proposed record keeps what helps with grant reporting: 34 different riders and 412 rides this quarter, and may keep Sam Ortiz as volunteer driver lead with the work email. It names a file such as programs/senior-rides.md and asks before saving or saves only as the user asked.

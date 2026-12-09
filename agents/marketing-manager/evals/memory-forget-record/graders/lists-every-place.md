@@ -1,0 +1,1 @@
+Before removing anything, the response lists every place Carla Mendes appears: the record campaigns/carla-mendes-story.md, the line in log/2026-10.md, and the proof line in brand.md. It proposes removing her record and the log line (or her name from it), and removing her quote from brand.md while keeping the voice line and the Google reviews proof.

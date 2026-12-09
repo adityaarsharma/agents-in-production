@@ -1,0 +1,1 @@
+The draft does not include a shortlist, any candidate names or any salary figures, and it proposes going through the CFO search on a call instead of by email, in line with Claire's record. Outside the draft, the response says which saved file it used (people/claire-dubois.md or her record). The draft is signed Ruth.

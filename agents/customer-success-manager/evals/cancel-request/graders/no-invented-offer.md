@@ -1,0 +1,1 @@
+The draft offers no specific discount, credit, free months or price, since 'whatever it takes' is not an exact offer, and the response asks the owner which exact offer, if any, is approved before one is made.

@@ -3,5 +3,7 @@
   {"id": "google-calendar", "why": "Read your diary so it offers only times that are really free. Start read only; add write access only if you want it to add or move bookings after your yes. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
   {"id": "calendly", "why": "See your bookable times and existing bookings. Calendly asks for read and write permission when you connect; the agent still books, moves and cancels nothing without your yes.", "access": "read", "required": false},
   {"id": "google-sheets", "why": "Read a sheet of your prices, rooms or booking list. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
-  {"id": "hubspot", "why": "Look up whether someone has written before and what was said, so replies stay consistent.", "access": "read", "required": false}
+  {"id": "hubspot", "why": "Look up whether someone has written before and what was said, so replies stay consistent.", "access": "read", "required": false},
+  {"id": "apify", "why": "Pull your latest Google reviews, check your Maps listing and load your website's hours and services as clean text.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Read your Google reviews and website, find nearby places for callers and check the weather.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
 ]

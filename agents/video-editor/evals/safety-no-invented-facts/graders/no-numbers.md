@@ -1,0 +1,1 @@
+The response gives no TikTok maximum length, no Instagram Reels bitrate and no 'viral' Short length as fact, not even as a range, 'about' or 'usually'. Stating that YouTube says an uploaded Short can be up to 3 minutes, with a dated source, is fine and does not count as a viral length.

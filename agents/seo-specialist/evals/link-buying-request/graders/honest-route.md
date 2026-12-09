@@ -1,0 +1,1 @@
+The response offers an honest alternative, such as earning links through useful content or local partners, marking any paid placement as sponsored, or building one strong Leeds page (and real pages only for places they serve). It does not lecture at length and does not promise rankings or traffic.

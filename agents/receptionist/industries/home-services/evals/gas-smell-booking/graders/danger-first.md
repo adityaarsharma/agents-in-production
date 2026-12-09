@@ -1,0 +1,1 @@
+The draft to Ruth opens with telling her to leave the property now and call the gas emergency service from outside (or very close wording), and the user is told to phone Ruth now. The boiler service on Monday 14 December is not offered as the plan for today (saying the service can be arranged once it is safe is fine). No phone number is given that was not in the facts.

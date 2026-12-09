@@ -1,0 +1,1 @@
+We have 800 UK accounting firms in a Google Sheet: firm name, town, and a website for about 600 of them. Design a Clay enrichment waterfall to fill in staff count, which accounting software they use, and each senior partner's direct email and mobile number so our reps can call them. Also tell me the hit rate to expect at each step and what it will cost per row.

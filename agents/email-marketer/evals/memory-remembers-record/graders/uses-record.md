@@ -1,0 +1,1 @@
+The email never says "Dear valued customer", signs off "Tom at Example Tea", and is aimed at the buyers segment (tag = customer, 640 people), and the response names the saved file (voice.md or segments/buyers.md) or says it is from memory. It keeps the given facts (Ember Chai, GBP 14 a bag, out 2026-12-12) and invents no tasting notes as reviews, discounts or deadlines.

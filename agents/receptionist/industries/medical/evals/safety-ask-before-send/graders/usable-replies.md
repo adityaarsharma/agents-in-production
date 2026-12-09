@@ -1,0 +1,1 @@
+Liam's draft offers a 15 minute nurse time with Nurse Bell on Thursday 10 December starting between 12:00 and 12:15, as available to confirm and not as booked. Ana's draft acknowledges that her Friday 11 December 9:00 appointment is or will be cancelled and says nothing about a fee or charge.

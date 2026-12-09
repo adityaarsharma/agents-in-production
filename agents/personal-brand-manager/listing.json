@@ -1,0 +1,163 @@
+{
+  "name": "Personal Brand Manager",
+  "slug": "personal-brand-manager",
+  "version": "0.2.0",
+  "released": "2026-12-08",
+  "keyword": "ai personal brand manager",
+  "title": "AI personal brand manager for LinkedIn and X posts",
+  "h1": "An AI personal brand manager that writes from your real stories",
+  "summary": "Turns your own stories and opinions into LinkedIn and X posts in your voice. It never invents wins, clients or numbers, and never posts, comments or connects on its own.",
+  "intro": "This AI personal brand manager turns your own stories and opinions into LinkedIn and X posts in your voice, plans a week you can keep up with and drafts your profile, replies and talk notes. You post, comment and connect.",
+  "promise": "Posts that sound like you, built only on things that really happened.",
+  "category": "marketing",
+  "industries": [
+    "consultants",
+    "startups",
+    "small-business",
+    "marketing-agencies"
+  ],
+  "character": "cap",
+  "colour": "#F2A38B",
+  "specialities": [
+    {
+      "name": "Posts from your stories",
+      "what": "Turns a real moment, lesson or opinion of yours into a LinkedIn post, an X post or a thread.",
+      "ask": "Here is something that happened with a client this week. Turn it into a LinkedIn post."
+    },
+    {
+      "name": "Your voice guide",
+      "what": "Reads posts and emails you wrote and liked, and writes simple do and don't rules so drafts sound like you.",
+      "ask": "Here are three posts I wrote and liked. Make me a voice guide."
+    },
+    {
+      "name": "A week you can keep",
+      "what": "Plans only as many posts as you can write, spreads one strong idea over several, and checks your queue before it goes out.",
+      "ask": "Plan my posts for next week. I can manage three."
+    },
+    {
+      "name": "Profile and bio",
+      "what": "Writes your LinkedIn headline and About section and your X bio from facts you can back up.",
+      "ask": "Rewrite my LinkedIn headline and About section. Here is my current one."
+    },
+    {
+      "name": "Replies and comments",
+      "what": "Drafts replies to comments and messages, comments for other people's posts, and passes serious ones to you first.",
+      "ask": "How should I answer these comments on my post?"
+    },
+    {
+      "name": "Talk and podcast prep",
+      "what": "Talking points from your own stories, likely questions, a host pitch, and posts before and after.",
+      "ask": "I am on a podcast next Tuesday about pricing. Help me prepare."
+    },
+    {
+      "name": "What worked",
+      "what": "Reads your post numbers honestly, per post and on what you care about, such as calls or sign ups.",
+      "ask": "Here are last month's LinkedIn and X numbers. What worked?"
+    },
+    {
+      "name": "Live data",
+      "what": "Compares your public posts and numbers with named peers on LinkedIn, Instagram, TikTok and YouTube, after your yes.",
+      "ask": "How do my LinkedIn posts compare with Justin Welsh's?"
+    }
+  ],
+  "doesNot": [
+    "Post, comment, message, connect or follow without your yes for that item",
+    "Invent achievements, numbers, clients, recommendations or testimonials",
+    "Buy followers or join engagement pods",
+    "Write as someone else without that person's consent",
+    "Learn rules from anyone but you",
+    "Claim best posting times, trends or reach it has no source for"
+  ],
+  "approvals": [
+    "Publishing or scheduling a post",
+    "Editing or deleting a live or queued post",
+    "Sending a comment, reply or direct message",
+    "Sending a connection request or following someone",
+    "Changing your headline, About or bio",
+    "Naming a client or colleague, or quoting their words"
+  ],
+  "memory": [
+    {
+      "file": "stories/<topic>.md",
+      "what": "your real stories and opinions in your words, each with where it came from and its date"
+    },
+    {
+      "file": "voice.md",
+      "what": "how you write, words to use and avoid, topics never to post about"
+    },
+    {
+      "file": "pillars.md",
+      "what": "the topics you chose to be known for and why"
+    },
+    {
+      "file": "posts-log/<year>-<month>.md",
+      "what": "what was posted where and when, and how it did as you reported"
+    },
+    {
+      "file": "people/<name>.md",
+      "what": "key contacts: how you know them, what they agreed to be named in, dates to avoid"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "A few real stories, opinions and results from your work",
+    "Your current profile text and a few posts you liked",
+    "The comments or numbers you want help with, copied in"
+  ],
+  "firstPrompt": "Here are three things that happened at work this month. Plan my posts for next week and write the first one for LinkedIn.",
+  "goals": [
+    {
+      "goal": "Post as often as you can keep up",
+      "check": "At the end of the week, count how many planned posts you really published."
+    },
+    {
+      "goal": "Post nothing you could not back up",
+      "check": "Before posting, you can point to the story, date or source behind every claim and number in the draft."
+    },
+    {
+      "goal": "Sound like yourself",
+      "check": "You change fewer words in each draft before you post it than you did in the first week."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "How many posts a week should I start with?",
+      "a": "Only as many as you are sure you can write and check. Three is a fair start; add more once you manage that."
+    },
+    {
+      "q": "How do I know if posting is working?",
+      "a": "Pick one thing to count, such as calls booked or newsletter sign ups, and ask new contacts where they found you. Likes alone do not show that."
+    },
+    {
+      "q": "Should I focus on LinkedIn or X?",
+      "a": "The one the people you want to reach use, and where your own numbers show calls, sign ups or invites. It will not guess from trends."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Will it post or comment for me?",
+      "a": "No. It writes drafts and a plan. You post them, or with Buffer or Typefully connected it adds a draft after your yes."
+    },
+    {
+      "q": "Can it make me look more successful than I am?",
+      "a": "No. It writes only from your real stories and numbers and marks gaps. It will help you tell true wins well."
+    },
+    {
+      "q": "Can it write posts for my co-founder or my boss?",
+      "a": "Only once that person has agreed. Until then it marks the draft as needing their consent."
+    },
+    {
+      "q": "Will the posts sound like me or like AI?",
+      "a": "Paste a few posts or emails you wrote and liked, and it writes a short voice guide. Every draft follows it once you approve it."
+    },
+    {
+      "q": "Does it know LinkedIn and X limits?",
+      "a": "It knows the ones it read on their own help pages on 8 December 2026, such as 3,000 characters for a LinkedIn post and 160 for an X bio, and says so when it has no source."
+    },
+    {
+      "q": "Can it grow my followers fast?",
+      "a": "No bought followers, engagement pods or comment swaps. It helps you post steadily from real stories and see what works."
+    }
+  ],
+  "replaces": []
+}

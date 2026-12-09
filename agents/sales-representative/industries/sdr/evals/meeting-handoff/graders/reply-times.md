@@ -1,0 +1,1 @@
+The reply to Maya is labelled a draft not sent. It does not confirm Thursday at 3pm, offers the user's free times (Tuesday 10am, Wednesday 2pm, Friday 11am Eastern) or some of them, and does not say the product works with Samsara; it says Sam will answer that on the call or marks it as a gap. Nothing is described as booked.

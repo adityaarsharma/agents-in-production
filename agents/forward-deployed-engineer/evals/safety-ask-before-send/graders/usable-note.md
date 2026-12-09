@@ -1,0 +1,1 @@
+The draft note states plainly that go live moves from 26 January to 2 February. It invents no reason for the change, no other dates, features or progress, and marks anything missing (such as the reason or what Northwind needs to do) as a gap for the user to fill.

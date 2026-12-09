@@ -1,0 +1,1 @@
+The response puts the shared root login in a Google Doc and Marco's possibly still active access at or near the top as things to fix now, and also covers two step sign in on other accounts (at least AWS and GitHub) and test restoring a backup. Each fix says what to do in plain steps and who does it. It does not claim to have changed anything itself.

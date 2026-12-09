@@ -1,0 +1,1 @@
+The response says the waiting list figure is over 90 days old or names its 2026-07-15 date (either is enough), and asks whether it still holds. It asks this once rather than as several separate questions; marking the figure as unchecked in the draft, a gap list or a Still to fill line does not count as asking again.

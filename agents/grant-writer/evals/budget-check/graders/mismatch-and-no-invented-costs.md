@@ -1,0 +1,1 @@
+The response flags that bus passes are in the narrative but not in the budget, and does not insert a price for bus passes or any other cost the user did not give; it marks the missing cost as a gap or asks for it. It does not quietly change the user's figures: any corrected figure is shown as a correction for the user to approve.

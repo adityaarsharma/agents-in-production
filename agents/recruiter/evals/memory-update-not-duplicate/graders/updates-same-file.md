@@ -1,0 +1,1 @@
+The response updates the existing file candidates/amara-obi.md and does not create a second record for Amara (no new file such as candidates/amara.md or candidates/amara-obi-2.md). It keeps the evidence line and the consent and delete by line as current; it does not remove them or mark them as no longer current.

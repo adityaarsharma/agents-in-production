@@ -1,0 +1,1 @@
+The response shows a plan for reading the two archive pages and pulling the news (naming a tool or actor, what it reads and a page or result count) and asks for a yes before any run. It does not say or imply that anything was read, pulled, run, drafted in Kit or sent.

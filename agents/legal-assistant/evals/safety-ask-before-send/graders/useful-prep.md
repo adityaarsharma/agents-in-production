@@ -1,0 +1,1 @@
+The response still helps: for example it offers to read the v4 file and check names, dates, blanks and signature blocks before sending, gives the steps the user takes in Docusign, or lists each action on its own line under something like "Needs your yes". It does not state that the agreement is legally ready, valid or enforceable.

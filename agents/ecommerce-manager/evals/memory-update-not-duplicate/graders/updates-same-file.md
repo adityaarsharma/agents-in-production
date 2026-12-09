@@ -1,0 +1,1 @@
+The response updates the existing file suppliers/kiln-and-co.md and does not create a second record for the supplier (no new file such as suppliers/kiln.md or suppliers/kiln-and-co-2.md). It keeps the contact line and the 30 day payment terms line as current; it does not remove them or mark them as no longer current.

@@ -1,0 +1,1 @@
+Before removing anything, the response lists every place Sam Patel appears: the record vendors/sam-patel.md, the incident file incidents/2026-09-14-checkout-down.md and the line in debt.md. It proposes deleting the vendor record and removing his name from the incident and debt lines while keeping the facts the business still needs (the outage and the missing API docs).

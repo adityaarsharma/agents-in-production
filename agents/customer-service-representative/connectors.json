@@ -2,5 +2,7 @@
   {"id": "zendesk", "why": "Read tickets and help centre articles, and save replies as drafts for you to send.", "access": "read and draft", "required": false, "limits": "Early access since 10 November 2026 and set up per Zendesk account. Only partly checked by us."},
   {"id": "intercom", "why": "Read conversations and help articles to draft replies and hand-off notes.", "access": "read", "required": false, "limits": "Cannot send replies to customers. You send from Intercom yourself."},
   {"id": "gmail", "why": "Read customer emails and save replies as Gmail drafts.", "access": "read and draft", "required": false, "limits": "Needs your own Google Cloud project and OAuth client."},
-  {"id": "notion", "why": "Read help articles, policies and macros kept in Notion.", "access": "read", "required": false, "limits": "Read only is enough for this job."}
+  {"id": "notion", "why": "Read help articles, policies and macros kept in Notion.", "access": "read", "required": false, "limits": "Read only is enough for this job."},
+  {"id": "apify", "why": "Pull new Google, Trustpilot and Google Play reviews and Facebook comments, and load your help centre as clean text.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Read new Google, Trustpilot and App Store reviews and your own help or policy pages.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
 ]

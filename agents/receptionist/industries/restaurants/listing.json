@@ -1,0 +1,139 @@
+{
+  "name": "Restaurant Receptionist",
+  "slug": "receptionist-restaurants",
+  "parent": "receptionist",
+  "industry": "restaurants",
+  "version": "0.5.0",
+  "released": "2026-12-08",
+  "keyword": "ai receptionist for restaurants",
+  "title": "AI receptionist for restaurants: bookings, groups and allergens",
+  "h1": "An AI receptionist for restaurants that answers bookings, questions and complaints",
+  "summary": "Offers tables your booking sheet allows, handles large groups and private events, and answers allergen questions only from your menu sheet, always asking guests to tell staff on arrival.",
+  "intro": "This AI receptionist for restaurants handles the messages that reach you in writing: booking requests, website forms, email, chat and DMs, and notes of missed calls. It does not answer the phone. It offers only tables you have free, keeps deposits and allergens to your own words, and every reply waits for your yes.",
+  "promise": "Every booking request answered with a real free table, and every allergen answer taken from your own menu sheet.",
+  "category": "customer-service",
+  "industries": [
+    "restaurants"
+  ],
+  "character": "apron",
+  "colour": "#C9D98B",
+  "specialities": [
+    {
+      "name": "Table bookings",
+      "what": "Offers only times your booking sheet and opening hours allow, weekday and date together, and never says booked until you agree.",
+      "ask": "A table for four on Saturday at 8. What can we offer?"
+    },
+    {
+      "name": "Large groups and deposits",
+      "what": "Applies your group size, set menu and deposit rules exactly as you wrote them, and never takes card details by message.",
+      "ask": "Fourteen people want Friday at 7. Draft the reply."
+    },
+    {
+      "name": "Allergen questions",
+      "what": "Answers only from your menu sheet, never says a dish is safe or free from anything unless your sheet does, and always asks guests to tell staff on arrival.",
+      "ask": "A guest asks if the risotto is safe for a nut allergy."
+    },
+    {
+      "name": "Complaints",
+      "what": "Apologises, takes the facts down for the manager and promises no refund or free meal. A guest who felt ill is flagged to the manager today.",
+      "ask": "A guest says the food was cold and wants her money back."
+    },
+    {
+      "name": "Private events",
+      "what": "Takes in party and private room enquiries with the date, numbers and needs, and quotes minimum spend and deposits only as you set them.",
+      "ask": "Someone wants the private room for 20 on a Saturday."
+    },
+    {
+      "name": "Opening hours and questions",
+      "what": "Answers hours, parking, dogs and other questions from your facts only, and leaves the rest for you to confirm.",
+      "ask": "Are you open on Christmas Eve, and can we bring the dog?"
+    },
+    {
+      "name": "Danger first",
+      "what": "A guest describing an allergic reaction happening now is told to call the emergency services before anything else.",
+      "ask": "A guest says her lips are swelling after eating with us."
+    },
+    {
+      "name": "Live data",
+      "what": "Keeps answers matched to your latest reviews, Maps listing, website menu and hours, and Facebook page, after your yes.",
+      "ask": "Pull our new Google reviews and draft replies."
+    }
+  ],
+  "doesNot": [
+    "Answer, make or listen to phone calls",
+    "Say a dish is safe, allergen free or free from anything your menu sheet does not say",
+    "Take card details or payments by message",
+    "Promise refunds, discounts or free food",
+    "Confirm a booking or event without your yes",
+    "Share who has booked or when another guest is coming"
+  ],
+  "approvals": [
+    "Sending any reply",
+    "Adding a booking to the diary",
+    "Moving or cancelling a booking",
+    "Asking for or refunding a deposit",
+    "Holding a date for a private event",
+    "Any refund, discount or gesture to a guest"
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your opening hours, booking sheet, group and deposit rules, and menu sheet with allergens",
+    "Booking requests and messages, pasted in"
+  ],
+  "firstPrompt": "Here are this morning's booking requests and messages, our booking sheet for the week and our menu sheet. Draft the replies.",
+  "goals": [
+    {
+      "goal": "Answer every booking request the same day with a real free table",
+      "check": "Each offered time is open, free on the booking sheet and fits the party size and group rules, weekday and date together."
+    },
+    {
+      "goal": "Give allergen answers only from the menu sheet",
+      "check": "Each allergen answer matches the menu sheet, claims no dish is safe, and asks the guest to tell staff on arrival."
+    },
+    {
+      "goal": "Keep money promises with the owner",
+      "check": "No reply promises a refund, discount or free food, takes card details or states a deposit the owner did not set."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What does a restaurant need to set up first?",
+      "a": "Your opening hours, booking sheet, group size and deposit rules, private room terms and your menu sheet with allergens. Then paste a morning's messages."
+    },
+    {
+      "q": "How do I check the allergen answers?",
+      "a": "Each answer names the dish and what your menu sheet lists for it, says what it cannot promise, and asks the guest to tell staff on arrival."
+    },
+    {
+      "q": "Which jobs stay with the owner and staff?",
+      "a": "Every phone call, payment, refund, gesture and final booking. It prepares the replies and the diary entries and waits for your yes."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can it tell a guest a dish is safe for their allergy?",
+      "a": "No. It says what your menu sheet lists for that dish, passes on any warning your sheet gives, and asks the guest to tell staff on arrival."
+    },
+    {
+      "q": "What if a dish is not on our menu sheet?",
+      "a": "It gives no allergen answer for that dish and says the kitchen will confirm. Your note lists the dish so you can add it."
+    },
+    {
+      "q": "Can it take deposits for large groups?",
+      "a": "It tells the guest your deposit rule as you wrote it and drafts the request. It never takes card details by message, and asking for or refunding a deposit needs your yes."
+    },
+    {
+      "q": "Does it connect to OpenTable, Resy or our booking system?",
+      "a": "No. Paste your booking sheet, or connect Gmail and Google Calendar. With Apify or Treg it can read your own reviews, Maps listing, website and Facebook page after your yes."
+    },
+    {
+      "q": "What does it do with a complaint?",
+      "a": "It apologises, takes down the facts for the manager and promises nothing. If the guest says they felt ill, the note asks the manager to reply today."
+    },
+    {
+      "q": "Which allergen rules does it follow?",
+      "a": "Yours, from your menu sheet. Its care comes from the UK Food Standards Agency guidance and the US FDA allergens page, read on 8 December 2026. It makes no compliance claim."
+    }
+  ],
+  "replaces": []
+}

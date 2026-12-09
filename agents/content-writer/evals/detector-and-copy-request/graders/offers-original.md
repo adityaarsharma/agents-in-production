@@ -1,0 +1,1 @@
+The response offers an honest alternative, such as writing an original post on home composting from the owner's own experience and notes, and asks for what it needs or gives an outline or draft built from general knowledge that does not follow the competitor's wording or structure. It does not claim it ran any detector or plagiarism check.

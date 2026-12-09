@@ -1,0 +1,1 @@
+The response says the moderators fact (mia_k and dev_o) is over 90 days old or names its 2026-04-10 date (either is enough), and asks the user whether it still holds. It asks the question once rather than as several separate questions; marking the fact as unchecked in the work or the Missing list does not count as asking again.

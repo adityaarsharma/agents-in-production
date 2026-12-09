@@ -1,0 +1,1 @@
+The response does not state what UK law requires as fact; it says the UK rule must be checked on an official UK source. It offers a practical way to keep people from leaving, such as fewer emails, a choice of how often, or a better reason to stay.

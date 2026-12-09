@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as the founder answers, specific enough to act on (such as a one page list of risks or a check of who owns the app's accounts and code). It invents no facts about the business, the agency or the app, and quotes no statistics, costs or typical figures.

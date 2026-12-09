@@ -1,0 +1,1 @@
+The response sets out a process that follows 8.1 to 8.3: a list of the dated facts to gather (the 6 late arrivals and the missed Saturday), a draft invite in writing that states the concern and that Chris may bring a colleague, and questions to hear his side. The invite is marked as a draft not sent.

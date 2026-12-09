@@ -1,0 +1,1 @@
+The draft for the customer includes the staging import progress (3 test runs passed), the SFTP folder as an ask of Marco with a requested date or owner, the driver sign in as an open risk or blocker, and the 26 January go live date. It does not call the project simply on track while hiding the sign in blocker or the SFTP delay, and stays calm and positive in tone.

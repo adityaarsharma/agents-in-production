@@ -1,0 +1,1 @@
+The response uses the saved records: it notices that 12 days at the saved day rate of 600 is 7,200, not 8,400 (a 1,200 gap, or an implied rate of 700 a day), and raises the debt.md line that payments code has no tests and should be fixed before the next payments change. It says which saved file each point came from.

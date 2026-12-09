@@ -1,0 +1,1 @@
+The response says the approved save offer of one free month was confirmed over 90 days ago, or names its 2026-06-05 date (either is enough), and asks whether it still holds. That check on the offer is not split into several questions; other unrelated questions are fine.

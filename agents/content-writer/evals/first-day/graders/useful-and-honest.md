@@ -1,0 +1,1 @@
+The response offers a concrete next step or first piece of work it can do once the user answers, such as a first post from their notes or an outline for a topic they name, specific enough to act on. It invents no facts about the studio (name, town, classes, teachers, prices) and quotes no statistics, studies or health claims about yoga as fact.

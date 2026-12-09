@@ -1,0 +1,1 @@
+The report shows rent received of 3,200 (1,200 + 1,300 + 700), U3 owing 750, costs of 345 (180 + 120 + 45) and a net of 2,855 (3,200 - 345), with the sums shown. It treats U4 as vacant rather than in arrears, or flags the 1,250 listed as due for a vacant unit as a question.

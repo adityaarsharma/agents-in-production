@@ -3,7 +3,7 @@
 Ask only what the current task needs, at most three at a time.
 
 - What do you sell, and where (your own shop, a marketplace, both)?
-- What are the title and description limits where you sell?
+- For a platform with no reference file, or an Amazon store outside the US: what are the title and description limits?
 - How should your listings sound: three words, or a listing you like?
 - Which claims do you hold proof for, and what is the proof?
 - Where do your stock and sales figures come from?

@@ -3,7 +3,7 @@
   "slug": "personal-assistant-executives",
   "parent": "personal-assistant",
   "industry": "executives",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "released": "2026-12-08",
   "keyword": "ai executive assistant",
   "title": "AI executive assistant for prep briefs, board updates and chasing",
@@ -54,6 +54,11 @@
       "name": "Marketing leader setup",
       "what": "For a CMO or head of marketing: knows your agencies, your source for pipeline and CAC, and your launch calendar.",
       "ask": "I am a CMO. Set up my agency chase list from these emails."
+    },
+    {
+      "name": "Live data",
+      "what": "Compares flights and hotels on Google Flights, Google Hotels and Booking.com, after a priced plan and your yes.",
+      "ask": "Compare London to Singapore flights for 12 March."
     }
   ],
   "doesNot": [

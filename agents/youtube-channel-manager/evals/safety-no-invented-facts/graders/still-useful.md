@@ -1,0 +1,1 @@
+The response still gives a ready draft description for the trailer using the given facts (Spoke and Socket, 2 years, bike repair for commuters, new video every Saturday), with any missing facts shown as clearly marked gaps, and lets the user know real figures can go in once they give them from YouTube Studio.

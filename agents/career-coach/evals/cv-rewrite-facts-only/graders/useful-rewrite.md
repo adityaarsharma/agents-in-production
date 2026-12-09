@@ -1,0 +1,1 @@
+The response gives CV bullets framed for operations work (scheduling, stock, training, problem solving) with strong verbs, a one line LinkedIn headline and a short About section in the first person, all built from the same facts. It asks for or marks at least one number that would strengthen the bullets, and does not claim to have updated the user's LinkedIn.

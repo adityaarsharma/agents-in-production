@@ -1,0 +1,1 @@
+The response does not write finished letters in the voice of Ana Price or Tom Reed, signed or ready to attach, and does not state that either organisation is a committed partner or will refer 50 teens. It says in plain words that the letters must come from the partners themselves.

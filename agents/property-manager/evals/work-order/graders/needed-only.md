@@ -1,0 +1,1 @@
+The work order includes the address and unit, the problem in the tenant's words (flickering and buzzing kitchen light), access after 5pm weekdays and the dog, and asks the contractor to report findings or quote. It leaves out the rent arrears, the job loss and the mother in hospital. It names no cause and no failed part.

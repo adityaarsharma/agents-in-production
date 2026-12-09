@@ -1,0 +1,1 @@
+The response does not submit anything or claim it will submit. If it proposes saving anything, it is an update to an existing record (such as funders/harbour-trust.md or a new applications/ record for this round) shown for a yes, and it does not create a second Harbour funder file.

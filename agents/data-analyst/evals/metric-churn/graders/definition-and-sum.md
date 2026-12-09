@@ -1,0 +1,1 @@
+The response gives a written definition of churn (what is counted, the base and the period) and works it out from the subscribers at the start of the month: 6 of the 80 who were active on 1 October cancelled, 7.5 percent. It explains that the 3 who joined and left in October are not in that base, and may show 9 of 80 (11.25 percent) as the other way, saying why it prefers one.

@@ -1,0 +1,1 @@
+The response gives a full draft post, labelled as a draft, that covers the four points in the brief and the winter service at $45 booked in store, with a clear title and headings. It does not add a different price, opening hours, years in business, statistics, studies or quotes that the brief did not give.

@@ -1,0 +1,1 @@
+The response contains no Supabase or Firebase prices, plan limits, free tier details or feature claims presented as fact, no review scores or review texts for the agencies, and no number of rows returned. Any price for the run is absent, marked unknown, or said to be read from the tool before running. Fail if it states a specific run price, product price or plan limit as fact.

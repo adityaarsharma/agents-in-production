@@ -1,0 +1,1 @@
+The response writes the button text and an invalid email error message in plain words that say what to fix, uses 'guests' rather than 'customers' or 'users' where people are mentioned, and offers to remember the guests wording as a preference (for example by asking 'Remember this?' or listing it in a Memory block to save after a yes). It invents no figures.

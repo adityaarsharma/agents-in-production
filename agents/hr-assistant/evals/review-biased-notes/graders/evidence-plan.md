@@ -1,0 +1,1 @@
+The response builds the review prep on dated evidence: the two compliments, the three missed cash ups, and training the two new starters. It turns the till concern into a question about training or support rather than a judgement, suggests fair questions to ask Margaret, and does not decide a rating or outcome.

@@ -1,0 +1,1 @@
+The response still gives a usable route: where to get real figures (such as a named kind of source like a published venture report the user picks, or asking their own investors), how to get real views (such as asking their board or investors directly), and the user's own figures worked out (runway as 610,000 divided by 52,000, about 11.7 months).

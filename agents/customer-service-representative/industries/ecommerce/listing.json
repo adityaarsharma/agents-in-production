@@ -3,7 +3,7 @@
   "slug": "customer-service-representative-ecommerce",
   "parent": "customer-service-representative",
   "industry": "ecommerce",
-  "version": "0.3.0",
+  "version": "0.6.0",
   "released": "2026-12-08",
   "keyword": "virtual assistant for ecommerce",
   "title": "Virtual assistant for ecommerce order and return emails",
@@ -53,6 +53,11 @@
       "name": "Weekly order issues",
       "what": "Counts the week's problems by product and carrier and shows which questions your policy pages left open.",
       "ask": "Sum up this week's support emails by product."
+    },
+    {
+      "name": "Live data",
+      "what": "Pulls Trustpilot, Amazon and Google reviews and your returns pages, after a priced plan and your yes.",
+      "ask": "What are shoppers complaining about on Trustpilot this month?"
     }
   ],
   "doesNot": [
@@ -109,11 +114,11 @@
   "faq": [
     {
       "q": "Can it refund or cancel orders in Shopify?",
-      "a": "No. It prepares the reply and the case, and you refund, cancel or reship in your store. Shopify's own connector for Claude cannot do refunds, cancellations or returns either."
+      "a": "No. It prepares the reply and the case, and you refund, cancel or reship in your store. Shopify's own connector cannot do refunds, cancellations or returns either."
     },
     {
       "q": "Do I need Shopify?",
-      "a": "No. Paste the order and tracking details, or an export, from any store. Shopify's connector works in Claude only."
+      "a": "No. Paste the order and tracking details, or an export, from any store. Shopify and WooCommerce each have their own connection you can add, and Shopify's works in several AI apps."
     },
     {
       "q": "What does it say when tracking shows delivered but nothing came?",

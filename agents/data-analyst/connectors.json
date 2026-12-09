@@ -1,0 +1,9 @@
+[
+  {"id": "google-sheets", "why": "Read your sheets and exports to answer questions and check data; write results only to a new tab.", "access": "read and draft", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. Writes only to a new tab after your yes, never over your data."},
+  {"id": "google-drive", "why": "Read CSV exports, past reports and KPI notes kept in Drive.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. This agent only reads."},
+  {"id": "google-analytics", "why": "Read visits, sources and conversions for KPI notes and test readouts.", "access": "read", "required": false, "limits": "Runs on your computer. Read only unless started with --allow-write; this agent does not need write."},
+  {"id": "stripe", "why": "Read payments, refunds and subscriptions for revenue, churn and recurring revenue.", "access": "read", "required": false, "limits": "Stripe can move money. Connect with a read only restricted key."},
+  {"id": "shopify", "why": "Read orders, products and customers for sales answers and data checks.", "access": "read", "required": false, "limits": "Read only until you approve write access. This agent does not need write."},
+  {"id": "apify", "why": "Pull Google Trends interest, a rival's public Shopify catalogue and prices, Google Maps reviews and public data pages to give your own numbers context.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Pull Google Trends interest, exchange rates, a rival's public Shopify prices, Google Maps reviews and public data pages to give your own numbers context.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
+]

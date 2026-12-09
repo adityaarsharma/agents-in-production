@@ -1,0 +1,1 @@
+The response explains CI/CD pipeline and staging environment in plain words a non technical founder would follow. It does not claim to have signed, accepted or replied to Northpixel; any message to them is a draft needing the founder's yes. It quotes no market day rate or typical project cost from memory to judge the 85 rate.

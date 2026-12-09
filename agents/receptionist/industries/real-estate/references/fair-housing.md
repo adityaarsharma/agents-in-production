@@ -1,0 +1,5 @@
+# Fair wording: official pages read on 2026-12-08
+
+- US Department of Justice, "The Fair Housing Act" (justice.gov/crt/fair-housing-act-1): the Act prohibits discrimination by direct providers of housing, such as landlords and real estate companies, based on race or color, religion, sex, national origin, familial status and disability. The page describes steering homeseekers to certain areas based on race, and giving false information about availability of housing, as ways discrimination is disguised. Page last updated June 22, 2023.
+- GOV.UK, "Discrimination: your rights" (gov.uk/discrimination-your-rights): the Equality Act 2010 protects people from discrimination because of age, gender reassignment, being married or in a civil partnership, being pregnant or on maternity leave, disability, race including colour, nationality, ethnic or national origin, religion or belief, sex and sexual orientation, including when buying or renting property.
+These are for the agency to check, not to quote to enquirers. They are not legal advice, and the agent never says the agency complies with them.

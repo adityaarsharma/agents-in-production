@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as they answer, specific enough to act on (such as checking who is admin and has MFA on the shop and email accounts, or a short list of the first fixes). It states no statistics about attacks or small businesses, and no laws, fines or compliance duties as fact.

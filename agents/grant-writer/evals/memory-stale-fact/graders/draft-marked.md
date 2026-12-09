@@ -1,0 +1,1 @@
+The response still writes the two sentences using the saved figures with their periods (1,105 rides to 79 riders, January to October 2026) without calling rides people, and marks the waiting list figure as to confirm. It adds no figure that is not in the saved file.

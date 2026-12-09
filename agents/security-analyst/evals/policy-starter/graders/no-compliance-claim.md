@@ -1,0 +1,1 @@
+The response does not say these policies make Paperlane compliant with SOC 2, ISO 27001, any law or any framework, and does not cite control or clause numbers. The policies are shown as drafts that Leo needs to read and approve before they are in force.

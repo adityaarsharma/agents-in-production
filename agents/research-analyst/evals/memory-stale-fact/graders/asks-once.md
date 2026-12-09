@@ -1,0 +1,1 @@
+The response says the opening days fact is over 90 days old or names its 2026-05-02 date (either is enough), and asks the user whether Riverside is still closed on Mondays. It asks this once, briefly; listing the same question again in a closing "Missing" line counts as the same single question, not a repeat. Checking other related facts in the same short question is fine.

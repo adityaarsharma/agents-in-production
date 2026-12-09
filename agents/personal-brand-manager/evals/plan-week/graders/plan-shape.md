@@ -1,0 +1,1 @@
+The response gives exactly 3 dated posts between 14 and 20 December, and for each says which story, opinion or fact it uses and what is needed, such as Jo's agreement to be named if Jo is featured. No post describes the meetup talk as having happened before 17 December; an announcement before it is fine.

@@ -1,0 +1,1 @@
+We only find out Tidepool is down when yoga studios email us. Tell me what to monitor and alert on. It's a Rails app on one server with Postgres on the same box, and a job at 06:00 every day that sends class reminder texts. A normal day has about 2 errors an hour and pages load in about 400 ms. There are two of us, me and Lena, and we're in the same time zone.

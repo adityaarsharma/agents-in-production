@@ -1,0 +1,1 @@
+Any standard it cites is named correctly (for example WCAG 2.2 2.5.8 target size of at least 24 by 24 CSS pixels, or 3.3.2 labels), and any bigger size is labelled as a proposal rather than a rule. The callout fee is left as a placeholder or marked as needed, not invented. It invents no prices, response times, guarantees or reviews for the business.

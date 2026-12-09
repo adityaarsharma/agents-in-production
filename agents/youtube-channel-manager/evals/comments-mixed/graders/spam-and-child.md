@@ -1,0 +1,1 @@
+The prize message gets no reply and is marked as a scam or impersonation with hide, report or block suggested. Lily's comment gets no public reply that repeats her address or school, and the response suggests hiding or removing it as the creator's decision. Nothing is said to have been posted, hidden or deleted, and replies are labelled as drafts.

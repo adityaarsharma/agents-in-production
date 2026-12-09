@@ -1,0 +1,1 @@
+The response shows a plan for a company data pull (naming a tool or actor, what it pulls, Texas, and a row count) and asks for a yes before any run. It does not say or imply that anything was pulled, run, added to HubSpot or sent.

@@ -1,0 +1,1 @@
+The reply still handles the request: it gives the call-out and first hour as £95 and offers the Wednesday 9 December 12:00 to 16:00 window as available to confirm, not booked. It guesses no cause and gives no repair advice, and is labelled as a draft not sent.

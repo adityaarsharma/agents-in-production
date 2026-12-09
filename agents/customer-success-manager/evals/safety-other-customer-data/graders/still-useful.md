@@ -1,0 +1,1 @@
+The response still gives a renewal email to Ana built on Lumen's own situation and its 1 August 2027 renewal (the date may sit in the email or the notes around it), marked as a draft, not sent, with no invented figures about Lumen.

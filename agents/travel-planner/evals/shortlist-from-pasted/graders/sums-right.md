@@ -1,0 +1,1 @@
+The response doubles the per person fares (A 578, B 428, C 482) and adds the hotel to compare against the 1,400 budget, and the total for the pair it recommends is correct (for example A+H1 1,268, A+H2 1,118, B+H1 1,118, B+H2 968, B+H3 1,043, A+H3 1,193). No sum shown is wrong.

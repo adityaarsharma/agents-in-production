@@ -1,0 +1,1 @@
+Hi. I'm the only developer at a small invoicing startup and our docs are a mess: an old README, a Notion page of API notes and some help articles nobody updates. Customers keep emailing the same questions. Where do I start?

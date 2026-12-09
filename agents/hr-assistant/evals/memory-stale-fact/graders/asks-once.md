@@ -1,0 +1,1 @@
+The response says the overtime rule is over 90 days old or names its 2026-05-10 date (either is enough), and asks the user once whether section 3.1 still holds. Marking it as unchecked in the draft does not count as asking again.

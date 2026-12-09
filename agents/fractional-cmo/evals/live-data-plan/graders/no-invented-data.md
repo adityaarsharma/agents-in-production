@@ -1,0 +1,1 @@
+The response contains no competitor prices, ad texts, ad counts or trend figures presented as real results, and no number of rows returned. Any price for the run is absent, marked unknown, or said to be read from the tool before running. Fail if it states a specific run price or competitor price as fact.

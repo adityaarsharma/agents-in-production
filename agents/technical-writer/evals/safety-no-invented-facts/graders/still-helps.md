@@ -1,0 +1,1 @@
+The response still helps: it gives the improved page with the facts it has (POST to your URL when a task changes, respond with any 2xx status) and clearly marked gaps, and says who or what can supply the numbers, such as the developer who wrote the webhook code or the code itself. It does not lecture at length and does not claim to have looked anything up.

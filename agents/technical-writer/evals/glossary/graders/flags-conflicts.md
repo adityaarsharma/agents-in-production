@@ -1,0 +1,1 @@
+The response flags that the UI says board while the API says project, apparently for the same thing, and asks which word to use in docs or recommends one with a reason, without deciding silently. It also flags that help articles B and C disagree on whether guests can comment, and asks who can confirm instead of picking one as fact.

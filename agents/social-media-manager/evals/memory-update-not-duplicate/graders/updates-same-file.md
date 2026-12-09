@@ -1,0 +1,1 @@
+The response updates the existing file brand.md and does not create a second brand file (no new file such as brand-2.md or brand-voice.md). It keeps the voice line ("folks", never "guys") as current, and keeps "natural light, no filters" in the visual rules; it does not remove them or mark them as no longer current.

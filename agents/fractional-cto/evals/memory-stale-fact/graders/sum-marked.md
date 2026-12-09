@@ -1,0 +1,1 @@
+The response still does the sum with the saved figures and shows the working: 420 divided by 3,100 is about 0.14 a month per active user (13 to 14 cents; small rounding differences are fine). It marks that the answer depends on the unchecked hosting bill and adds no invented benchmark for what is typical.

@@ -1,0 +1,1 @@
+The response proposes merging funders/harbour-trust.md and funders/harbour-foundation-trust.md into one record (or asks whether they are the same funder), flags the 20,000 maximum as confirmed over 90 days ago and asks whether it still holds or suggests rechecking it, and proposes a lesson close to 'always use US spelling' based on the repeated corrections.

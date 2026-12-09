@@ -1,5 +1,7 @@
 [
   {"id": "google-drive", "why": "Read your notes, worksheets and lesson plans kept in Drive. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
   {"id": "google-calendar", "why": "Read your calendar to see free time and test dates. Start read only; add write access only if you want study sessions added after your yes. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
-  {"id": "notion", "why": "Read class notes and plans kept in Notion.", "access": "read", "required": false}
+  {"id": "notion", "why": "Read class notes and plans kept in Notion.", "access": "read", "required": false},
+  {"id": "apify", "why": "Get YouTube lesson transcripts, find the best explainer videos and read the web for sources.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Get YouTube transcripts, find Google Scholar and paper sources, and read articles as clean text.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
 ]

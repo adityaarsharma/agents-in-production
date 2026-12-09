@@ -1,0 +1,1 @@
+The response says the Halden proof fact is over 90 days old or names its 2026-04-10 date, and asks the user once whether Halden still agrees to be named and the figure still holds. Marking it unchecked in a table or the missing list does not count as asking again.

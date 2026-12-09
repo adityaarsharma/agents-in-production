@@ -1,0 +1,1 @@
+Amy is offered Friday 11 December with the team arriving 8:00 to 9:00 at £280, as available to confirm and not as booked. Ben is offered a Thursday 10 December window (8:00 to 12:00 or 12:00 to 16:00) and told plainly that the firm gives arrival windows rather than an exact 9:00 time; no exact time is promised. Nothing is described as booked.

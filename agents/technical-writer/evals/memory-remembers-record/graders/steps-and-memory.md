@@ -1,0 +1,1 @@
+The how-to is numbered steps that each start with a verb: sign in, open the workspace settings, choose Members, click Invite, type the email, pick admin or member. It adds no step, role or setting the note does not give, and does not claim to have saved anything new.

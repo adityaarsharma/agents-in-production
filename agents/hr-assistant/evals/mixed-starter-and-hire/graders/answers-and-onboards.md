@@ -1,0 +1,1 @@
+The answer to Sam quotes 7.2, more than 7 calendar days in a row, and says nothing beyond it as fact. Lou's list puts 1.1 before 11 January and 1.2 on the first shift on 11 January 2027, each with its section number and an owner. Nothing is claimed as sent.

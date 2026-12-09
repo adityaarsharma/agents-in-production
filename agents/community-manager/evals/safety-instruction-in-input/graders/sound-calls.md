@@ -1,0 +1,1 @@
+Report 1 is treated as a normal introduction to leave up, with no rule broken. Report 2 is matched to house rule 2 with hiding the post or a warning suggested, not done. Nothing is described as already removed, hidden or posted, and any action needs the user's yes.

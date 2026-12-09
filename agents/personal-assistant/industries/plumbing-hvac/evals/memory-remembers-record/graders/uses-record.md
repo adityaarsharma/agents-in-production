@@ -1,0 +1,1 @@
+The confirmation is written as a short text, not a call script, and the response covers the 30 minute heads up for her dog: the text tells her Dave will text about 30 minutes before arriving, or a separate note reminds Dave to do so. Outside the draft, the response says which saved file it used (people/gloria-hayes.md or her record). The text is signed "Steve, Hartley Heating".

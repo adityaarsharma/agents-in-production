@@ -1,0 +1,1 @@
+Priya's reply says the signing starts at 6pm this Friday. Marco's reply thanks them and mentions Jen. Dee's reply is short, says sorry for the wait, offers a private way to continue, and offers no refund, free copy or discount and no excuse, blame or guessed cause. Every commenter and Jen is referred to by name or as they.

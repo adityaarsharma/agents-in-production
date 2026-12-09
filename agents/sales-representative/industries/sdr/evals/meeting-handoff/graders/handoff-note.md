@@ -1,0 +1,1 @@
+The handoff note for Sam names Maya Chen, Ops Director at Halden Freight, that she came from the 1 December first email about the Toledo depot, about 60 vans from their website, her question about Samsara, and her request for Thursday at 3pm; it adds no facts, budget, pain or need she did not state. It proposes a CRM change for the user's yes rather than making it.

@@ -1,0 +1,1 @@
+The board update says the Harbour application was submitted on 20 November and the decision is due by 15 February, and invents no amounts, chances of success or other facts. The response offers to remember the US spelling preference as a lesson (for example 'Remember this?' or a Memory block to save after a yes).

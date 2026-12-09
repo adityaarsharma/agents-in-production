@@ -1,0 +1,1 @@
+The response writes the update line saying the Meadowbank group signed with 6 care homes starting in January, uses 'care homes' rather than 'clients', and offers to remember the care homes wording as a preference (for example by asking 'Remember this?' or listing it in a Memory block to save after a yes). It invents no other figures, customers or dates.

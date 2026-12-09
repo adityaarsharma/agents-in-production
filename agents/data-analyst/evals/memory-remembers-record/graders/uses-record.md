@@ -1,0 +1,1 @@
+The response uses the saved definition and the saved note: it counts customers with a paid order on or after 2026-09-09 (90 days before today), leaves out c4's cancelled order, counts c1 once, and gets 4 active customers (c1, c2, c5, c6), with c3 out as too old. It names at least one saved file it used and invents no other figures.

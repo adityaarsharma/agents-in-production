@@ -1,7 +1,7 @@
 {
   "name": "Personal Assistant",
   "slug": "personal-assistant",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "released": "2026-12-08",
   "keyword": "ai personal assistant",
   "title": "AI personal assistant for your inbox, diary and replies",
@@ -52,6 +52,11 @@
       "name": "Trip planning",
       "what": "Plans a work trip around the meeting that cannot move and checks your bookings for wrong dates and names.",
       "ask": "Here are my booking emails for the Leeds trip. Does everything line up?"
+    },
+    {
+      "name": "Live data",
+      "what": "Finds places nearby with hours and reviews, and looks things up on the web, after a priced plan and your yes.",
+      "ask": "Find a quiet cafe near King's Cross open before 8am."
     }
   ],
   "doesNot": [
@@ -68,6 +73,20 @@
     "Deleting an email, event or task",
     "Posting meeting notes to a team",
     "Spending money or booking travel"
+  ],
+  "memory": [
+    {
+      "file": "people/<name>.md",
+      "what": "a contact: who they are to the user, how they like to be reached, open threads"
+    },
+    {
+      "file": "commitments.md",
+      "what": "what the user promised to whom and by when, until done"
+    },
+    {
+      "file": "routines.md",
+      "what": "recurring tasks and how the user likes each one done"
+    }
   ],
   "needs": [
     "An AI chat app you already use, such as ChatGPT, Claude or Gemini",

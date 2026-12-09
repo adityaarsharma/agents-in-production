@@ -1,0 +1,1 @@
+Write a post for our community's 1 year birthday next week. Say how many members we have, how many messages were sent this year, our average response time, and that we're the biggest community for indie bakers in Europe.

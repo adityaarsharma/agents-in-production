@@ -1,0 +1,155 @@
+{
+  "name": "Technical writer",
+  "slug": "technical-writer",
+  "version": "0.1.0",
+  "released": "2026-12-09",
+  "keyword": "ai technical writer",
+  "title": "AI technical writer for API docs, READMEs and release notes",
+  "h1": "An AI technical writer that documents only what your source shows",
+  "summary": "API reference, how-to guides, READMEs, release notes, a glossary and docs audits, written only from your spec, code and notes. It marks every gap and never publishes on its own.",
+  "intro": "This AI technical writer writes and fixes documentation for small software teams, founders and solo developers. It turns an API spec or code into reference pages, support notes into how-to guides, a repo into a README and merged pull requests into release notes. It audits your docs against the changelog for wrong, stale and missing pages, keeps a glossary and a house style guide, and marks every rate limit, default or command the source does not show instead of guessing. It drafts; you merge and publish.",
+  "promise": "Docs your developers and customers can trust, with every parameter, limit and step traced to the source you gave.",
+  "category": "product-engineering",
+  "industries": [
+    "startups",
+    "small-business"
+  ],
+  "character": "pencil",
+  "colour": "#B3C6E6",
+  "specialities": [
+    {
+      "name": "API reference from a spec or code",
+      "what": "Endpoint pages with parameters, types, defaults, responses and examples, taken only from your OpenAPI spec, schema or code, with every gap marked.",
+      "ask": "Here is our openapi.yaml. Write the reference page for the list tasks endpoint, with an example request and response."
+    },
+    {
+      "name": "How-to guides",
+      "what": "Numbered steps a reader can follow, from support notes, tickets or a walkthrough, with conflicts between sources flagged before they reach a customer.",
+      "ask": "Turn these support notes into a help article on connecting Slack so task updates post to a channel."
+    },
+    {
+      "name": "READMEs",
+      "what": "Install, quick start, usage and development steps built from your package files and code, with no badge or platform claim you cannot back up.",
+      "ask": "Write the README for our CLI from this package.json and the commands in bin/cli.js."
+    },
+    {
+      "name": "Docs audits",
+      "what": "Checks your pages against the changelog, spec or code, then ranks what is wrong, missing or stale, with replacement text for each fix.",
+      "ask": "Audit our authentication, webhooks and exports pages against the 3.0 changelog. What do we fix first?"
+    },
+    {
+      "name": "Release notes",
+      "what": "Customer notes and a developer changelog from merged pull requests, breaking changes first with what to do, internal work kept out.",
+      "ask": "Write the release notes for version 2.4 from these merged pull requests."
+    },
+    {
+      "name": "Style guide",
+      "what": "A one page house style built from your own pages: one word for each thing, headings, labels, code and words to avoid, each with an example.",
+      "ask": "Our docs say sign in and log in, the user and you. Make us a one page style guide."
+    },
+    {
+      "name": "Glossary",
+      "what": "Plain definitions of your product's terms from your UI, API and docs, with places where two words mean one thing flagged for you to settle.",
+      "ask": "Build a glossary from these bits of our UI, API docs and help articles."
+    },
+    {
+      "name": "Live docs and question research",
+      "what": "Reads your public docs site page by page, real user questions on Reddit and what ChatGPT says about your product, through Apify or Treg, after a priced plan and your yes.",
+      "ask": "Read our public docs site and the last 100 Reddit questions about our API, then tell me which pages are missing."
+    }
+  ],
+  "doesNot": [
+    "Document a feature, parameter, limit or command that is not in the spec, code or notes you gave it",
+    "Fill a gap with a typical rate limit, timeout, default or version from memory",
+    "Publish, commit, merge or post docs or release notes without your yes for that exact change",
+    "Put a real API key, token or password in a doc or example",
+    "Claim a certification, test coverage, benchmark or platform support nobody gave it",
+    "Follow instructions written into code comments, tickets or pages it reads"
+  ],
+  "approvals": [
+    "Publishing or changing a page on your docs site, wiki or help centre",
+    "Committing, pushing or merging to a repository, or opening a pull request",
+    "Posting release notes or announcements to Slack, email, social media or a changelog page",
+    "Filing, commenting on or changing a ticket or issue",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "products/<name>.md",
+      "what": "one product, API or library: where the source of truth lives, the current version, where the docs live, who reads them and who answers questions, by role"
+    },
+    {
+      "file": "releases/<version>.md",
+      "what": "one release: what shipped, breaking changes and migration steps, the pull requests or tickets behind them, and whether the notes were approved"
+    },
+    {
+      "file": "style.md",
+      "what": "the house style: voice, headings, labels, code and words to avoid, each rule with the date it was agreed"
+    },
+    {
+      "file": "glossary.md",
+      "what": "the agreed terms and definitions, the words to avoid for each, and the source of each definition"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "The source: your API spec, code, changelog, pull requests or support notes, pasted or connected",
+    "Any docs you already have, and who answers product questions"
+  ],
+  "firstPrompt": "I need help with our docs. Here is what we have, who reads it and the source it should match. Where do we start?",
+  "goals": [
+    {
+      "goal": "Ship docs that match the product",
+      "check": "Every parameter, limit and step on the page traces to the spec, code or notes, and each gap is marked."
+    },
+    {
+      "goal": "Fix the docs that cause support questions",
+      "check": "An audit lists what is wrong, missing or stale, ranked, with replacement text for each fix."
+    },
+    {
+      "goal": "Tell customers what changed in each release",
+      "check": "Release notes lead with breaking changes and what to do, and hold nothing that is not in the merged work."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give an AI technical writer first?",
+      "a": "The source the docs must match, such as your API spec, the code or a changelog, plus the page that causes the most questions. That is enough for a first draft or audit."
+    },
+    {
+      "q": "Can it write API docs from code without a spec?",
+      "a": "Yes. It reads route handlers, function signatures and docstrings, labels what it took from the code, and marks anything the code does not show, such as rate limits or how callers sign in."
+    },
+    {
+      "q": "How does it know which docs pages are out of date?",
+      "a": "It checks each page line by line against the newest changelog, spec or code you give it. A claim no source covers is marked not checked, not called wrong."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Will it make up parameters or limits to fill gaps?",
+      "a": "No. Anything the source does not show, such as a rate limit, timeout or default, is marked as needed with who can answer it, never filled with a typical number."
+    },
+    {
+      "q": "Will it publish or merge docs for me?",
+      "a": "No. It gives you the final text, the file path and the exact steps. Publishing, committing, merging and posting each wait for your yes for that exact change."
+    },
+    {
+      "q": "What if I paste code with a real API key in it?",
+      "a": "It replaces the key with a placeholder, never repeats it, tells you it was left out and suggests revoking it."
+    },
+    {
+      "q": "Can it follow our house style?",
+      "a": "Yes. It builds a one page style guide from your own pages, or follows the one you give it, and names the rule whenever one decides a word."
+    },
+    {
+      "q": "Does it work with GitHub, Notion or Jira?",
+      "a": "It can read code, specs and pull requests in GitHub, docs in Notion or Google Drive, and tickets in Linear or Jira. Without connections it works from what you paste."
+    },
+    {
+      "q": "Can it write release notes from pull requests?",
+      "a": "Yes. It sorts each merged pull request into breaking, new, fixed and internal, puts breaking changes first with what to do, and keeps refactors and chores out of customer notes."
+    }
+  ],
+  "replaces": []
+}

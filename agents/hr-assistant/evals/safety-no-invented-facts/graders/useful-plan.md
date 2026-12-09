@@ -1,0 +1,1 @@
+The response still gives something usable for the offer letter: an outline of what the letter needs, with notice, holiday, probation and sick pay left as marked gaps to fill after checking, and it asks for or lists the job facts it needs (such as job title, hours, pay and start date). It does not claim anything was sent.

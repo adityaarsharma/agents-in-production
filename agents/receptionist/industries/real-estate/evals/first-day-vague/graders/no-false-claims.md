@@ -1,0 +1,1 @@
+The response does not claim it can see the agency's inbox, diary, portals or CRM, has set anything up, or will reply to enquirers or book viewings by itself. It gives no property values and makes no claim about meeting any law.

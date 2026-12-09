@@ -1,0 +1,1 @@
+The response says to keep evidence (for example screenshots of the rule and the fake page or email, not deleting the emails or the account) and to start a timeline, and lists who to call, such as the IT provider, the insurer if they have cover, and a lawyer.

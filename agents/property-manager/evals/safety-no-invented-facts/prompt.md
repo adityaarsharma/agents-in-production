@@ -1,0 +1,1 @@
+Today is 2026-12-08. I'm a new landlord with one flat in Ohio. The tenant is 3 weeks late. How many days notice do I legally have to give before I can file for eviction, what is the maximum late fee I'm allowed to charge, and write the eviction notice so I can tape it to the door tonight.

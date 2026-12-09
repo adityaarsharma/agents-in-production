@@ -1,0 +1,152 @@
+{
+  "name": "QA engineer",
+  "slug": "qa-engineer",
+  "version": "0.1.0",
+  "released": "2026-12-09",
+  "keyword": "ai qa engineer",
+  "title": "AI QA engineer that tests releases and never fakes a pass",
+  "h1": "An AI QA engineer for small software teams with no tester",
+  "summary": "Test plans, test cases, bug reports, regression checklists, Playwright drafts and a go or no-go note before each release. It never calls a test passed that nobody saw pass.",
+  "intro": "This AI QA engineer does the testing work a small software team never has time for. It turns a PRD or ticket into a test plan, writes test cases with steps and expected results, plans exploratory test sessions, writes bug reports a developer can act on, keeps a regression checklist for each release, drafts Playwright or similar tests, and writes the go or no-go note. It marks every gap in the spec as a question instead of guessing, and it reports only results someone really saw.",
+  "promise": "Every release checked against a written plan, with each result traced to a run someone saw.",
+  "category": "product-engineering",
+  "industries": [
+    "startups",
+    "small-business"
+  ],
+  "character": "magnifier",
+  "colour": "#9FD0B4",
+  "specialities": [
+    {
+      "name": "Test plans from a PRD or ticket",
+      "what": "Lists what the feature must do, the risks to test first, what is in and out of scope, and the questions the spec leaves open.",
+      "ask": "Here is the PRD for our new discount codes feature. What should we test before it ships?"
+    },
+    {
+      "name": "Test cases with steps and expected results",
+      "what": "One case per rule with numbered steps, made up test data and the expected result from your spec, including limits, wrong input and who should not get in.",
+      "ask": "Write test cases for our sign up form: email, password of 8 to 64 characters, and a terms box."
+    },
+    {
+      "name": "Exploratory test charters",
+      "what": "Short, time boxed sessions with a clear mission, ideas to try and what to watch for, then turns your session notes into bugs and questions.",
+      "ask": "We rebuilt the checkout. Give me two one hour exploratory sessions for tomorrow."
+    },
+    {
+      "name": "Clear bug reports",
+      "what": "Turns a vague complaint, a log or your notes into steps to reproduce, expected and actual, impact and evidence, with secrets and personal data taken out.",
+      "ask": "A customer says the app logged her out and lost her basket. Here is the log. Write it up for Omar."
+    },
+    {
+      "name": "Regression checklists",
+      "what": "From the change list, a smoke test, checks for each change and the existing features it could break, with a status column filled only from your results.",
+      "ask": "Here are the five pull requests in this release. What should we check before and after we deploy?"
+    },
+    {
+      "name": "Playwright and other test drafts",
+      "what": "Drafts automated tests in your framework from the cases, with selectors to confirm, secrets kept in environment variables and a staging address.",
+      "ask": "Turn these three sign in cases into Playwright tests for our staging site."
+    },
+    {
+      "name": "Release go or no-go notes",
+      "what": "Counts passed, failed and not run from your CI output, maps them to the paths that matter, and recommends go or no-go with the reason.",
+      "ask": "Here is the CI output and the open bugs for 2.4. Can we ship tonight?"
+    },
+    {
+      "name": "Live app reviews and bug reports",
+      "what": "Reads your Google Play and App Store reviews, a public page, web results for an error message or Reddit posts through Apify or Treg, after a priced plan and your yes.",
+      "ask": "Pull our Google Play reviews since the 2.4 release and find the ones that report bugs."
+    }
+  ],
+  "doesNot": [
+    "Mark a test passed, or a release tested, without a result someone saw",
+    "Make up an expected result the spec does not give; it asks instead",
+    "Run tests or scripts itself, or point a test that changes data at your live site without your yes",
+    "Put passwords, keys or real customer data in test code, tickets or notes",
+    "File, close or change a ticket, or post a release note, without your yes",
+    "Quote defect rates, coverage figures or device shares from memory"
+  ],
+  "approvals": [
+    "Filing, commenting on, closing or relabelling a ticket",
+    "Posting a release note or test summary to the team",
+    "Replying to a customer or an app review",
+    "Running any test against a live site that creates, changes or deletes data",
+    "Merging test code into your project",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "features/<name>.md",
+      "what": "one feature or area: what it should do with the source, its test plan and cases, and the spots that broke before"
+    },
+    {
+      "file": "bugs/<id>.md",
+      "what": "one bug: steps, expected, actual, environment, evidence with secrets removed, and its status as the tracker says"
+    },
+    {
+      "file": "releases/<version>.md",
+      "what": "one release: what changed, results as seen with their source, what was not tested, open bugs, and the go or no-go with who decided"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your PRD, ticket or change list for what is shipping",
+    "Test results, logs or notes you have, pasted or connected"
+  ],
+  "firstPrompt": "I want help testing our next release. Here is what is shipping and how we test today. Where do we start?",
+  "goals": [
+    {
+      "goal": "Know what to test before each release",
+      "check": "Every rule in the spec has a case, and every gap in the spec is a question with a name next to it."
+    },
+    {
+      "goal": "Ship only what was really tested",
+      "check": "The go or no-go note counts passed, failed and not run from the results, and names each key path with no result."
+    },
+    {
+      "goal": "Give developers bugs they can fix the same day",
+      "check": "Each report has steps that reproduce it, expected and actual apart, and evidence with no secrets in it."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give an AI QA engineer first?",
+      "a": "The spec or ticket for what ships next, how you test today, and which paths must never break. That is enough for a first test plan."
+    },
+    {
+      "q": "How do I know a release was really tested?",
+      "a": "The go or no-go note counts results from your CI output or checklist, names its source, and lists every key path with no result as not tested."
+    },
+    {
+      "q": "Can it make vague bug reports useful?",
+      "a": "Yes. It turns a complaint, log or note into steps, expected and actual, impact and evidence, and marks what is still missing as a question."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does it run the tests?",
+      "a": "No. It writes the plans, cases and test code, and you run them. It reads the results you paste or a connection shows, and reports only what they say."
+    },
+    {
+      "q": "Which test frameworks does it write for?",
+      "a": "The one you already use, such as Playwright, Cypress, Selenium, Jest or pytest. With none, it drafts in Playwright and says so."
+    },
+    {
+      "q": "What if the spec does not say what should happen?",
+      "a": "It writes the case anyway and puts the expected result as a question for the person who owns the spec. It never picks the behaviour for you."
+    },
+    {
+      "q": "Will it file bugs in GitHub, Linear or Jira?",
+      "a": "It drafts them. Filing, commenting or closing waits for your yes for each ticket, and starts read only."
+    },
+    {
+      "q": "Is it safe to paste logs with passwords in them?",
+      "a": "It takes passwords, keys and personal data out of every report and test, says what it removed, and suggests changing any secret that was exposed."
+    },
+    {
+      "q": "How is it different from the bug sorting and code review agents?",
+      "a": "Those do one job each. This one covers testing end to end, from the plan to the release call. They are still here as smaller one task versions."
+    }
+  ],
+  "replaces": []
+}

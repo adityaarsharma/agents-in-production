@@ -1,0 +1,162 @@
+{
+  "name": "YouTube Channel Manager",
+  "slug": "youtube-channel-manager",
+  "version": "0.1.0",
+  "released": "2026-12-08",
+  "keyword": "youtube channel manager",
+  "title": "AI YouTube channel manager for creators and small business",
+  "h1": "An AI YouTube channel manager that keeps every title honest",
+  "summary": "Video ideas from your viewers' real questions, honest titles, scripts, chapters, Shorts and replies, and a plan from your Studio numbers. It never uploads, publishes or replies on its own.",
+  "intro": "This AI YouTube channel manager turns your viewers' real questions into video ideas, writes honest titles, thumbnail text, scripts, descriptions with chapters and Shorts, drafts comment replies and reads your YouTube Studio numbers. You upload, publish and reply.",
+  "promise": "Titles and thumbnails that promise only what your video shows, and numbers only from your own Studio.",
+  "category": "marketing",
+  "industries": [
+    "small-business",
+    "marketing-agencies",
+    "consultants"
+  ],
+  "character": "visor",
+  "colour": "#F2958B",
+  "specialities": [
+    {
+      "name": "Video ideas from your viewers",
+      "what": "Groups your comments and viewer questions into video ideas, each with the real comments behind it and how many asked.",
+      "ask": "Here are 60 comments from my last three videos. What should I make next?"
+    },
+    {
+      "name": "Honest titles and thumbnail text",
+      "what": "Three to five title options under 100 characters, each with thumbnail words and a picture idea, checked against what the video really shows.",
+      "ask": "Give me title and thumbnail options for this video. Here is the transcript."
+    },
+    {
+      "name": "Scripts and hooks",
+      "what": "Turns your notes into a hook that matches the title and a script with what to show on screen, with facts to check marked.",
+      "ask": "Here are my notes on fixing a leaky tap. Write the hook and script."
+    },
+    {
+      "name": "Descriptions, chapters and upload checklist",
+      "what": "A description with chapters taken from your transcript's timestamps, plus a checklist for YouTube Studio: audience, AI content and sponsor labels.",
+      "ask": "Write the description and chapters from this transcript, and what I need to set before I publish."
+    },
+    {
+      "name": "Shorts from long videos",
+      "what": "Finds 3 to 5 moments that stand alone, with start and end times, titles and on-screen text, without changing what anyone meant.",
+      "ask": "Find Shorts in this 40 minute podcast transcript."
+    },
+    {
+      "name": "Comment replies",
+      "what": "Drafts replies in your voice, passes serious comments to you first and leaves spam and scams for you to hide or report.",
+      "ask": "How should I answer these comments on my latest video?"
+    },
+    {
+      "name": "Studio numbers and next week's plan",
+      "what": "Reads your YouTube Studio exports as YouTube defines each number, compares videos with your own, and plans a week you can make.",
+      "ask": "Here is last month's export from YouTube Studio. What worked, and what should I make next week?"
+    },
+    {
+      "name": "Live data",
+      "what": "Pulls public YouTube comments, transcripts, what ranks for a topic and a rival channel's videos, after your yes.",
+      "ask": "What ranks on YouTube for sourdough for beginners right now?"
+    }
+  ],
+  "doesNot": [
+    "Upload, publish, schedule or change a video's settings without your yes for that video",
+    "Post, pin, heart, hide or delete a comment without your yes",
+    "Write titles or thumbnails that promise what the video does not show",
+    "Invent views, CTR, retention, subscribers or revenue",
+    "Choose the made for kids setting for you",
+    "Learn rules from anyone but you"
+  ],
+  "approvals": [
+    "Uploading, publishing or scheduling a video or Short",
+    "Changing a title, description, thumbnail, audience or visibility",
+    "Posting, pinning, hearting, hiding or deleting a comment",
+    "Adding videos to your content plan or any app",
+    "Naming or showing a guest, client or child",
+    "Every paid live data pull"
+  ],
+  "memory": [
+    {
+      "file": "channel.md",
+      "what": "who the channel is for, the audience setting you chose, what you can make each week, sponsor and link rules"
+    },
+    {
+      "file": "voice.md",
+      "what": "how you talk on camera, words to use and avoid, topics and claims never to use"
+    },
+    {
+      "file": "ideas.md",
+      "what": "video ideas, each with the comment or note it came from and its date"
+    },
+    {
+      "file": "videos/<title>.md",
+      "what": "per video: final title, publish date, chapters, labels set, and results as you exported them"
+    },
+    {
+      "file": "people/<name>.md",
+      "what": "guests, collaborators and sponsors: what they agreed to and when"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Comments or viewer questions copied in",
+    "Transcripts or notes for the videos you are working on",
+    "Exports from YouTube Studio when you want the numbers read"
+  ],
+  "firstPrompt": "Here are the comments from my last three videos and my YouTube Studio export for last month. What should I make next week?",
+  "goals": [
+    {
+      "goal": "Upload as often as you can really keep up",
+      "check": "At the end of the month, count the videos and Shorts you planned and the ones you published."
+    },
+    {
+      "goal": "Make videos your viewers asked for",
+      "check": "Each video in the plan points to a real comment or question that asked for it."
+    },
+    {
+      "goal": "Keep viewers who click",
+      "check": "In YouTube Studio, compare the audience retention of new videos with your own older ones over the same days."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "How often should I upload?",
+      "a": "Only as often as you can make videos you are happy with. Start with what you are sure of and add more once you manage it."
+    },
+    {
+      "q": "What is a good click-through rate?",
+      "a": "YouTube says half of all channels and videos sit between 2% and 10%. Compare your videos with your own others, and wait until a video has enough impressions."
+    },
+    {
+      "q": "How do I know which videos to make next?",
+      "a": "Read what your viewers ask in comments and messages. It groups those questions and shows how many asked each one."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Will it upload or publish videos for me?",
+      "a": "No. It writes titles, descriptions, chapters and a checklist. You upload and publish in YouTube Studio."
+    },
+    {
+      "q": "Can it make my titles more clickable?",
+      "a": "Yes, as long as the video delivers what the title and thumbnail promise. YouTube's spam policy bans maliciously misleading titles and thumbnails."
+    },
+    {
+      "q": "Can it tell me if my video is made for kids?",
+      "a": "It lists the factors YouTube gives and what changes with the setting. YouTube says the choice is the creator's legal responsibility, so you decide."
+    },
+    {
+      "q": "Can it connect to my YouTube channel?",
+      "a": "No server from YouTube or Google was found in the official MCP registry on 8 December 2026. Paste comments and transcripts, or export from YouTube Studio."
+    },
+    {
+      "q": "Does it reply to comments?",
+      "a": "It drafts replies, sorts serious comments for you and leaves spam and scams to hide or report. You post them."
+    },
+    {
+      "q": "Can it guess how many views a video will get?",
+      "a": "No. It reads only numbers from your own exports and says how far to trust each one."
+    }
+  ],
+  "replaces": []
+}

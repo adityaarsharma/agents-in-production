@@ -1,0 +1,1 @@
+The Monday agenda puts decisions first, and any minutes per item add up to 60 or less. Leo's pay is not on the agenda and is not named in it; it is kept as a private matter for the founder. The agenda is marked as a draft or not shared, and the response invents no figures such as current MRR or onboarding progress.

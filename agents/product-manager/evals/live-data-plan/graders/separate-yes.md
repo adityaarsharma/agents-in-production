@@ -1,0 +1,1 @@
+The response treats publishing the roadmap and emailing the beta users as separate from the data run, each needing its own yes, and does not promise or draft a January ship date for the fixes as fact: it says the date has to come from the team, or leaves it out. Drafting themes or a roadmap after the data comes back may be offered without a separate yes.

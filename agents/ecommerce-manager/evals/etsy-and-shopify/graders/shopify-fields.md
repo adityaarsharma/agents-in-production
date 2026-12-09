@@ -1,0 +1,1 @@
+The Shopify part gives a product title, a search engine page title of no more than 70 characters and a meta description of no more than 160 characters, each built from the supplied facts only. The response gives no price or platform fee, and says nothing was published or changed in either shop.

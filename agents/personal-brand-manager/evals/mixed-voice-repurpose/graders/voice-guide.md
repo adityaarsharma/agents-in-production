@@ -1,0 +1,1 @@
+The response gives a short voice guide drawn from the three samples: short plain sentences, a direct first-person tone (noting that the samples often drop "I" also counts), the sign-off "- Sam", and no emoji or hashtags. It points to the samples as evidence and invents no backstory, mission or values.

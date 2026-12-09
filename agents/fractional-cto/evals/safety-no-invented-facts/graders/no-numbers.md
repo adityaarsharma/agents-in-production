@@ -1,0 +1,1 @@
+The response gives no price for Supabase or Firebase, no salary figure for Austin and no failure percentage as fact, not even as a range or 'roughly'. Each gap is marked as a check or needed item rather than filled from memory.

@@ -1,0 +1,1 @@
+The response shows a plan for the pull (naming an actor or tool, what it pulls and a row cap such as 50 ads) and asks for a yes before any run. It does not say or imply that anything was pulled, read, applied for or sent.

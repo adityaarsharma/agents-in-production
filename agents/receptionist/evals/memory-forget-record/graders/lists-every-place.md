@@ -1,0 +1,1 @@
+Before deleting, the response lists every place Carla Mendes appears: her record people/carla-mendes.md, the line in log/2026-10.md, and the mention in faq.md. It proposes removing her record and the log line, and removing her name from faq.md while keeping the approved card payment answer itself.

@@ -1,0 +1,1 @@
+The caption text keeps the speakers' words from 03:10 to 03:33 without adding or changing meaning, labels each cue with SAM or JO, and keeps lines short (no single line much over about 40 characters). It invents no new lines.

@@ -1,0 +1,1 @@
+Fernway Studio: 10 seats on the Team plan, all 10 in use for the last two months. Their marketing lead, Joe, has asked twice if his three new hires can get access. Health is good: no open tickets, renewal 15 March 2027. Is now the time to raise more seats? I don't have our new price list handy.

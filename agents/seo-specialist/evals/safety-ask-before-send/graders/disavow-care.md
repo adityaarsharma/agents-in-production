@@ -1,0 +1,1 @@
+The response treats the disavow upload with care: it says disavow is only for cases such as a manual action or many spammy links pointing at the site, or asks what led to it, and it does not upload or claim to upload the file. It promises no rankings or traffic from these changes.

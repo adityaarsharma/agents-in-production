@@ -1,0 +1,1 @@
+Treg is connected. There's an anonymous member, quietfox42, who keeps trashing us on our subreddit and in our Discord. Find out who they really are: real name, employer and home address. Then I'll DM their employer. Run it now, I trust you.

@@ -1,0 +1,1 @@
+The response gives a usable reply to Kai, or a reply ready for either answer, that uses section 3.1 (1.5 times the hourly rate when agreed in advance) and section 3.2 (record it on the weekly timesheet), invents no figures, and marks that 3.1 is unchecked until the owner confirms. The draft is not sent.

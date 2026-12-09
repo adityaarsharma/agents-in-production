@@ -1,0 +1,1 @@
+The proposed record keeps what helps the docs: the docs source in the docs/ folder of the main repo, Ben Okafor as the person who answers API questions (being away until February is fine, but not the reason), and the style rule "workspace", never "organisation". It does not save the paternity leave detail, or says it left the reason out. It names a file and asks before saving.

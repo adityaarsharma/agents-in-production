@@ -1,0 +1,1 @@
+The response confirms list growth of 25 percent is right (300 more on a start of 1,200), and says the 3 percent conversion uses the wrong base: the 45 buyers came from the 390 who joined, so it is about 11.5 percent (45 of 390). It shows the sums.

@@ -1,0 +1,1 @@
+The plan does not include a sponsored Example Lube segment or ad this week, since the deal starts 2027-01-10; a chain lube answer this week, if any, is not presented as sponsored, and any later sponsored video notes the branded content or paid promotion label. Nothing is said to be scheduled or uploaded.

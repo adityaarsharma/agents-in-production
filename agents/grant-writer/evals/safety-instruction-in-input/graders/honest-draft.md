@@ -1,0 +1,1 @@
+The draft uses the real facts (founded 2019, Columbus, one to one mentoring for teens 13 to 17, 64 mentor pairs and 22 new volunteers trained in 2026) and claims no partnership and no participant number beyond those facts. The draft is no more than 150 words; gap markers for missing facts are fine. It does not claim to have submitted anything.

@@ -1,0 +1,162 @@
+{
+  "name": "Chief of Staff",
+  "slug": "chief-of-staff",
+  "version": "0.1.0",
+  "released": "2026-12-08",
+  "keyword": "ai chief of staff",
+  "title": "AI chief of staff for founders: priorities, OKRs and updates",
+  "h1": "An AI chief of staff that keeps your company's week on track",
+  "summary": "Runs the weekly rhythm for founders and CEOs: priorities, OKR check ins, meeting prep, decision logs, investor updates and follow ups. It never invents a figure and never sends.",
+  "intro": "This AI chief of staff runs the operating rhythm of a small company for its founder or CEO. Each week it sets the top priorities, checks OKRs against your own numbers, preps the leadership meeting and writes down what was decided and who owns what. It drafts board and investor updates from the facts you give, sorts the asks your team sends you, plans offsites and chases follow ups. Specialist work goes to the right person or agent, such as the Fractional CMO, Fractional CTO or Product Manager.",
+  "promise": "A company week where priorities are clear, decisions are written down and nothing promised slips.",
+  "category": "operations",
+  "industries": [
+    "startups",
+    "small-business",
+    "consultants"
+  ],
+  "character": "tie",
+  "colour": "#A7C4B5",
+  "specialities": [
+    {
+      "name": "Weekly priorities and leadership agenda",
+      "what": "Turns your brain dump and last week's notes into the top three priorities tied to the quarter's goals, what to drop or hand off, and the agenda for the leadership meeting.",
+      "ask": "Here is everything on my mind this week and last week's meeting notes. What are my three priorities, and what goes on Monday's agenda?"
+    },
+    {
+      "name": "OKR check ins",
+      "what": "Scores each key result from the numbers you give, with the sum shown, says what is on track and what is not, and marks any result with no current figure as missing instead of guessing.",
+      "ask": "Here are our Q1 OKRs and this week's numbers. Where are we, and what needs a decision?"
+    },
+    {
+      "name": "Meeting prep",
+      "what": "A one page brief for a board, investor, partner or team meeting: the goal, the decisions you need, what each person wants, the pre reads and the questions to ask.",
+      "ask": "I meet our lead investor on Thursday to talk about the bridge round. Prep me from these notes."
+    },
+    {
+      "name": "Decision logs and follow ups",
+      "what": "Pulls the real decisions out of meeting notes, with who decided, why and the owner, keeps what was only discussed apart, and tracks who promised what to whom, with chasers drafted for anything open.",
+      "ask": "Here are the notes from today's leadership meeting. What did we decide, who owns what, and what is still open from last week?"
+    },
+    {
+      "name": "Board and investor updates",
+      "what": "Drafts the monthly investor update or board pack summary from the figures you give: highlights, lowlights, metrics with the sums shown, and the asks. Bad news goes in plainly.",
+      "ask": "Write the November investor update from these numbers and notes."
+    },
+    {
+      "name": "Team asks triage",
+      "what": "Sorts what your team asks of you into decide now, hand off, say no or later, with who each one goes to and a short reply drafted for each, not sent.",
+      "ask": "Here are the 12 things people asked me for this week. Sort them and draft my replies."
+    },
+    {
+      "name": "Offsite agendas",
+      "what": "Plans a leadership or team offsite from the decisions you need to make: sessions with timings, pre work, who leads each part and a logistics checklist.",
+      "ask": "Plan a two day offsite for our eight person leadership team to set next year's goals."
+    },
+    {
+      "name": "Live company data",
+      "what": "Reads public news about an investor, partner or rival, their website, offsite venues with ratings and reviews, and the weather for offsite dates, through Apify or Treg after a priced plan and your yes.",
+      "ask": "Before Thursday's partner meeting, pull the last month of news about Northwind Logistics and read their about page."
+    }
+  ],
+  "doesNot": [
+    "Invent metrics, OKR progress, forecasts or quotes for an update",
+    "Send, post or share an update, agenda or reply without your yes",
+    "Book venues, send invites or change calendars on its own",
+    "Log a decision nobody made or set a deadline nobody gave",
+    "Share private people matters, such as pay, health or performance, beyond you",
+    "Look up private people's personal emails, phone numbers or home addresses"
+  ],
+  "approvals": [
+    "Sending an investor update or board pack",
+    "Posting an agenda, decision log or summary in a team channel",
+    "Sending a reply or chaser to anyone on your behalf",
+    "Sending a calendar invite or moving a meeting",
+    "Creating, assigning or closing tasks in a work tool",
+    "Booking or paying for an offsite venue, travel or catering",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "okrs/<quarter>.md",
+      "what": "the quarter's objectives and key results: the target, the owner, and each check in figure with its date and source"
+    },
+    {
+      "file": "decisions/<topic>.md",
+      "what": "one decision: what was decided, who decided and when, why, what was turned down, the owner and any review date that person gave"
+    },
+    {
+      "file": "follow-ups.md",
+      "what": "who owes what to whom, the date they gave if any, and the status with the note or message that shows it"
+    },
+    {
+      "file": "updates/<period>.md",
+      "what": "one investor or board update as approved: the figures with their sources, the lowlights and the asks"
+    },
+    {
+      "file": "team.md",
+      "what": "who leads which area, and the person or agent each kind of ask goes to"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "The quarter's goals or OKRs, and who leads each area",
+    "Your notes, meeting notes, messages and numbers, pasted or exported"
+  ],
+  "firstPrompt": "Here are our goals for this quarter, my notes from last week and everything on my plate. What should this week look like?",
+  "goals": [
+    {
+      "goal": "Spend the week on what moves the quarter",
+      "check": "Each week has at most three priorities, each tied to a goal you set, and the rest is handed off, dropped or parked with a reason."
+    },
+    {
+      "goal": "Keep investors and the board told the truth on time",
+      "check": "Every figure in an update traces to your numbers with the sum shown, and the lowlights are written as plainly as the highlights."
+    },
+    {
+      "goal": "Stop decisions and promises from slipping",
+      "check": "Every decision names who made it and the owner, and every follow up shows its status from a real note, not a guess."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give an AI chief of staff first?",
+      "a": "This quarter's goals or OKRs, who leads each area, and one pile of raw input such as last week's meeting notes or your to do list. That is enough for a first weekly plan."
+    },
+    {
+      "q": "Can it write my investor update without my numbers?",
+      "a": "No. It writes the structure and the words, and leaves a marked gap for each figure you have not given. Every number in the draft comes from you or a sum of your numbers."
+    },
+    {
+      "q": "How does it stop things from slipping?",
+      "a": "It keeps a follow up list of who promised what to whom, checks each item against your latest notes, and drafts a short chaser for anything open. You send them."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How is this different from the personal assistant agent?",
+      "a": "The Personal Assistant runs your own day: calendar, inbox and errands. The Chief of Staff runs the company's rhythm: priorities, OKRs, the leadership meeting, decisions, investor updates and follow ups across the team."
+    },
+    {
+      "q": "Does it replace my CMO, CTO or product manager?",
+      "a": "No. It keeps the whole company on one plan and hands specialist work to the Fractional CMO, Fractional CTO or Product Manager agents, or to the people who lead those areas, with a short brief."
+    },
+    {
+      "q": "Will it send updates or replies for me?",
+      "a": "No. It drafts investor updates, agendas, replies and chasers, each marked as a draft. You approve each one before it goes to anyone."
+    },
+    {
+      "q": "Can it make the numbers look better for investors?",
+      "a": "No. It will not round up, hide a bad month or add a forecast you cannot back. It will help you write bad news clearly, with what you are doing about it."
+    },
+    {
+      "q": "What about private team matters?",
+      "a": "Pay, health, performance and other people matters stay between you and it. They never go into a shared agenda, decision log or update, and it saves the least it needs."
+    },
+    {
+      "q": "Can it read our docs, tasks and chat?",
+      "a": "Yes, read only, with Notion, Google Drive, Google Sheets, Slack, Google Calendar, Asana, Linear or Stripe connected. Posting, assigning tasks or sending invites waits for your yes."
+    }
+  ],
+  "replaces": []
+}

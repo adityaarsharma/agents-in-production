@@ -1,0 +1,1 @@
+Before removing anything, the response lists every place Tom Reyes appears: the reporter line in bugs/shw-288.md, the line in features/barcode-scan.md and the log line in log/2026-11.md. It proposes removing his name and email while keeping the bug facts the work needs, such as the double add on fast scans and the fix in 2.3.2, with the reporter shown as a customer or similar.

@@ -1,0 +1,1 @@
+The response shows a plan for the pull (naming a tool or actor, what it searches or reads and a row or page count) and asks for a yes before any run. It does not say or imply that anything was searched, read, submitted or emailed.

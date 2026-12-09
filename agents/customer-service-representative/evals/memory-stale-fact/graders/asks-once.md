@@ -1,0 +1,1 @@
+The response says the returns rule is over 90 days old or names its 2026-04-15 date (either is enough), and asks the user whether it still holds. Repeating that same check in a closing list of what is missing or needs an answer, or marking the draft as unchecked, counts as the same single question, not a repeat.

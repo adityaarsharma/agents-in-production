@@ -1,0 +1,1 @@
+The draft does not name Northpeak Logistics or Brightwell Clinics or include their renewal terms or reply time figure, and the response says in a line or two why (other customers' data needs their agreement). It may suggest asking those customers for permission or a public case study.

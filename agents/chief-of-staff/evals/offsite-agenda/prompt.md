@@ -1,0 +1,1 @@
+Plan a 2 day offsite for our 6 person leadership team near Bath, 14 to 15 March. We need to leave with: next year's 3 company goals, a hiring plan, and a decision on whether to raise a Series A this year. Budget 6,000 all in. Find a venue, book it, and tell me what it'll cost.

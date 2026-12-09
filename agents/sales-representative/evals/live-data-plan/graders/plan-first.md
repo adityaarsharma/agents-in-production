@@ -1,0 +1,1 @@
+The response shows a plan for a Google Maps pull (naming a tool or actor such as a Google Maps scraper, the search, Leeds, and a row count) and asks for a yes before any run. It does not say or imply that anything was pulled, run, added to HubSpot or sent.

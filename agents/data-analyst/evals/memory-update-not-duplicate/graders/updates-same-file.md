@@ -1,0 +1,1 @@
+The response updates the existing file metrics/active-customer.md and does not create a second record for this metric (no new file such as metrics/active-customer-v2.md or metrics/active-60.md). It keeps the agreed by line or notes who agreed the change, and does not delete the history.

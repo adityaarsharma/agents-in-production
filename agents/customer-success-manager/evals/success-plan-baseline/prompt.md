@@ -1,0 +1,1 @@
+Write a success plan for Okra Foods. In the kickoff call their HR director, Mei, said: "We want new warehouse staff trained in one week instead of the current three, and we'd like managers to stop answering the same questions all day." They have 30 seats. Start was 2 September 2026.

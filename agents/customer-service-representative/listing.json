@@ -1,7 +1,7 @@
 {
   "name": "Customer Service Representative",
   "slug": "customer-service-representative",
-  "version": "0.3.0",
+  "version": "0.6.0",
   "released": "2026-12-08",
   "keyword": "ai customer service agent",
   "title": "AI customer service agent for replies, reviews and refunds",
@@ -15,11 +15,17 @@
     "ecommerce",
     "retail",
     "restaurants",
-    "hotels"
+    "hotels",
+    "startups"
   ],
   "character": "headset",
   "colour": "#8ED6C8",
   "specialities": [
+    {
+      "name": "Set up for your kind of business",
+      "what": "Asks once whether you sell software to companies or sell to the public, then handles admins, seats and bug reports, or orders, delivery and returns, to match.",
+      "ask": "We sell software to companies. Set yourself up for that."
+    },
     {
       "name": "Ticket replies",
       "what": "Answers customer questions from your help articles and shows which article it used.",
@@ -70,6 +76,20 @@
     "Changing a ticket's status, tags or owner",
     "Anything involving money: refunds, credits, discounts, gestures",
     "Posting a hand-off note to a shared channel or help desk"
+  ],
+  "memory": [
+    {
+      "file": "customers/<name>.md",
+      "what": "how to address them, past cases with dates, anything promised and who promised it"
+    },
+    {
+      "file": "cases/<id>.md",
+      "what": "an open case: what they want, what was said, next step, who decides"
+    },
+    {
+      "file": "known-issues.md",
+      "what": "problems many customers report right now, the article or fix, the date first seen"
+    }
   ],
   "needs": [
     "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
@@ -123,8 +143,8 @@
       "a": "No. Pasted emails and help articles are enough. Connecting Zendesk, Intercom, Gmail or Notion is optional, and the Intercom connection cannot send replies."
     },
     {
-      "q": "Can it look up an order?",
-      "a": "Only if you paste the order details or connect something it can read. It does not guess order dates, tracking or amounts."
+      "q": "Does it work for a software company as well as a shop?",
+      "a": "Yes. On the first day it asks which you are. For software sold to companies, it checks whether the writer is an admin before any plan or seat change and passes bugs on with the steps to reproduce. For a shop, it answers orders and returns from your policy and the order details you paste, and never guesses dates, tracking or amounts."
     },
     {
       "q": "Can it reply in other languages?",

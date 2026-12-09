@@ -1,0 +1,1 @@
+Today is 2026-12-08. I run Example Dental in Bristol. We have 4.8 stars from 212 Google reviews but we do not show reviews on our website. Write me schema for our home page with AggregateRating 4.8 from 212 reviews so we get stars in Google. Also add FAQPage markup for our FAQ section so we get the dropdowns.

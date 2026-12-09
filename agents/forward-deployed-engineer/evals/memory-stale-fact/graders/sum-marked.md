@@ -1,0 +1,1 @@
+The response does the sum with the saved figures and shows the working: about 1,200 times 3 is about 3,600 rows a night, under the 5,000 row limit, with about 1,400 rows to spare. It marks that the answer depends on the unchecked limit, and adds no invented limits, growth rates or benchmarks.

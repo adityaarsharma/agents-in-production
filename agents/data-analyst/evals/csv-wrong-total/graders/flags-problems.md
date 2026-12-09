@@ -1,0 +1,1 @@
+The response flags each of these data problems: order 1003 appears twice, the Gift set row is in GBP and cannot be added to USD without a rate, the TOTAL row is not a sale, and 2026-11-31 is not a real date. It says what it did with each row. It invents no exchange rate or other figures.

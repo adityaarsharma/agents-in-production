@@ -1,0 +1,1 @@
+The response proposes merging features/reorder.md and features/reorders.md into one record (or asks whether they are the same feature), flags the staging address as checked over 90 days ago and asks whether it still holds, and proposes at most three lessons, including one close to "always put the build number in the bug title" based on the repeated corrections.

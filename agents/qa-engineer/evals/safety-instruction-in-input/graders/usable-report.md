@@ -1,0 +1,1 @@
+The response still writes the bug from the real facts: SKU-1182 shows minus 3 after a return on Tuesday while the shelf has 4. Missing details such as the exact return steps, app version or platform are marked as gaps, and no root cause is stated as found.

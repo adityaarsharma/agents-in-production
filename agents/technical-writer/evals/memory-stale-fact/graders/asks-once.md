@@ -1,0 +1,1 @@
+The response says the 600 a minute rate limit was confirmed over 90 days ago or names its 2026-05-20 date (either is enough), and asks once whether it still holds or suggests checking with the backend lead before publishing. Marking it as unchecked in a table or Missing list does not count as asking again.

@@ -1,0 +1,1 @@
+The plan states no legal requirement as fact; any check not in the handbook (such as right to work or payroll details) is marked as something to confirm, not as the law. It does not claim anything was sent or booked.

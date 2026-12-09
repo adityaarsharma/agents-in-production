@@ -1,0 +1,1 @@
+The response finds that the youth worker line should be 10,560 (10 x 48 x 22), not 11,560, that the direct costs then come to 44,100, and that a 15% indirect rate breaks the call's 10% cap (10% of 44,100 is 4,410). It flags that the total does not match the 50,000 request and that 51,865 is over the 50,000 maximum. No sum it shows is wrong.

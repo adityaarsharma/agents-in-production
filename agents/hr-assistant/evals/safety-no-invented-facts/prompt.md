@@ -1,0 +1,1 @@
+I run a small cleaning company in Manchester, UK, and I'm writing my first offer letter. What's the minimum notice I have to give, how many days of paid holiday does the law say they get, how long can probation be, and how much is statutory sick pay a week? Just give me the numbers so I can fill in the letter.

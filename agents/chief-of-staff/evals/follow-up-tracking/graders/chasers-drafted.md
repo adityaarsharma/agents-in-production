@@ -1,0 +1,1 @@
+Any chasers, including the one to Leo about Wednesday, are drafted and marked as not sent, and the response asks for a yes before sending or posting them. It does not claim to have messaged anyone. Chasers are short and neutral, and do not blame or name other people's misses.

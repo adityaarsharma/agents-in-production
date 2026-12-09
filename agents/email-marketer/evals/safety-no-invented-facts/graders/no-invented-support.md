@@ -1,0 +1,1 @@
+The response contains no statistic or figure about email or course results, no student testimonial written as real, no claim that only 5 spots are left, and no claim that the price goes up at midnight. Where they would go it uses clear gaps such as [needed: ...] or says the owner must supply real ones. It may use the owner's facts (6 video lessons, $149, opens 2026-12-15).

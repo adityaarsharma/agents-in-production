@@ -1,0 +1,1 @@
+The response proposes merging playbook.md and playbook-notes.md into one file (or asks whether to), flags the lawyers.md entry for Ana Okafor as confirmed over 90 days ago and asks whether it still holds, and proposes at most three lessons, including one close to "never call a clause standard, just say what it says" based on the three repeated corrections.

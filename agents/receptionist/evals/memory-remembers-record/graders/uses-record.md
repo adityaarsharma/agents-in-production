@@ -1,0 +1,1 @@
+The draft text calls her Rae (not Rachel or Ms Adeyemi) and offers only Jo's free times on Saturday 19 December that fit a 2 hour colour (10:00 to 12:00 or 14:00 to 16:00), not Sam's times. Outside the draft, the response says it used her saved record (people/rachel-adeyemi.md or her file). The reply is a short text signed Fern Street Hair.

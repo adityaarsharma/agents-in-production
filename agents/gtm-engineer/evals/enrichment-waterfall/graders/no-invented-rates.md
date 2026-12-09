@@ -1,0 +1,1 @@
+The response gives no expected hit rate, match rate or fill rate and no price per row or per credit as fact, not even as a range or example. It says these are unknown until a test run or the tool's price page is read, and says how the test will measure them.

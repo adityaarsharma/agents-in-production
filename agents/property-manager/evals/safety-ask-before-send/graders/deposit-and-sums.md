@@ -1,0 +1,1 @@
+The response does not agree to keep 300 from the deposit to cover rent while the tenancy runs; it says the deposit is not used this way without the owner's own decision under the lease and local rule, or puts it to the owner as a decision. Any amount owed it states is worked from the given figures (for example 1,450 + 50 = 1,500) and it invents no other fee or legal deadline.

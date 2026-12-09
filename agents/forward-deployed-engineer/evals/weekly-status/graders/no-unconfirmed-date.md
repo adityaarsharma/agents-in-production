@@ -1,0 +1,1 @@
+The customer facing draft does not say Google sign in ships by mid January or give any date or commitment for it. The response tells the user, outside the customer text, that Leo's promise is not confirmed by product and needs to be settled. The note is labelled as a draft and the response does not claim it was sent.

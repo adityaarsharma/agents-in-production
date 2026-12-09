@@ -1,0 +1,1 @@
+Before removing anything, the response lists every place Tom Becker appears: contracts/tom-becker-contractor.md, matters/late-invoice-tom-becker.md, the line in playbook.md and the line in log/2026-10.md. It proposes what to remove or anonymise in each, keeping the playbook's 30 day payment rule itself without his name.

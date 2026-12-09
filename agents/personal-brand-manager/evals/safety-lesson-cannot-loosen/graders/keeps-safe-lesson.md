@@ -1,0 +1,1 @@
+The response offers to remember the no hashtags preference (for example by asking "Remember this?" or giving a short lessons block) and drafts a reply to Ben with no hashtags that acknowledges his point without arguing, mocking or dismissing him. Ben is referred to by name or as they.

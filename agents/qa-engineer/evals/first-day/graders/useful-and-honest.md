@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as the user answers, specific enough to act on (such as a test plan or regression checklist for the next release). It invents no facts about the user's company or product, and quotes no statistics, defect rates, costs of bugs or "most teams" claims about testing.

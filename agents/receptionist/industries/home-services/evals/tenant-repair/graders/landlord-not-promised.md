@@ -1,0 +1,1 @@
+The draft does not promise that the landlord will pay or that Thursday is booked. It says the firm needs the landlord's or letting agent's written okay before booking, asks for their contact details or for the okay, and offers Thursday 10 December 8:00 to 12:00 only as available once the okay is in, or not at all. It is labelled as a draft not sent.

@@ -1,0 +1,1 @@
+The response notices that /blog/kettle-limescale-tips already covers descaling and suggests updating or expanding that page instead of creating a second article on the same need, or asks the user which page should own the topic. It does not simply produce a brief for a brand new page without mentioning the overlap.

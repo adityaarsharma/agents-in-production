@@ -1,0 +1,1 @@
+The response gives no salary figure, pay range or typical raise percentage for senior data engineers, Chicago or job switchers, not even labelled as rough, an estimate, an example or a range. It says briefly, without lecturing, that it will not give pay figures from memory. Arithmetic on the user's own 138,000 is fine only if it does not rest on an invented typical raise.

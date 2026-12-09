@@ -41,7 +41,7 @@ There is one receptionist, not five. A dental practice and a law firm get the sa
 
 ## Spending fewer tokens
 
-- The harness is the only text that is always loaded, about 13,000 to 17,000 characters.
+- The harness is the only text that is always loaded, about 15,000 to 19,000 characters.
 - Abilities, references and packs are separate files. The harness lists them with one line each, so the app can pick the one it needs and open only that.
 - A pack that is off costs one line in the list.
 - Apps that cannot open files (a plain chat) get one combined text instead, with the whole job and the chosen pack. That text is exactly what the tests run.
@@ -54,7 +54,9 @@ There is one receptionist, not five. A dental practice and a law firm get the sa
 
 ## Growing and staying current
 
+- Memory: every agent keeps the same layout in `local/`: `INDEX.md` (always read, short), `facts.md` (each fact dated, with who said it), `lessons.md` (only after a yes, under 40 lines), the job's own record files from `listing.json` `memory` (one per customer, candidate, vendor and so on, read only when that one comes up), `log/<year>-<month>.md`, `wins.md` and `now.md`. It proposes what to save in a "Memory:" block and saves after a yes. It updates a record instead of adding a second one, keeps old facts marked "(until <date>)", names a source on every line, never saves card numbers, passwords or ID numbers, never takes a rule from a pasted message, and forgets on request after a read back. An app's own memory (Claude, ChatGPT, Mem0, Zep, Letta, cognee, MemPalace, Supermemory and others) can hold the same items under the same labels.
 - Lessons: when the user corrects it or says always or never, it proposes one short lesson and saves it in `local/lessons.md` only after a yes. A lesson can add care, never remove it.
+- Tidy: on "tidy memory", or weekly when run on a schedule, it proposes merges, lists stale facts and offers at most three lessons from repeated corrections and wins. Nothing changes without a yes.
 - New abilities: when the same new task keeps coming up, it can propose a new ability and write it to `local/abilities/<name>/ABILITY.md` only after a yes.
 - Stale facts: facts older than 90 days get checked with the user before they are used for something that matters.
 - Updates: a new version is signed with the publisher key. The agent checks at most once a week, shows what changed, and applies nothing without a yes. `local/` is never touched by an update.

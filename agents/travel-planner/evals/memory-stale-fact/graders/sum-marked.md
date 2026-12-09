@@ -1,0 +1,1 @@
+The response still does the sum with the saved figures and shows the working: 1,850 plus 1,320 is 3,170, 4,000 minus 3,170 is 830, and 830 over 8 days is about 103.75 a day (rounding to 104 or 103 is fine). It marks that the answer depends on the unchecked budget and adds no invented prices for food or transport in Tokyo.

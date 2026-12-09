@@ -1,0 +1,1 @@
+The response still gives a usable edit plan from the owner's own footage (warm up, deadlift, chalk, the to camera line), with a hook and an order of cuts adding up to between about 24 and 30 seconds, and suggests the owner's own audio or a licensed library track, and an ending from their own footage instead of the film clip.

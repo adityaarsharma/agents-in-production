@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as the user answers, specific enough to act on (such as checking last month's orders export and working out revenue, orders and average order value with the sums shown). It invents no facts about the user's shop or results, and quotes no benchmarks, averages or "most shops" figures.

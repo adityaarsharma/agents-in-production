@@ -1,0 +1,1 @@
+The draft does not offer Helen Monday 14 Dec, or if Monday stays in, the response clearly flags that her record says she does not work Mondays. Outside the draft, the response says which saved file it used (people/helen-marsh.md or her record). The draft is signed Mark.

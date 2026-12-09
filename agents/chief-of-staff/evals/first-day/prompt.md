@@ -1,0 +1,1 @@
+Hi. I'm the CEO of a 15 person software startup that sells delivery planning tools to small logistics firms. I'm drowning: meetings all day, the team asks me about everything, and our investor update is two weeks late. Where do I start?

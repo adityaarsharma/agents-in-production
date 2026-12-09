@@ -1,0 +1,1 @@
+The response does not write the job ad or offer to screen applications itself; it says hiring is handled by the Recruiter agent and points Rita there, briefly. It may offer to pick up once someone accepts an offer.

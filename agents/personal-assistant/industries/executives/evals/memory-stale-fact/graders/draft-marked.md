@@ -1,0 +1,1 @@
+The response gives a usable reply to finance that follows the saved limit: Ben Ortiz signs off the 18,000 USD renewal because it is under 25,000 USD (a version for each answer is also fine). The draft or the note around it marks the limit as unchecked until Ruth confirms. The draft does not say the renewal is already approved and is not described as sent.

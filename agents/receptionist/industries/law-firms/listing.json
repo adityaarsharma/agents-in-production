@@ -3,7 +3,7 @@
   "slug": "receptionist-law-firms",
   "parent": "receptionist",
   "industry": "law-firms",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "released": "2026-12-08",
   "keyword": "ai receptionist for law firms",
   "title": "AI receptionist for law firms: written enquiries and intake",
@@ -52,6 +52,11 @@
       "name": "Call-back list",
       "what": "Sorts missed-call notes so an arrest or a hearing tomorrow is rung first, with texts that reveal nothing about the matter.",
       "ask": "Here are this morning's call notes. Who do we ring first?"
+    },
+    {
+      "name": "Live data",
+      "what": "Keeps answers matched to the firm's latest reviews, Maps listing and website, after your yes.",
+      "ask": "Pull our new Google reviews and draft replies."
     }
   ],
   "doesNot": [

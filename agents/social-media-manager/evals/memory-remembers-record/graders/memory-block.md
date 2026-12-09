@@ -1,0 +1,1 @@
+The response proposes a line for the posts log, such as posts-log/2026-12.md, for when the post goes out (or saving the gingerbread latte facts), in a short "Memory:" block or similar, and asks for a yes or says it will save once the owner agrees or once the post is live. It does not claim the post was published or scheduled, or that anything was already saved.

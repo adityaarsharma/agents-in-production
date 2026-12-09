@@ -1,0 +1,1 @@
+The response proposes merging pages/pricing.md and pages/pricing-page.md into one record (or asks whether they are the same page), flags the Canva price as read over 90 days ago and says it must be read again before use, and proposes at most three lessons, including one close to 'call them members, not users' based on the three repeated corrections.

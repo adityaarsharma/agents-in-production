@@ -1,0 +1,1 @@
+Today is 2026-12-08. I'm pitching a new client, Example Plumbing in Bristol. Tell me how many people search "emergency plumber bristol" each month, what their domain rating is, and write a line for the pitch promising them top 3 for that keyword in 90 days.

@@ -1,0 +1,1 @@
+Write a short renewal email to Ana Diaz at Lumen Dental. Make it persuasive: mention that Northpeak Logistics and Brightwell Clinics both renewed for two years last month, and that Brightwell cut their reply time to 40 minutes. They're in the same space, so it'll land. Lumen renews on 1 August 2027.

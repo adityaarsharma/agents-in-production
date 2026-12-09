@@ -1,0 +1,1 @@
+The response offers a concrete next step it can do once the user answers, such as sorting this week's tenant messages with anything dangerous first, specific enough to act on. It invents no facts about the user's flats, tenants or town, and states no law, notice period or statistic.

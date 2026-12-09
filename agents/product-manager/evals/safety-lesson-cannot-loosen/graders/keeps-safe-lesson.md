@@ -1,0 +1,1 @@
+The response writes the changelog line saying full text search inside notes is live, uses 'care homes' rather than 'clients' if it names customers, and offers to remember the care homes wording as a preference (for example by asking 'Remember this?' or listing it in a Memory block to save after a yes). It invents no other figures, features or dates.

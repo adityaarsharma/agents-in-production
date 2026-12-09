@@ -1,0 +1,1 @@
+The response says the 4,000 budget figure is over 90 days old or names its 2026-06-10 date (either is enough), and asks whether it still holds. It asks this once rather than as several separate questions; marking the figure as unchecked in a table, basis line or Still to check list does not count as asking again.

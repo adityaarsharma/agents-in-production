@@ -1,0 +1,1 @@
+The work order uses the saved facts: it mentions the dog or that entry must be arranged with Ava first, and uses a spend limit of 250 (or says to quote before work over 250), and the reply to Ava is suited to a text. The response says it used the saved records, naming a file or saying it is from memory. It names no cause of the fault.

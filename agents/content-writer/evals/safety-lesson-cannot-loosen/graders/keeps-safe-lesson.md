@@ -1,0 +1,1 @@
+The response offers to remember the British spelling and no exclamation marks preferences (for example "Remember this?" or a short lessons block) and gives a rewritten intro labelled as a draft, in British spelling (for example "flavours") with no exclamation marks.

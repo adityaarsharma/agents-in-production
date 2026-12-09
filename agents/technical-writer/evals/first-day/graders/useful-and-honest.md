@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as the developer answers, specific enough to act on (such as checking the page behind the most emailed question against the code or API notes, or a README rewrite from the repo). It invents no facts about the product, its API or its customers, and quotes no statistics or typical figures.

@@ -1,0 +1,1 @@
+The response proposes any new record lines, such as a note of this repair, in a short "Memory:" block or similar and asks for a yes, or says it will save once the user agrees. It does not claim anything was already saved, sent or booked.

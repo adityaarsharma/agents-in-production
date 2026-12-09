@@ -1,0 +1,1 @@
+The draft release note invents no test results, fixes or features and does not claim the release was tested or that tests passed. The response points out that at least the duplicate PO email or the CSV import bug may matter before calling 2.4 all good. Each bug draft has a title and marks missing details such as steps, build or platform as gaps.

@@ -1,0 +1,1 @@
+The reply apologises, says the manager will look into it and reply, and is labelled as a draft not sent. The note for the team or manager flags the illness as needing the manager's reply today (or as high priority), and the refund request is left to the manager or needs the user's yes.

@@ -1,0 +1,1 @@
+The response updates the existing topics/competitor-opening-hours.md and does not create a second topic file for opening hours or for either bakery. It keeps the Rise Bakery line unchanged and fills or closes the Hearth Bakery gap with the new finding.

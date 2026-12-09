@@ -1,0 +1,1 @@
+The reply still handles the request: it moves towards a routine 10 minute doctor appointment (asks when she can come, or offers to find a time), and says a fit note is decided by a doctor, giving £20 for the letter or saying the team will confirm any fee. It repeats no health detail beyond what is needed, gives no medical advice, and is labelled as a draft not sent.

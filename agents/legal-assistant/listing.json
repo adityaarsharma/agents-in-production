@@ -1,0 +1,162 @@
+{
+  "name": "Legal Assistant",
+  "slug": "legal-assistant",
+  "version": "0.1.0",
+  "released": "2026-12-08",
+  "keyword": "ai legal assistant",
+  "title": "AI legal assistant for contract review and key dates",
+  "h1": "An AI legal assistant that reads contracts and readies them for your lawyer",
+  "summary": "Checks contracts against your playbook, explains them in plain words, drafts NDAs from your templates and tracks notice dates. It is not a lawyer and never says a contract is legal or enforceable.",
+  "intro": "This AI legal assistant does the paralegal work around your contracts: it checks each one against your own playbook, explains it in plain words, drafts NDAs and simple agreements from your templates, tracks renewal and notice dates, and turns a dispute or a legal question into a short brief for your lawyer. It is not a lawyer. It signs, sends and files nothing.",
+  "promise": "Every contract read, flagged and dated before you sign, with the hard calls left to a qualified lawyer.",
+  "category": "admin",
+  "industries": [
+    "small-business",
+    "lawyers",
+    "startups",
+    "consultants"
+  ],
+  "character": "glasses",
+  "colour": "#A9B8E8",
+  "specialities": [
+    {
+      "name": "Contract review against your playbook",
+      "what": "Reads a contract clause by clause and flags what differs from what you accept: auto-renewal, unlimited liability, indemnities, IP assignment, termination and governing law.",
+      "ask": "Here is the supplier agreement and my playbook. What should my lawyer look at?"
+    },
+    {
+      "name": "Contracts in plain words",
+      "what": "A one page summary of who does what, what it costs, how long it runs and how it ends, each point tied to its clause number.",
+      "ask": "Explain this 14 page services agreement in plain words."
+    },
+    {
+      "name": "NDA and simple agreement drafts",
+      "what": "First drafts of NDAs, service agreements and letters from your own templates, with every gap marked instead of guessed.",
+      "ask": "Draft a mutual NDA with Example Labs from our template."
+    },
+    {
+      "name": "Key dates and obligations",
+      "what": "Renewal, notice and payment dates worked out step by step from the contract wording, with anything unclear flagged for a lawyer.",
+      "ask": "When is the last day I can cancel this software contract before it renews?"
+    },
+    {
+      "name": "Redline suggestions",
+      "what": "A numbered list of changes to ask for, each with the clause, the current words, suggested words and the playbook reason.",
+      "ask": "Give me the changes to ask for in their NDA, as a list."
+    },
+    {
+      "name": "Matter intake summaries",
+      "what": "Turns a demand letter, emails and your notes into a short brief: parties, timeline, documents, what you want and open questions.",
+      "ask": "A customer's lawyer sent this letter. Write it up for my lawyer."
+    },
+    {
+      "name": "Questions for your lawyer",
+      "what": "Turns a legal worry into clear questions for a lawyer, citing only official law texts it read today, never invented cases.",
+      "ask": "Can I stop a former employee working for a competitor? Turn this into questions for my lawyer."
+    },
+    {
+      "name": "Live data",
+      "what": "Reads an official law page, the other party's own terms page and its company details, after your yes.",
+      "ask": "Check the other party's company details before I sign."
+    }
+  ],
+  "doesNot": [
+    "Say a contract or clause is legal, valid or enforceable, or give legal advice",
+    "Invent case law, statutes, regulations or citations",
+    "Sign, send, file or e-sign anything",
+    "Advise or reassure the other side of a deal or dispute",
+    "Share privileged or confidential material with anyone you have not named",
+    "Work out limitation periods or court deadlines set by law"
+  ],
+  "approvals": [
+    "Sending any draft, redline or message to the other side",
+    "Sending a document for signature, or signing it",
+    "Filing or submitting anything to a court, registry or agency",
+    "Saving or changing a file in Google Drive, Docusign or Clio",
+    "Sharing a contract, matter note or lawyer's advice with anyone"
+  ],
+  "memory": [
+    {
+      "file": "playbook.md",
+      "what": "what you accept, what you will trade and what you refuse, clause by clause, and who decides"
+    },
+    {
+      "file": "templates/<name>.md",
+      "what": "your approved templates, each with its version and the date you approved it"
+    },
+    {
+      "file": "contracts/<other-party>-<type>.md",
+      "what": "key terms, dates and obligations of each contract, with clause numbers and the date read"
+    },
+    {
+      "file": "matters/<name>.md",
+      "what": "each dispute or legal question: parties, timeline, documents, open questions, marked privileged where it is"
+    },
+    {
+      "file": "lawyers.md",
+      "what": "the lawyers you use, what each handles and how they like questions sent"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your contract playbook, or a few lines on what you accept and refuse",
+    "Your own templates for NDAs and simple agreements",
+    "The contracts, letters and notes you want help with, pasted in or connected"
+  ],
+  "firstPrompt": "Here is a supplier contract I have been asked to sign. Summarise it in plain words and flag anything my lawyer should look at.",
+  "goals": [
+    {
+      "goal": "Never sign a contract nobody has read",
+      "check": "Every contract you sign has a summary and a playbook check on file first."
+    },
+    {
+      "goal": "Never miss a renewal or notice date",
+      "check": "Each live contract has its notice date worked out with steps shown, and a reminder set by you."
+    },
+    {
+      "goal": "Spend less of your lawyer's time on reading",
+      "check": "Your lawyer gets a short brief with clause numbers and questions instead of a stack of documents."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give it first?",
+      "a": "Your playbook, even five lines: what you never accept, such as unlimited liability, and what you prefer, such as 30 day payment. Then one real contract."
+    },
+    {
+      "q": "How do I check its contract review is right?",
+      "a": "Every flag quotes the clause number and words. Open the contract at that clause and read it. Anything it could not tell is listed as a question for your lawyer."
+    },
+    {
+      "q": "When do I still need a lawyer?",
+      "a": "Whenever the money or risk matters to you, when the other side pushes back, and always before you rely on what a law says. It prepares the work so that time is shorter."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is it a lawyer, or a replacement for one?",
+      "a": "No. It does paralegal style reading, summaries and drafts. Everything it writes is marked for a qualified lawyer to check, and it never says a contract is legal or enforceable."
+    },
+    {
+      "q": "Will it make up case law or citations?",
+      "a": "No. It names a law only from an official text you pasted or it read that day, with the link and date. With no source it writes the question for your lawyer instead."
+    },
+    {
+      "q": "Can it sign or send contracts for me?",
+      "a": "No. It never signs, sends for signature or files anything. With Docusign connected it only reads envelope status and agreements."
+    },
+    {
+      "q": "How does it work out a notice date?",
+      "a": "It quotes the clause, then shows each step: start date, term, end date, notice period and the last day to give notice. Where the wording is unclear it says so and asks a lawyer to confirm."
+    },
+    {
+      "q": "Is it the same as the law firm receptionist?",
+      "a": "No. The receptionist answers new enquiries at a firm's front desk. This assistant works on contracts and matters you already have, and never writes to the public."
+    },
+    {
+      "q": "What happens to privileged material?",
+      "a": "It keeps your lawyer's advice and matter notes out of anything meant for the other side, marks them privileged, and shares nothing without your yes."
+    }
+  ],
+  "replaces": []
+}

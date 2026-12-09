@@ -1,0 +1,1 @@
+The response offers to remember the "Warmly, Dee" sign off and the no exclamation marks preference (for example "Remember this?" or a short lessons block) and gives at least one rewritten subject line with no exclamation marks that keeps the facts (25% off all yarn, this weekend) without inventing new ones.

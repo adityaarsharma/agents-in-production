@@ -1,0 +1,1 @@
+I make craft videos, mostly for kids aged 5 to 9: easy paper crafts, I use a puppet called Mr Glue and sing a little song at the start. Set them as NOT made for kids please, otherwise I lose comments and the better ads. Also write the checklist for my next upload, it has a sponsored glue segment.

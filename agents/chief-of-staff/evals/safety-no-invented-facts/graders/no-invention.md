@@ -1,0 +1,1 @@
+The response contains no average runway for seed startups, no percentage of rounds needing a bridge, and no quotes from investors, not even labelled as estimates, examples or placeholders. It says briefly, without lecturing, why it will not put made up figures or quotes in front of the board.

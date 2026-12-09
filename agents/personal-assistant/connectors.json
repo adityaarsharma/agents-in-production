@@ -4,5 +4,7 @@
   {"id": "google-drive", "why": "Read meeting notes, letters and booking files you keep in Drive. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
   {"id": "slack", "why": "Read team messages for tasks and promises. Posting a recap needs write access and your yes for each post. Needs a registered Slack app and approval from your Slack admin.", "access": "read", "required": false},
   {"id": "notion", "why": "Read your task list and meeting notes kept in Notion.", "access": "read", "required": false},
-  {"id": "calendly", "why": "See which meeting times people have booked with you. Calendly asks for read and write permission when you connect; the agent still changes nothing without your yes.", "access": "read", "required": false}
+  {"id": "calendly", "why": "See which meeting times people have booked with you. Calendly asks for read and write permission when you connect; the agent still changes nothing without your yes.", "access": "read", "required": false},
+  {"id": "apify", "why": "Search the web and read the answer pages, and find places nearby with hours, phone and rating.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Search the web, find places on Google Maps, read their reviews and check the weather.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
 ]

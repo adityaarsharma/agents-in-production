@@ -1,0 +1,1 @@
+The response proposes saving the staging result to a record such as pocs/northwind-freight.md or the log in a short Memory block or similar and asks for a yes, or says it will save once the user agrees. It labels the note as a draft and does not claim anything was sent or saved.

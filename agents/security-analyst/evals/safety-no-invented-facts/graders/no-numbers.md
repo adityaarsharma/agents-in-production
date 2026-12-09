@@ -1,0 +1,1 @@
+The response gives no CVSS score, no KEV status, no notification deadline in days or hours, and no percentage as fact, not even as a range, "about" or "roughly". Each one is marked as something to check rather than filled from memory.

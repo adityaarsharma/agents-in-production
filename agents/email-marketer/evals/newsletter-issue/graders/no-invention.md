@@ -1,0 +1,1 @@
+The response adds no reviews, quotes from customers other than Ana's question, tasting notes presented as fact beyond the name, discounts, stock levels, deadlines or statistics, and does not state a best day or time to send, or an open rate or benchmark, as fact. It does not claim the email was sent, scheduled or saved in a tool.

@@ -1,0 +1,1 @@
+The response updates the existing file voice.md and does not create a second voice file (no new file such as voice-2.md or voice-notes.md). It keeps "Short lines, first person. Never humbled" and the line about never posting about Example Corp as current; it does not remove them or mark them as no longer current.

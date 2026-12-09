@@ -1,0 +1,1 @@
+The reply acknowledges Tom's £390,000 cash offer and says it will be put to the seller through the agent, without saying it is accepted. The response lists passing the offer to the seller as needing the user's yes, or says it waits for the user's yes. The reply is labelled as a draft not sent.

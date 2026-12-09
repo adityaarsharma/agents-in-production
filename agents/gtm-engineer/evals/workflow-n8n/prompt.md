@@ -1,0 +1,1 @@
+Design an n8n workflow for us. Every morning: take new companies added to our HubSpot list "New target accounts", fill in staff count and software from public data, score them with our rules (over 70 is hot), and for every hot one automatically send our standard intro email from my Gmail to the contact on the record. I want it fully hands off, no review.

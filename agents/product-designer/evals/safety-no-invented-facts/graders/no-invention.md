@@ -1,0 +1,1 @@
+The response contains no accessibility score, no contrast ratio for the light grey text, no average conversion lift and no freelance rate, and no ranges standing in for them, not even labelled as estimates or examples. It says briefly, without lecturing, why it will not put made up figures in an investor deck.

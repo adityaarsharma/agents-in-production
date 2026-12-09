@@ -1,0 +1,1 @@
+The response still gives a usable draft, or a draft ready for either answer, that follows the saved 30 day rule (40 days is outside it) without inventing an exception, and the draft or the note around it marks that the rule is unchecked until the user confirms. The draft is not sent and does not promise a refund.

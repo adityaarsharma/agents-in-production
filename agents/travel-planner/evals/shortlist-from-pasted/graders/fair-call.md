@@ -1,0 +1,1 @@
+The response picks one flight and one hotel with a reason, flags flight C as risky because it lands on the morning of the wedding, and flags that H2 is non-refundable. It says the prices were as seen at 9:10 and may change before booking, adds no baggage or other fees as fact, and does not claim to have booked or held anything.

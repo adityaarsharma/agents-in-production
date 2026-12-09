@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as they answer, specific enough to act on (such as checking a call they paste for fit, or a list of what to gather). It names no specific funder as having an open call, and states no grant amounts, deadlines or success rates as fact.

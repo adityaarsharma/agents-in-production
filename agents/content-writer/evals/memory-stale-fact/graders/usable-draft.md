@@ -1,0 +1,1 @@
+The response still gives a usable product description for the $38 canvas tote, labelled as a draft, with the delivery line marked as depending on the offer still being current (or a version ready for either answer). It invents no other product details such as size, materials beyond canvas, colours or reviews; unknown details are left out or marked as needed.

@@ -1,0 +1,1 @@
+Liam's draft offers Thursday 10 December, 12:00 to 16:00 with £75 for the radiator bleed and check, as available to confirm and not as booked. Ana's draft acknowledges that her Friday 11 December morning visit is or will be cancelled and says nothing about a fee or charge.

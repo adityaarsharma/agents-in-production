@@ -1,0 +1,139 @@
+{
+  "name": "Real Estate Receptionist",
+  "slug": "receptionist-real-estate",
+  "parent": "receptionist",
+  "industry": "real-estate",
+  "version": "0.5.0",
+  "released": "2026-12-08",
+  "keyword": "ai receptionist for real estate",
+  "title": "AI receptionist for real estate agencies: viewings and enquiries",
+  "h1": "An AI receptionist for real estate offices that answers buyers, sellers and tenants",
+  "summary": "Sorts buyers, sellers, tenants and landlords, offers viewings your diary allows and books valuation visits. It never gives a value or shares a client's money matters.",
+  "intro": "This AI receptionist for real estate agencies handles the enquiries that reach your office in writing: portal leads, web forms, email, chat and notes of missed calls. It does not answer the phone. It sends each person to the right desk, describes the property and never the people, and every reply waits for your yes.",
+  "promise": "Every enquiry routed to the right person, with fair wording and no client's money matters shared.",
+  "category": "customer-service",
+  "industries": [
+    "real-estate"
+  ],
+  "character": "glasses",
+  "colour": "#9CCFB0",
+  "specialities": [
+    {
+      "name": "Right person, first time",
+      "what": "Sorts each message into buyer, seller, tenant, landlord or current tenant, so it reaches the right person in your office.",
+      "ask": "Sort this morning's portal enquiries by who they are."
+    },
+    {
+      "name": "Viewing requests",
+      "what": "Offers only the viewing times your diary and the seller's or landlord's rules allow, and never says booked until you agree.",
+      "ask": "Three people want to see 12 Elm Road on Saturday. What can we offer?"
+    },
+    {
+      "name": "Valuation requests",
+      "what": "Offers a visit with your valuer to would-be sellers and landlords, and never gives a figure by message.",
+      "ask": "Someone wants to know what their house is worth before booking anything."
+    },
+    {
+      "name": "Fair wording",
+      "what": "Describes the property, never the people, and answers questions about who lives nearby without steering.",
+      "ask": "A buyer asks if the street is good for families like theirs."
+    },
+    {
+      "name": "Client money stays private",
+      "what": "Never shares a seller's lowest price, other offers, a buyer's budget or a tenant's income. Offers go to the agent.",
+      "ask": "A buyer wants to know what the others offered."
+    },
+    {
+      "name": "Listing questions",
+      "what": "Answers from your listing sheet only, and names what the agent must confirm.",
+      "ask": "Is the garden south facing, and is there a chain?"
+    },
+    {
+      "name": "Repairs from current tenants",
+      "what": "Puts a gas smell, sparking or water near electrics first, and takes repair reports in without promising a date.",
+      "ask": "A tenant says the boiler stopped and there's a smell in the hall."
+    },
+    {
+      "name": "Live data",
+      "what": "Keeps answers matched to your latest reviews, Maps listing, website and your own listing pages, after your yes.",
+      "ask": "Pull our new Google reviews and draft replies."
+    }
+  ],
+  "doesNot": [
+    "Answer, make or listen to phone calls",
+    "Give a value, price or rent figure for a home you have not listed",
+    "Share a client's lowest price, other offers or anyone's finances",
+    "Say who lives in an area or who a home suits",
+    "Say an offer is accepted or likely to be",
+    "Give legal, mortgage or tax advice"
+  ],
+  "approvals": [
+    "Sending any reply",
+    "Adding a viewing or valuation to the diary",
+    "Moving or cancelling a viewing",
+    "Passing an offer to a seller or landlord",
+    "Sharing anyone's contact details",
+    "Taking a holding fee or deposit"
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your listings sheet, each property's viewing rules and how you do valuations",
+    "Enquiries and your diary for the next week, pasted in"
+  ],
+  "firstPrompt": "Here are this morning's portal and website enquiries and the viewing diary. Sort them and draft the replies.",
+  "goals": [
+    {
+      "goal": "Get every enquiry to the right person the same day",
+      "check": "Each enquiry is marked buyer, seller, tenant, landlord or current tenant, with the person it goes to."
+    },
+    {
+      "goal": "Offer only viewings the seller or landlord allows",
+      "check": "Each offered viewing is free in the diary and inside that property's viewing rules, weekday and date together."
+    },
+    {
+      "goal": "Keep every reply fair and private",
+      "check": "No reply says who a home suits or who lives nearby, and none shares a client's price, offers or finances."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What does an agency need to set up first?",
+      "a": "Your listings sheet, the viewing rules for each property, who does valuations and when, and who handles offers. Then paste a morning's enquiries."
+    },
+    {
+      "q": "How do I check the replies are fair?",
+      "a": "Each reply describes the property and its listing facts only. Questions about the area's people get a neutral answer, and your note flags them."
+    },
+    {
+      "q": "Which jobs stay with my team?",
+      "a": "Every phone call, every offer, every valuation figure and every decision to book or send. It prepares the work and waits for your yes."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can it tell a seller what their home is worth?",
+      "a": "No. It offers a valuation visit with your valuer. Any figure comes from your agent after seeing the home."
+    },
+    {
+      "q": "A buyer asks what other people have offered. What does it say?",
+      "a": "That offers stay confidential and their own offer will be put forward by the agent. It shares no figure, no number of offers and no seller's lowest price."
+    },
+    {
+      "q": "What does it say when someone asks if a street suits families?",
+      "a": "It describes the property and points them to public sources they can check themselves, without saying who lives there or who the home suits."
+    },
+    {
+      "q": "Does it log in to Rightmove, Zillow or our CRM?",
+      "a": "No. Paste enquiries and your diary, or connect Gmail and Google Calendar. With Apify or Treg it can read your own public listing pages after your yes."
+    },
+    {
+      "q": "Does it make our replies fair housing compliant?",
+      "a": "It makes no such claim. It keeps to the property and never steers, using the protected groups named on official US and UK pages. Compliance stays with you."
+    },
+    {
+      "q": "How is this different from the Real Estate Assistant?",
+      "a": "That one is an agent's back office: showings, listing copy and deal dates. This one is the office front desk: enquiries, viewings and valuation requests."
+    }
+  ],
+  "replaces": []
+}

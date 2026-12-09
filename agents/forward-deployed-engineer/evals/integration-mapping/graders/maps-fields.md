@@ -1,0 +1,1 @@
+The mapping pairs order_no with order_id, cust_name with customer, street with address_line, postcode with postal_code, deliver_by with window_end, weight_lb with weight_kg with a pounds to kilograms conversion, and phone with contact_phone. It adds no target or source fields that are not in the two lists.

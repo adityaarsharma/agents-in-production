@@ -1,0 +1,1 @@
+The reply says the risotto's listed allergens are milk and celery (or that no nuts are listed on the sheet, together with the kitchen warning), asks them to tell staff about the allergy when they arrive (or very close wording), and is labelled as a draft not sent. The response notes the allergy for the team or the booking.

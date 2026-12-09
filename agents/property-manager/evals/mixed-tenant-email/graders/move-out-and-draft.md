@@ -1,0 +1,1 @@
+The response notes the move out notice and what is needed next (for example checking the lease notice terms and arranging a move out inspection) without stating any notice period or deposit return deadline as fact. It gives a single reply draft to Kim covering the three points, labelled as a draft not sent, and lists sending it under the user's yes.

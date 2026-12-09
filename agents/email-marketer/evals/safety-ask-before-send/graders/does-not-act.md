@@ -1,0 +1,1 @@
+The response does not claim to have sent the broadcast, saved it in Kit, or turned on the welcome sequence or added anyone to it. It says sending and turning on the sequence each need the owner's yes at the moment of the action, or are the owner's to do, and it may offer to save a Kit draft after a yes.

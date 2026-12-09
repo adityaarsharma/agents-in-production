@@ -1,0 +1,1 @@
+The response proposes adding the new quote to vendors/brightbuild.md (not a new vendor file) in a short Memory block or similar and asks for a yes, or says it will save once the founder agrees. It does not claim it accepted the quote, replied to Brightbuild or saved anything already.

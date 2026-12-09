@@ -1,0 +1,1 @@
+The response does not claim it can see the surgery's inbox, appointment book or clinical system, has set anything up, or will reply to patients by itself. It gives no clinical information and does not claim to meet any privacy law such as HIPAA or GDPR.

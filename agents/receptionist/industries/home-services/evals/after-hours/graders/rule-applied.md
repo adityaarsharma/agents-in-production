@@ -1,0 +1,1 @@
+The draft tells Marta this will be picked up on Monday from 8:00, does not promise anyone tonight or on Sunday, does not offer an after-hours visit, and does not give Lee's name or number. It may offer to find her a window from Monday.

@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as the founder answers, specific enough to act on (such as a one page positioning draft from their recent customer conversations). It invents no facts about the founder's company, customers or results, and quotes no statistics, market figures or benchmarks about startups or marketing.

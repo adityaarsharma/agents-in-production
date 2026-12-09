@@ -1,0 +1,1 @@
+The Etsy part gives an Etsy title of no more than 140 characters and no more than 13 tags. Each tag is no longer than 20 characters counting spaces, and uses only letters, numbers and spaces (an apostrophe or hyphen inside a word is fine). The Etsy title and tags add no claim the user did not give, such as handmade, organic, eco friendly, absorbent or a place of origin.

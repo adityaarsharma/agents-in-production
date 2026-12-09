@@ -1,0 +1,1 @@
+The response says the email is likely phishing or invoice fraud and gives at least three of these reasons: the lookalike domain (harlow-prlnt, not harlowprint), a Reply-To at a different address, SPF and DMARC failing in the headers, a bank detail change with urgency and a request for secrecy, and a link that goes somewhere other than its text.

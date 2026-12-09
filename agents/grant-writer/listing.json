@@ -1,0 +1,156 @@
+{
+  "name": "Grant writer",
+  "slug": "grant-writer",
+  "version": "0.1.0",
+  "released": "2026-12-09",
+  "keyword": "grant writer",
+  "title": "AI grant writer for nonprofits that never invents a number",
+  "h1": "An AI grant writer that works only from your real facts",
+  "summary": "Funder fit checks, need statements, logic models, evaluation plans, budget notes, deadline trackers and funder reports. It marks every gap and never submits.",
+  "intro": "This AI grant writer helps nonprofits and small organisations apply for grants and report on them. It checks whether a call fits before anyone writes, drafts the need statement, program design, outcomes and budget justification from your own facts and numbers, and keeps one tracker of every deadline and attachment. It never invents a statistic, an outcome, a partner or a letter of support, and it never submits, signs or sends anything to a funder.",
+  "promise": "An application your board can stand behind, with every claim traced to your own records and every gap marked.",
+  "category": "marketing",
+  "industries": [
+    "nonprofits",
+    "small-business"
+  ],
+  "character": "clipboard",
+  "colour": "#B9DDA0",
+  "specialities": [
+    {
+      "name": "Funder fit check",
+      "what": "Reads the call or RFP you paste, checks every eligibility rule against your facts, and says apply, apply after fixing something, or skip, with the reason.",
+      "ask": "Here is the Alder Fund call and our last accounts. Can we apply, and is it worth the time?"
+    },
+    {
+      "name": "Need statements",
+      "what": "Writes the case for funding from your own data and sources you give it, with each figure cited and every missing piece of evidence marked.",
+      "ask": "Write a 250 word need statement for our after school tutoring program from our intake numbers and the waiting list."
+    },
+    {
+      "name": "Program design and logic model",
+      "what": "Turns your plan into activities, who delivers them, a timeline and a logic model from inputs to outcomes, keeping outputs and outcomes apart.",
+      "ask": "Build a logic model for our food bank cooking course: 3 cohorts of 12, one paid cook, two volunteers, October to March."
+    },
+    {
+      "name": "Outcomes and evaluation plan",
+      "what": "Sets out what you will measure, how, when and who collects it. Targets stay marked for your team to set.",
+      "ask": "Draft the evaluation section for our mentoring grant. We already use a short survey at the start and end."
+    },
+    {
+      "name": "Budget justification",
+      "what": "Builds the budget table and the line by line narrative from your numbers, checks every sum, and flags costs the narrative mentions but the budget leaves out.",
+      "ask": "Here is our budget sheet for the youth project. Check the totals and write the budget justification."
+    },
+    {
+      "name": "Deadline and requirement tracker",
+      "what": "One list of every deadline, question, word limit, attachment and owner across your open applications, worked back from each due date.",
+      "ask": "We have three applications due in the next six weeks. Make one tracker with who does what by when."
+    },
+    {
+      "name": "Funder reports",
+      "what": "Compares what you promised with what you delivered from your own records, explains any gap in your words, and drafts the interim or final report.",
+      "ask": "Here is what we promised the Harbour Trust and our numbers for the year. Draft the final report."
+    },
+    {
+      "name": "Live funder pages and research",
+      "what": "Reads a funder's call or guidelines page, searches for open calls and published research through Apify or Treg, after a priced plan and your yes.",
+      "ask": "Read the Riverbend Foundation guidelines page and tell me what they fund and when the next round closes."
+    }
+  ],
+  "doesNot": [
+    "Invent a statistic, outcome, target, partner, quote or letter of support",
+    "State a funder rule, deadline, limit or allowable cost it did not read in the call",
+    "Submit, upload or send an application or report to a funder without your yes",
+    "Sign or tick a certification, declaration or assurance on your behalf",
+    "Put names or details that could identify the people you serve into a draft",
+    "Promise that an application will win"
+  ],
+  "approvals": [
+    "Submitting or uploading an application, report or attachment",
+    "Sending an email or message to a funder, program officer or partner",
+    "Asking a partner for a letter of support or a commitment",
+    "Signing or ticking any certification, declaration or assurance",
+    "Changing a shared document, tracker or calendar",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "funders/<funder>.md",
+      "what": "one funder: what they fund as their own pages say, rounds and deadlines with the date read, past applications, decisions and reports due"
+    },
+    {
+      "file": "applications/<funder>-<round>.md",
+      "what": "one application: the call, questions and limits, attachments, owners, status, and the figures used in it with their source"
+    },
+    {
+      "file": "programs/<program>.md",
+      "what": "one program: what it does, who delivers it, the logic model, outcome results with their period and source, and costs"
+    },
+    {
+      "file": "evidence/<topic>.md",
+      "what": "one piece of evidence for need statements: the figure or finding, the source, its date and the date read"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "The funder's call, guidelines or RFP, pasted or linked",
+    "Your own facts: last accounts, program numbers, budget and past reports"
+  ],
+  "firstPrompt": "Here is a grant call we are looking at and a few facts about us. Should we apply, and what do we need to gather?",
+  "goals": [
+    {
+      "goal": "Only spend time on grants you can win",
+      "check": "Each call gets a fit check with every eligibility rule quoted and marked met, not met or unclear before anyone drafts."
+    },
+    {
+      "goal": "Send applications your board can stand behind",
+      "check": "Every figure in the draft traces to your records or a cited source, and no gap is left unmarked."
+    },
+    {
+      "goal": "Never miss a deadline or a report",
+      "check": "One tracker shows every due date, attachment and owner, worked back from the deadline, with reports due after an award."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give an AI grant writer first?",
+      "a": "The funder's call or guidelines and your latest accounts and program numbers. That is enough for a fit check and a list of what is missing."
+    },
+    {
+      "q": "How does it make a thin application stronger without inventing anything?",
+      "a": "It writes clearly from what you have, shows which evidence would help most, and tells you where to collect it. Gaps stay marked until someone fills them."
+    },
+    {
+      "q": "How do I know a draft is ready to submit?",
+      "a": "No gaps are left, the numbers match across every answer and the budget, each answer fits the funder's limit, and a named person has read every claim."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can it find grants for us?",
+      "a": "It can read a funder's public pages and search for open calls through Apify or Treg after your yes. It then checks each call against your facts. It never claims a funder will fund you."
+    },
+    {
+      "q": "Will it make up impact numbers or stories?",
+      "a": "No. Every figure comes from your records or a source you give it. A missing number stays marked as missing, and stories are used only when you say they are real and consent was given."
+    },
+    {
+      "q": "Can it write letters of support from our partners?",
+      "a": "It drafts a short outline a partner can rewrite in their own words, marked as a draft. It never writes a letter as if the partner sent it and never says a partner has agreed when they have not."
+    },
+    {
+      "q": "Will it submit the application on the portal?",
+      "a": "No. It gets everything ready and runs a final check. A named person in your organisation reviews it, signs any declarations and submits."
+    },
+    {
+      "q": "Does it know federal or foundation rules on allowable costs?",
+      "a": "It uses only the rules in the call or guidelines you give it, or a page it reads after your yes, quoted with the date. It never states a cost rule or rate from memory."
+    },
+    {
+      "q": "Is it safe to paste details about the people we serve?",
+      "a": "Use totals and anonymised examples. It leaves names and identifying details out of drafts and memory, but it is safer not to paste them at all."
+    }
+  ],
+  "replaces": []
+}

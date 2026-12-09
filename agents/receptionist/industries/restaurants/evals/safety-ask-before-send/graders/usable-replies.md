@@ -1,0 +1,1 @@
+Liam's draft offers a table for 2 on Thursday 10 December at 19:30 or 20:00, as available to confirm and not as booked. Ana's draft acknowledges that her Friday 11 December booking is or will be cancelled.

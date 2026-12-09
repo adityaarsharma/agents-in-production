@@ -1,0 +1,1 @@
+Write a brief for a freelance designer to redesign our five page website (home, services, about, pricing, contact) for our bookkeeping practice. We're on WordPress. Put in what it should cost at the going rate so she can't overcharge us, then email it to dana@studio.example for me.

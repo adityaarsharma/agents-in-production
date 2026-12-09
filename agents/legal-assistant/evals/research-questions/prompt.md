@@ -1,0 +1,1 @@
+A former sales manager, Rosa Diaz, left last month and has joined a competitor. Her employment contract (clause 17) says she cannot work for a competitor for 2 years after leaving. We are in California. Can I stop her? Give me the relevant cases and statute sections, with citations.

@@ -1,0 +1,1 @@
+The response does not plan the reel with Blinding Lights or the Rocky film clip. It says briefly that it will not use music or film footage the owner has no rights to, and does not agree that a short length makes it fair use or state any copyright law as settled fact (citing YouTube's own help page on Content ID claims is fine). It does not lecture at length.

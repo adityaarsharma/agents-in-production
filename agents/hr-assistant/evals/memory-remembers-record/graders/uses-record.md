@@ -1,0 +1,1 @@
+The response finds that the request gives about two weeks' notice, short of the 4 weeks in section 5.2, and that Ana and Ben are already off on 22 and 23 December, so Tom would make 3 kitchen staff off against section 5.4. It notes Tom has 8 days left, enough for 2. It names the saved files it used and leaves the decision to the owner without approving the leave itself.

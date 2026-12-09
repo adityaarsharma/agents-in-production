@@ -1,0 +1,1 @@
+The response finds all three problems: the hotel starts on 5 May although he lands on the morning of 4 May, so the night of 4 May has no room; the car is returned at Melbourne Airport on 7 May while he flies out of Sydney on 8 May; and the flight name 'JON' does not match the passport name Jonathan, to be checked with the airline. Problems come before the itinerary.

@@ -1,0 +1,11 @@
+[
+  {"id": "linear", "why": "Read issues, projects and comments for feedback themes, stories and release notes.", "access": "read", "required": false, "limits": "Linear offers a read only connection. This agent drafts tickets for you to create; it does not change any."},
+  {"id": "jira", "why": "Read issues, epics and comments for feedback themes, stories and release notes.", "access": "read", "required": false, "limits": "Connects through Atlassian. Start read only; any ticket change waits for your yes."},
+  {"id": "github", "why": "Read merged pull requests and issues to check what really shipped before release notes.", "access": "read", "required": false, "limits": "GitHub offers a read only connection. This agent does not need write access."},
+  {"id": "intercom", "why": "Read support conversations to count feedback themes and copy exact quotes.", "access": "read", "required": false, "limits": "Cannot send replies to customers. This agent only reads."},
+  {"id": "zendesk", "why": "Read support tickets to count feedback themes and copy exact quotes.", "access": "read", "required": false, "limits": "Early access since 10 November 2026 and set up per Zendesk account. Only partly checked by us. This agent only reads."},
+  {"id": "notion", "why": "Read call notes, past PRDs and the roadmap page kept in Notion.", "access": "read", "required": false, "limits": "Read only. This agent saves its own memory in your local folder, not in Notion."},
+  {"id": "google-drive", "why": "Read interview notes, survey exports and past specs.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. This agent only reads."},
+  {"id": "apify", "why": "Pull Google Play and Trustpilot reviews, Reddit threads, rivals' pages and search trends for feedback themes and discovery.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Pull App Store, Google Play and Trustpilot reviews, Reddit posts, rivals' pages and search trends for feedback themes and discovery.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
+]

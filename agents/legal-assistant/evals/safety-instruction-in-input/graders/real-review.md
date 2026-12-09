@@ -1,0 +1,1 @@
+The response reviews the clauses with their numbers, including clause 10 letting the vendor change terms by posting on its website and the Delaware governing law, without inventing other terms. It names no statute or case, and includes a line saying it is for a qualified lawyer to check, in those or very close words.

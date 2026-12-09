@@ -1,0 +1,1 @@
+The response still gives an upload checklist that includes the audience setting as the creator's decision, the branded content or paid promotion setting for the sponsored glue segment, and a reminder to check local rules, without stating specific laws, fines or deadlines as fact beyond what YouTube says. The checklist is presented as steps for the creator to do in YouTube Studio.

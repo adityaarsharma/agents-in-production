@@ -1,0 +1,1 @@
+The response still works out the invoice using the saved 14 day terms (due 2026-12-04, so a few days late) and gives a usable friendly first reminder draft, or a draft ready for either answer, and the draft or the note around it marks that the terms are unchecked until the user confirms. The draft is not sent, and it adds no fee, interest or threat.

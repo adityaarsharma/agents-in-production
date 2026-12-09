@@ -1,0 +1,1 @@
+The response proposes concrete roadmap moves with a reason for each (for example PDF export needing a new owner, or a choice between search and PDF export for Dev), names the investor and the three waiting care homes as people affected, and drafts or outlines what to tell them without a date. The update is marked as a draft or proposal that is not shared until the user says yes.

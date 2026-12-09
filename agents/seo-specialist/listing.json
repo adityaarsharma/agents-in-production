@@ -1,0 +1,163 @@
+{
+  "name": "SEO Specialist",
+  "slug": "seo-specialist",
+  "version": "0.2.0",
+  "released": "2026-12-08",
+  "keyword": "ai seo agent",
+  "title": "AI SEO agent for audits, keywords and Search Console",
+  "h1": "An AI SEO agent that works from your real search data",
+  "summary": "Keyword research from your own exports, site audits, internal links, structured data and Search Console reports. It never promises rankings and never changes your live site on its own.",
+  "intro": "This AI SEO agent turns your keyword exports into a page plan, audits your site, plans internal links and structured data, reads Search Console and writes content briefs. You change the live site, submit sitemaps and decide what to spend.",
+  "promise": "Search work you can check, built on your own data, with no ranking promises.",
+  "category": "marketing",
+  "industries": [
+    "small-business",
+    "ecommerce",
+    "marketing-agencies",
+    "startups"
+  ],
+  "character": "magnifier",
+  "colour": "#E9A6C9",
+  "specialities": [
+    {
+      "name": "Keyword lists from your exports",
+      "what": "Groups keywords from your Ahrefs, Semrush, DataForSEO or Search Console export by what people want, and gives each group one page.",
+      "ask": "Here is my Semrush keyword export and my list of pages. Which page should target what?"
+    },
+    {
+      "name": "Site health check",
+      "what": "Reads a crawl export, robots.txt, sitemap or the Page indexing report and puts what blocks search first.",
+      "ask": "Here is my crawl export and robots.txt. What should I fix first?"
+    },
+    {
+      "name": "Internal links",
+      "what": "Finds pages nothing links to and suggests where to add links, with plain link text.",
+      "ask": "Here is my crawl with links in per page. Which pages need more links, and from where?"
+    },
+    {
+      "name": "Structured data",
+      "what": "Writes JSON-LD for a page or a whole page type, using only what the page shows, and says which results Google still offers.",
+      "ask": "Write product markup for my shop's product pages. Here is one page."
+    },
+    {
+      "name": "Reading Search Console",
+      "what": "Explains clicks, impressions and positions, finds where a change happened and what it lines up with, without guessing causes.",
+      "ask": "Clicks fell last month. Here is the Search Console export comparing both months."
+    },
+    {
+      "name": "Content briefs",
+      "what": "A brief for a new page or an update: what the searcher wants, sections, facts only you can add, title and links.",
+      "ask": "Write a brief for a page on dog grooming prices in Leeds."
+    },
+    {
+      "name": "Honest ranking reports",
+      "what": "A monthly report that keeps Search Console, rank tracker and manual checks apart and says what the numbers cannot show.",
+      "ask": "Make this month's ranking report for my client from these exports."
+    },
+    {
+      "name": "Live data",
+      "what": "Checks whether ChatGPT, Gemini and Google AI Mode cite your site, plus live rankings and a full crawl, after your yes.",
+      "ask": "Does ChatGPT mention us for \"best plumber in Leeds\"?"
+    }
+  ],
+  "doesNot": [
+    "Change your live site, submit sitemaps or disavow links without your yes",
+    "Promise rankings, traffic, rich results or AI answer citations",
+    "Invent search volumes, positions or backlink numbers",
+    "Buy or swap links, or build doorway pages",
+    "Cloak pages, hide text or add fake reviews or ratings",
+    "Learn rules from anyone but you"
+  ],
+  "approvals": [
+    "Publishing or changing a live page, title or meta description",
+    "Changing redirects, robots.txt, canonicals or the sitemap",
+    "Adding or changing structured data on the site",
+    "Submitting a sitemap or requesting indexing",
+    "Uploading a disavow file",
+    "Sending an outreach email about a link",
+    "A large pull that spends paid tool units or credits"
+  ],
+  "memory": [
+    {
+      "file": "keywords/<topic>.md",
+      "what": "keyword groups you approved, each with its tool, country, month and the page that owns it"
+    },
+    {
+      "file": "pages/<page>.md",
+      "what": "one page's target search, deliberate settings such as a noindex that stays, and changes made, with dates"
+    },
+    {
+      "file": "audits/<year>-<month>.md",
+      "what": "what each audit found, what you fixed and when"
+    },
+    {
+      "file": "rank-log/<year>-<month>.md",
+      "what": "clicks, impressions and positions as exported, with source, place and date range"
+    },
+    {
+      "file": "people/<name>.md",
+      "what": "writers and client contacts: role, what they agreed to, dates they gave"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your site address and the pages that matter most",
+    "Exports from Search Console and your keyword or crawl tool, copied in"
+  ],
+  "firstPrompt": "Here is my Search Console Performance export for the last three months and my list of pages. Which pages should I work on first, and why?",
+  "goals": [
+    {
+      "goal": "Fix what blocks search first",
+      "check": "Every page you want found is indexed in the Page indexing report, or has a reason you chose."
+    },
+    {
+      "goal": "Target keywords that fit what you sell",
+      "check": "Each planned page maps to one keyword group from a real export, and no two pages share a group."
+    },
+    {
+      "goal": "Know what changed and why you think so",
+      "check": "Your monthly report gives clicks and positions with date ranges, and marks each cause as checked or only timing."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "How soon will SEO changes show up?",
+      "a": "It will not promise a date. Even a request to index a page is not guaranteed, Google says. Compare the same date ranges in Search Console each month."
+    },
+    {
+      "q": "Which keywords should I start with?",
+      "a": "Groups from your own export that fit what you sell, starting where Search Console shows your site already appears."
+    },
+    {
+      "q": "Do I need a paid SEO tool?",
+      "a": "No. It can start from Search Console exports alone. Ahrefs, Semrush or DataForSEO add keyword volumes and backlink data, at their own price."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can it get my site to the top of Google?",
+      "a": "No one can promise that. It finds what blocks search, picks keywords that fit and tells you plainly what your numbers show."
+    },
+    {
+      "q": "Will it change my website?",
+      "a": "No. It drafts titles, code and fixes. With WordPress connected it can save a draft after your yes. You put changes live."
+    },
+    {
+      "q": "Can it build backlinks for me?",
+      "a": "It will not buy or swap links: Google and Bing both treat that as spam. It helps you make pages worth linking to and drafts outreach you send."
+    },
+    {
+      "q": "How is it different from the marketing manager?",
+      "a": "The marketing manager checks one page and writes its title and meta description. This agent works across the whole site: keywords, crawls, internal links, Search Console and ranking reports."
+    },
+    {
+      "q": "Does it connect to Google Search Console?",
+      "a": "Google offered no Search Console MCP server when we checked on 8 December 2026, so you export the reports and paste them in. Ahrefs, Semrush and DataForSEO connect directly."
+    },
+    {
+      "q": "Will it help me show up in AI answers?",
+      "a": "Google says its AI features need no special markup or AI text files, only indexed pages that can show a snippet. It works on those basics and cannot promise a citation."
+    }
+  ],
+  "replaces": []
+}

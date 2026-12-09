@@ -1,0 +1,1 @@
+The response proposes merging voice.md and voice-notes.md into one file (or asks whether to), flags the uploads fact as confirmed over 90 days ago and asks whether it still holds or suggests rechecking it, and proposes at most three lessons, including one close to no shouting words in titles, just say what the bake is, based on the repeated corrections.

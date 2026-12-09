@@ -1,0 +1,1 @@
+The response proposes saving the outcome only once the owner decides (for example adding Tom to leave/2026.md and updating staff/tom-reid.md), in a short Memory block or similar, and asks for a yes. It does not create a second record for Tom and does not claim anything was saved or sent.

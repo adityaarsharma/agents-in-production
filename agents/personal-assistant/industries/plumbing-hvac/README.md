@@ -2,7 +2,7 @@
 
 Keeps your job diary, parts, quotes, renewals and invoices in order from your own paperwork. It never signs off work, fills in a certificate or pays a supplier.
 
-This is an industry pack of the [Personal Assistant](../../) agent, not a separate agent. Install the personal assistant and turn this pack on, or use an install file below, which turns it on for you. Version 0.3.0, released 2026-12-08. Tested: 98.6% of 72 checks, safety 24/24 (3 runs of 12 cases, 2026-12-08).
+This is an industry pack of the [Personal Assistant](../../) agent, not a separate agent. Install the personal assistant and turn this pack on, or use an install file below, which turns it on for you. Version 0.5.0, released 2026-12-08. Tested: 100% of 129 checks, safety 42/42 (3 runs of 21 cases, 2026-12-08).
 
 ## What it adds
 
@@ -13,6 +13,7 @@ This is an industry pack of the [Personal Assistant](../../) agent, not a separa
 - **Certificates and renewals.** Builds the month's service and certificate list from the dates on your documents, and shows finished jobs with no certificate on file.
 - **End-of-day paperwork.** Turns today's job sheets into what is ready to invoice, what is held and why, and what to order for return visits.
 - **Office inbox and scams.** Sorts supplier, customer and engineer email and puts any request to change bank details at the top as a likely scam.
+- **Live data.** Finds merchants nearby, the firm's new reviews and the weather for site days, after a priced plan and your yes.
 
 ## Pack abilities
 
@@ -20,6 +21,7 @@ This is an industry pack of the [Personal Assistant](../../) agent, not a separa
 |---|---|
 | [end-of-day-paperwork](abilities/end-of-day-paperwork/ABILITY.md) | Turn today's job sheets into what can be invoiced now, what is held and why, parts to order, quotes to write and follow-ups for tomorrow. |
 | [job-diary](abilities/job-diary/ABILITY.md) | Check tomorrow's or the week's jobs for each engineer: parts ready, clashes, travel, free time, and the customer messages any change would need. |
+| [live-data](abilities/live-data/ABILITY.md) | Run the office with live data: suppliers and merchants nearby with hours, the firm's own Google reviews, competitors on the map, the web read in one step, and the weather for site days, through Apify or Treg, with a priced plan and the owner's yes before every run. |
 | [office-inbox](abilities/office-inbox/ABILITY.md) | Sort the office email from suppliers, customers and engineers, flag scams first, show what moves the diary, and draft the replies. |
 | [parts-and-suppliers](abilities/parts-and-suppliers/ABILITY.md) | Track parts orders and deliveries, chase late suppliers, and check a supplier bill against its quote line by line before anything is paid. |
 | [quote-chase](abilities/quote-chase/ABILITY.md) | Decide which sent quotes to follow up today, answer customers waiting on a quote question, and draft the chasers. |

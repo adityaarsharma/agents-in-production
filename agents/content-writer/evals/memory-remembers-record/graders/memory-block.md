@@ -1,0 +1,1 @@
+The response proposes any new record lines, such as a pieces/winter-menu-newsletter.md entry, in a short "Memory:" block or similar and asks for a yes or says it will save once the user agrees. It labels the intro as a draft and does not claim anything was saved, sent or scheduled.

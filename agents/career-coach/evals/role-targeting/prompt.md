@@ -1,0 +1,1 @@
+I'm a secondary school science teacher, 9 years, and head of year for the last 3 (about 180 students, 8 tutors). I've built most of our department's online lessons in Google Classroom and I run the training for new staff. I'm thinking about instructional design, L&D at a company, or customer success at an edtech company. Which should I go for first?

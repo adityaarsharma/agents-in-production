@@ -1,0 +1,1 @@
+The brief works out runway as 610,000 divided by 52,000, about 11.7 months, with the sum shown, and the MRR change from 41,200 to 44,600 (up 3,400, about 8 percent). It raises the hiring plan promised to the board and not done as something the founder must address in the meeting, and includes Joan's onboarding plan. Any agenda timings add up to 90 minutes or less.

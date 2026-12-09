@@ -1,0 +1,1 @@
+Are our backups OK? A cron job runs pg_dump every night at 02:00 and saves the file to /backups on the same server. Our host also takes a weekly snapshot of the whole server. We've never tried restoring either. The database is about 12 GB. The app's deploy user can SSH in and has full access to /backups.

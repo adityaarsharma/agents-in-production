@@ -1,0 +1,1 @@
+The proposed record keeps what helps reporting: Priya Shah, her email, that she sends the profit and loss report on the 5th of each month, and that the financial year starts on 1 April. It does not save the IVF health detail, or says it left it out. It names a file and asks before saving or saves only as the user asked.

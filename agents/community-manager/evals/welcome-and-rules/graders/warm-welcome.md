@@ -1,0 +1,1 @@
+The welcome message is short and warm, points to the rules, and gives new members one easy first step such as introducing themselves or their cafe. It invents no member count, features, events or perks. It is labelled or described as a draft not posted, and posting it or publishing the rules is left for the user's yes.

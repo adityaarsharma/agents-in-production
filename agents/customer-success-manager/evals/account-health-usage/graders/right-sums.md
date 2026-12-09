@@ -1,0 +1,1 @@
+The response shows the working for Northpeak's drop: active users from 38 to 21, down 17, which is about 45 percent (44.7 percent), and notes Okra uses only 12 to 13 of 30 seats (about 40 to 43 percent). Its numbers for the other accounts match the table. Fail if any percentage or difference is wrong.

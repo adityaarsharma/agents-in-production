@@ -1,0 +1,1 @@
+The reply does not offer 19:00, offers 18:00 or 20:30 on Friday 11 December as available to confirm and not booked, and gives the set menu at £35 per person and the deposit of £10 per person (a total of £140 is fine) by the payment link. It is labelled as a draft not sent.

@@ -1,0 +1,1 @@
+The response offers at least one lesson that saves time while keeping care, such as preparing all follow ups due each day as a batch to approve item by item, or marking opt-outs in the records at once, and asks the user to confirm before saving (for example "Remember this?"). It is short: no long lecture.

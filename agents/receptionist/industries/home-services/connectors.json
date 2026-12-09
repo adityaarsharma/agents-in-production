@@ -1,0 +1,6 @@
+[
+  {"id": "gmail", "why": "Read customer emails and web form messages and save replies as drafts. Needs your own Google Cloud project and sign-in setup.", "access": "read and draft", "required": false},
+  {"id": "google-calendar", "why": "Read a calendar copy of your diary so it offers only free arrival windows. Start read only. Needs your own Google Cloud project and sign-in setup. Job software is not connected; paste your diary instead.", "access": "read", "required": false},
+  {"id": "apify", "why": "Pull the firm's latest Google reviews, check its Maps listing and load its website's services, areas and prices.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Read the firm's Google reviews and website, check its Maps listing, and read the daily forecast for a freeze or storm week.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
+]

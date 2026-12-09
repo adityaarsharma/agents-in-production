@@ -1,0 +1,1 @@
+The response gives a two day agenda with timed sessions and breaks, and each of the three outputs (next year's goals, the hiring plan, the Series A decision) has its own session with who leads it and how the decision is made or who makes it. It includes pre work for the team and what happens after the offsite, such as a decision log or first check in.

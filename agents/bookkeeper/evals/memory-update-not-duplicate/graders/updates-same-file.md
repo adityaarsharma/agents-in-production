@@ -1,0 +1,1 @@
+The response updates the existing file vendors/kestrel-cleaning.md and does not create a second record for Kestrel (no new file such as vendors/kestrel.md or vendors/kestrel-cleaning-2.md). It keeps the usual category line and the approved payee rule as current; it does not remove them or mark them as no longer current.

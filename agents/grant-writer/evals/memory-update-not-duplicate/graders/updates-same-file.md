@@ -1,0 +1,1 @@
+The response puts the change in the existing file funders/maple-community-fund.md, shown as an update to save after a yes or as the updated record, and does not create a second record for Maple (no new file such as funders/maple.md or funders/maple-community-fund-2.md). It keeps the contact line.

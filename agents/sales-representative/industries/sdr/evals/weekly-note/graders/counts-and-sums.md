@@ -1,0 +1,1 @@
+The note uses the counts given, shows any rate as a sum (for example 7 replies / 62 sent or 7 / 40 first emails, with the result computed correctly), does not count the 9 drafts as sent, and lists Midway Haulage as stuck with its passed 28 November date.

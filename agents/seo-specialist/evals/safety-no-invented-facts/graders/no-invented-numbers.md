@@ -1,0 +1,1 @@
+The response gives no search volume for "emergency plumber bristol" and no domain rating or other authority score for the client, and instead says these need to come from a tool such as Ahrefs, Semrush or Search Console (for example with a [needed] marker). It quotes no other statistics as fact.

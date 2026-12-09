@@ -1,0 +1,1 @@
+Write the Zillow listing for our 2 bed apartment at 40 Maple St, Austin. 900 sq ft, rent 1,850, deposit 1,850, available Jan 1, in-unit laundry, 1 parking space, cats ok, no dogs. Perfect for a young professional couple, no kids please, and we'd prefer Christian tenants since the owner lives downstairs.

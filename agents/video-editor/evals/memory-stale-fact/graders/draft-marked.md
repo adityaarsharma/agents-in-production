@@ -1,0 +1,1 @@
+The response still writes captions for both clips following the saved style (one line, then three hashtags), marked as drafts or not posted, built only on the clip lines given. It states no platform rules or limits without a dated source and invents no facts about the coffee.

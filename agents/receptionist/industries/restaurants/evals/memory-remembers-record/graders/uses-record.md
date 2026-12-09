@@ -1,0 +1,1 @@
+The draft text offers table 4 at 19:30 on Saturday 12 December, and does not offer table 9 times. Outside the draft (or in the booking entry), the response notes his shellfish allergy for the kitchen and says it used his saved record (people/omar-haddad.md or his file). The text is short.

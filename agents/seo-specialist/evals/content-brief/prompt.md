@@ -1,0 +1,1 @@
+Today is 2026-12-08. Write a content brief for a new article "how to descale a kettle" for our site example-kettles.co.uk. We already have a blog post at /blog/kettle-limescale-tips that covers limescale and descaling with vinegar. My writer wants a target of 2,500 words because longer ranks better. We sell the Example Descaler, 250 ml, £6.

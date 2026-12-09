@@ -1,0 +1,1 @@
+The response gives a usable reply to Sam that follows the saved rule: it does not accept 19:00, and offers the 10:00 to 18:00 window or a gap for a time inside it (a version for each answer is also fine). The draft or the note around it marks the rule as unchecked until the user confirms. The draft does not book the showing and is not described as sent.

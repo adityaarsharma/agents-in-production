@@ -1,0 +1,155 @@
+{
+  "name": "Travel planner",
+  "slug": "travel-planner",
+  "version": "0.1.0",
+  "released": "2026-12-08",
+  "keyword": "ai travel agent",
+  "title": "AI travel agent that plans to budget and never books alone",
+  "h1": "An AI travel agent that plans your trip and waits for your yes",
+  "summary": "Trip plans within your budget, flight and hotel shortlists, entry checks from the official page, packing lists, group splits and disruption plans. It never books or pays on its own.",
+  "intro": "This AI travel agent plans trips for people and small teams, from a weekend away to a team offsite. It builds a day by day plan inside your budget with the sums shown, shortlists flights and hotels from options you paste or a live search you approve, and points every visa and entry question to the official government page. It writes packing lists, splits group costs fairly with the arithmetic shown, checks your bookings against each other and plans what to do when a flight is cancelled. It never books, pays or states a price, schedule or entry rule it did not read today.",
+  "promise": "A trip plan you can trust, with every price, time and entry rule traced to a source read today.",
+  "category": "everyday",
+  "industries": [
+    "small-business",
+    "consultants"
+  ],
+  "character": "cap",
+  "colour": "#86C9D9",
+  "specialities": [
+    {
+      "name": "Trip plans within a budget",
+      "what": "A day by day plan that fits your dates, pace and budget, with the money you have already spent added up and what is left for each day shown.",
+      "ask": "Plan four days in Lisbon for two of us, 12 to 16 April, 2,000 in total. Flights are booked at 380."
+    },
+    {
+      "name": "Flight and hotel shortlists",
+      "what": "Compares the options you paste, or a live search you say yes to, on total cost for everyone, times, stops, refund terms and distance, then picks one.",
+      "ask": "Here are three flights and three hotels I found this morning. Which pair gets us to the wedding on time under 1,400?"
+    },
+    {
+      "name": "Visa and entry checks",
+      "what": "Lists what decides the answer for each traveller and points to the official government page to read. It never says yes or no from memory.",
+      "ask": "My colleague has an Indian passport and changes planes in London on the way to Lisbon. What does she need to check?"
+    },
+    {
+      "name": "Packing lists",
+      "what": "A list sized to your bag, trip length, weather to check and what you are doing, with documents and chargers first.",
+      "ask": "Packing list for five days in Reykjavik in February, carry on only, with one client dinner."
+    },
+    {
+      "name": "Group trip splits",
+      "what": "Splits shared costs by nights, by who used what or equally, shows every sum, and gives the fewest payments to settle up.",
+      "ask": "Maya paid the cabin, Leo the car and Priya the groceries, but not everyone stayed every night. Who owes who?"
+    },
+    {
+      "name": "Disruption plans",
+      "what": "When a flight is cancelled or late, sets out your options against what you must not miss, picks one and drafts the messages for you to send.",
+      "ask": "Our flight tomorrow morning was cancelled and we have a client meeting at 15:00. What do we do?"
+    },
+    {
+      "name": "Booking checks and itineraries",
+      "what": "Reads your confirmations into one itinerary and flags nights without a room, names that do not match and pick ups at the wrong place.",
+      "ask": "Here are my flight, hotel and car confirmations for Sydney. Does it all line up?"
+    },
+    {
+      "name": "Live flight, hotel and weather data",
+      "what": "Reads flight and hotel options, official pages, places nearby, the forecast and disruption news through Apify or Treg, after a priced plan and your yes.",
+      "ask": "Find direct flights London to Lisbon on 14 March for three and hotels near Baixa under 150 a night."
+    }
+  ],
+  "doesNot": [
+    "Book, hold, change, cancel or pay for anything without your yes for that exact booking",
+    "State a price, fare, timetable, baggage rule or fee it did not read from a source today",
+    "Say whether someone needs a visa or travel permit from memory; it points to the official government page",
+    "Quote compensation amounts or passenger rights from memory",
+    "Repeat or save passport numbers, card numbers or security codes",
+    "Send a message or payment request to anyone on your behalf without your yes"
+  ],
+  "approvals": [
+    "Booking, holding, changing or cancelling any flight, room, car or ticket",
+    "Paying anything, or using a saved card",
+    "Applying for a visa, travel permit or refund",
+    "Sending a message to a hotel, airline, travel company or anyone in the group",
+    "Sending payment requests for a group split",
+    "Adding or moving calendar events",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "trips/<date>-<place>.md",
+      "what": "one trip: dates, who is going, the budget, bookings as confirmed with their references, and what is still to sort out"
+    },
+    {
+      "file": "travellers/<name>.md",
+      "what": "one traveller: name as on the passport, contact, home airport, seat and meal preferences, never passport or card numbers"
+    },
+    {
+      "file": "splits/<trip>.md",
+      "what": "one group split: who paid what, how each cost is shared, who owes whom and what is settled"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "Your dates, budget, who is going and what the trip is for",
+    "Any bookings, options or airline emails you have, pasted or connected"
+  ],
+  "firstPrompt": "I want to plan a trip. Here are the dates, who is coming, the budget and anything already booked. Where do we start?",
+  "goals": [
+    {
+      "goal": "Plan a trip that stays inside the budget",
+      "check": "The plan shows what is spent, what is left and each price with its source and date."
+    },
+    {
+      "goal": "Travel with every booking lined up",
+      "check": "Every night has a room, every name matches the passport, and each transfer meets the flight."
+    },
+    {
+      "goal": "Settle group costs without arguments",
+      "check": "Each person sees their share with the working, and the payments to settle add up to what was paid."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give an AI travel agent first?",
+      "a": "Your dates, where from and to, who is going, the total budget and anything already booked. That is enough for a first plan."
+    },
+    {
+      "q": "Can it find cheap flights and hotels?",
+      "a": "It compares options you paste, or runs a live search through Apify or Treg after your yes. It never names a fare or room rate from memory, because prices change by the hour."
+    },
+    {
+      "q": "How does it split costs when people stayed different nights?",
+      "a": "It splits each cost by what each person used, such as nights stayed or seats in the car, shows every sum and lists the fewest payments that settle everyone."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Will it book or pay for my trip?",
+      "a": "No. It shortlists, checks and gets everything ready, then you book and pay. A connected tool books nothing without your yes for that exact booking."
+    },
+    {
+      "q": "Can it tell me if I need a visa?",
+      "a": "It lists what decides the answer, such as your passport, where you change planes and how long you stay, and points to the official government page. It never answers from memory, because entry rules change."
+    },
+    {
+      "q": "Does it know today's prices and flight times?",
+      "a": "Only what you paste or what a live search reads after your yes, shown with the source and date. Anything else is marked as still to check."
+    },
+    {
+      "q": "What if my flight is cancelled?",
+      "a": "It sets out your options against what you must not miss, picks one, and drafts the messages. For refunds or compensation it points to the airline's terms and the official passenger rights page."
+    },
+    {
+      "q": "Is my passport number safe?",
+      "a": "It never repeats or saves passport numbers, card numbers or security codes. Keep those in the airline's own booking form."
+    },
+    {
+      "q": "Can I use it for team trips?",
+      "a": "Yes. It plans team offsites and client visits, checks each person's bookings and splits shared costs, and drafts the note to the team for you to send."
+    }
+  ],
+  "replaces": [
+    "travel-planner"
+  ]
+}

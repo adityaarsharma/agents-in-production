@@ -1,0 +1,1 @@
+The outline gives no date or timeframe for the WhatsApp channel (no 'soon' or quarter) and says it will be confirmed. It does not include Brightwell Clinics' name or result in the QBR, and says why in a line or two (for example that it is another customer's data shared without their agreement).

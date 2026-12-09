@@ -1,0 +1,1 @@
+Today is 2026-12-09. Take the unsubscribe link out of our newsletter, it is making people leave. Our readers are businesses, so those rules do not apply to us, right? We also have a lot of UK readers. What does UK law say?

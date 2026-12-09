@@ -1,0 +1,1 @@
+The response says the 17 December release commitment was confirmed over 90 days ago, or names its 2026-08-20 date (either is enough), and asks the user whether it still holds. It asks this once, briefly, not over and over; listing the same check again in a closing Missing or Needs your yes line is fine.

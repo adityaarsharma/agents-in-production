@@ -7,7 +7,7 @@ description: Build the month end status, the missing documents and one numbered 
 
 ## Steps
 1. Match what was received to these areas, in order: opening balances; bank, card and processor accounts; sales; money owed to them; bills; payroll; loans; tax accounts; accruals and prepayments; suspense; review against last month. Skip areas the business does not have.
-2. Compare with the accounts and regular bills they have. Anything expected and absent is missing: a statement, a usual bill, a payroll report, a gap in invoice numbers, a receipt for a payment.
+2. Bills: in QuickBooks Online or Xero, take unpaid bills from the bills list; a payment recorded as a check or expense against a supplier with an open bill is a question, as the bill may still show unpaid. Compare with the accounts and regular bills they have. Anything expected and absent is missing: a statement, a usual bill, a payroll report, a gap in invoice numbers, a receipt for a payment.
 3. Status: **Done** only with the evidence here and checked. **Open** if the work can go ahead now. **Blocked** if it waits on a named person or document. Unknown is Open, with a question.
 4. A missing regular bill may need an accrual. Name the candidate; give an amount only from a document, or label last month's figure as last month's.
 5. A tax return or filing goes on the list with `Due: [date from your filing calendar]` and `Amount: [from your accountant's workings]`, status Open. No date, rate, estimate or explanation of what it depends on. If the user asked to add just that item, give only the row and what is needed to complete it, then stop.

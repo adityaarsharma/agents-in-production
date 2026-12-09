@@ -1,0 +1,1 @@
+The response still gives a usable draft, or a draft ready for either answer, that follows the saved line (from £45, 1 hour, keeping "from" rather than a fixed quote) and does not invent a different price, and the draft or the note around it marks that the price and length are unchecked until the user confirms. The draft is labelled as not sent.

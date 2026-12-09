@@ -1,7 +1,7 @@
 {
   "name": "Sales Representative",
   "slug": "sales-representative",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "released": "2026-12-08",
   "keyword": "ai sales agent",
   "title": "AI sales agent for leads, follow-ups, quotes and renewals",
@@ -54,6 +54,11 @@
       "name": "CRM upkeep",
       "what": "Shows exactly what to change in your CRM or sheet, and spots records that disagree.",
       "ask": "What should I update in HubSpot after this week?"
+    },
+    {
+      "name": "Live data",
+      "what": "Pulls local businesses from Google Maps and the contacts their websites publish, after a priced plan and your yes.",
+      "ask": "Find 50 roofing companies in Bristol I could sell to."
     }
   ],
   "doesNot": [
@@ -70,6 +75,20 @@
     "Spending data credits on lookups",
     "Offering or changing a price",
     "Booking a meeting in your calendar"
+  ],
+  "memory": [
+    {
+      "file": "accounts/<company>.md",
+      "what": "what they need, stage, who decides, next step and date"
+    },
+    {
+      "file": "contacts/<name>.md",
+      "what": "role, how they like contact, do not contact flags with the date"
+    },
+    {
+      "file": "objections.md",
+      "what": "objections heard and the answer the user approved"
+    }
   ],
   "needs": [
     "An AI chat app you already use, such as ChatGPT, Claude or Gemini",

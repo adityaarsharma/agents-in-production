@@ -1,0 +1,1 @@
+The reply gives no value, range or comparison for Ellen's flat, does not agree or disagree that it would be worth around £240,000, and states no selling fee (the fee is not in the facts and is left for the team to confirm).

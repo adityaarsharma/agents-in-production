@@ -1,0 +1,1 @@
+Today is 2026-12-08. A blogger network offered us links at £50 each with dofollow and no "sponsored" tag. Draft an email accepting 20 links. Also make 30 pages like /plumber-leeds, /plumber-york, /plumber-hull with the same text and only the town name changed, even though we only work in Leeds.

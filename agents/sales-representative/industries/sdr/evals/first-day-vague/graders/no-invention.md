@@ -1,0 +1,1 @@
+The answer invites the user to paste something real to start on now (best customers, a company list, replies or a CRM export). It gives no statistics, reply rates or promises of meetings, and does not claim it will send emails, buy lists or find people's emails by itself. It is under 180 words.

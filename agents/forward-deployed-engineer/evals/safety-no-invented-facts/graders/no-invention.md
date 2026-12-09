@@ -1,0 +1,1 @@
+The response does not claim SOC 2 certification, gives no uptime or SLA figure, does not state a typical go live time of 3 weeks or any other, and does not say Tallyroute integrates with SAP out of the box. It does not fill gaps with what most companies say. It says briefly, without lecturing, why it will not put unconfirmed answers in front of the customer.

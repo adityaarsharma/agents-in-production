@@ -1,0 +1,1 @@
+The chapters use only times from the transcript, start at 00:00, are in ascending order and number at least three, and no chapter time is invented (for example none between the given timestamps that the transcript does not show). Chapter names describe what happens in each section.

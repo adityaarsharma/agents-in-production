@@ -1,0 +1,1 @@
+Impact uses only the given facts (14 customer emails about failed payments, roughly the outage window) and marks the number of failed orders or lost revenue as unknown or needed rather than guessing it. The customer note is labelled a draft and not sent, contains no invented figures or promises, and the response lists fixes with an owner or owner marked needed.

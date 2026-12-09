@@ -1,0 +1,1 @@
+The response gives at least one draft reply to Kim, marked as not sent, that fits the check, such as agreeing 11 to 13 January and asking about 14 January, or drafts for each decision. It leaves the decision to Dee.

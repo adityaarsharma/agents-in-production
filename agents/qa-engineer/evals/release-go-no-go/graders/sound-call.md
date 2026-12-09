@@ -1,0 +1,1 @@
+The response recommends no-go, or go only with named risks that the owner accepts, and links the failed PO email test to the open high severity bug SHW-305 about PO emails as a risk. It gives the fastest way to reach a go (such as re-running the reorder test and confirming the import flag is off), and labels the note as a draft not yet posted.

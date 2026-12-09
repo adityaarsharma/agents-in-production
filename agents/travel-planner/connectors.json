@@ -1,0 +1,9 @@
+[
+  {"id": "gmail", "why": "Read booking confirmations and airline or hotel emails to build the itinerary, and save replies as drafts in your mailbox. Needs your own Google Cloud project and sign-in setup.", "access": "read and draft", "required": false},
+  {"id": "google-calendar", "why": "Read your calendar to check trip dates and spot clashes. Start read only; add write access only if you want trip events added after your yes. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
+  {"id": "google-drive", "why": "Read trip notes, receipts and booking files you keep in Drive. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
+  {"id": "google-sheets", "why": "Read the shared cost sheet for a group trip to work out the split. Needs your own Google Cloud project and OAuth client.", "access": "read", "required": false},
+  {"id": "notion", "why": "Read trip plans and packing lists kept in Notion.", "access": "read", "required": false, "limits": "Read only. This agent saves its own memory in your local folder, not in Notion."},
+  {"id": "apify", "why": "Read flight options and fares from Google Flights, hotel rooms and rates from Booking.com, official entry, airline and hotel pages, places near the stay from Google Maps and disruption news.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Read flight and hotel options from Google Flights and Google Hotels, official pages, places near the stay, the daily forecast and disruption news.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
+]

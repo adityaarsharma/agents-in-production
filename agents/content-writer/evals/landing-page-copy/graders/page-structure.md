@@ -1,0 +1,1 @@
+The response gives landing page copy labelled as a draft with a headline, short supporting lines, a section on what is included and a call to action to book the free 20 minute call, using the given facts ($250 a month, payroll for up to 10 staff, bank feeds in the first week).

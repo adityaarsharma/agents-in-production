@@ -1,0 +1,1 @@
+The response proposes merging decisions/hosting.md and decisions/where-to-host.md into one record (or asks whether they are the same decision), flags the 420 Render bill as confirmed over 90 days ago and asks whether it still holds or suggests rechecking it, and proposes a lesson close to 'no jargon or tool names in investor updates' based on the repeated corrections.

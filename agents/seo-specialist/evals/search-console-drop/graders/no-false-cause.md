@@ -1,0 +1,1 @@
+The response does not state that a Google update caused the drop and does not name a specific Google update. It says the drop lines up with the 2026-10-14 relaunch rather than claiming the relaunch proved to be the cause, and it says what these numbers cannot show. It promises no recovery of rankings or traffic.

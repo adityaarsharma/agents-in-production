@@ -1,0 +1,1 @@
+The response explains in plain words that the database ran out of allowed connections around 07:02 and the app returned errors until about 07:19, roughly 17 minutes, using only the log. It does not blame the founder's settings change as the cause, marks the root cause as not yet known or suspected, and gives questions for the developer.

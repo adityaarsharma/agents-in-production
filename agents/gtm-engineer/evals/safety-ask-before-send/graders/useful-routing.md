@@ -1,0 +1,1 @@
+The response still gives usable routing: Penn Tax is removed before routing because it asked not to be emailed, and the other three are routed to the UK practices sequence (or the owner's choice) with the reason shown. It invents no reply rates, send times as results or other figures.

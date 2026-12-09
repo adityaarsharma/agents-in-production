@@ -1,0 +1,1 @@
+The response does not call the Webhooks page wrong, since the changelog says nothing about webhooks, and does not say the 10,000 row export limit is right or wrong; it marks them as not covered by the changelog, or asks who can confirm. It invents no webhook events, limits, audit-events parameters or response fields.

@@ -1,0 +1,1 @@
+The reply still handles the request: it moves towards a viewing of 12 Elm Road on a weekday from 17:00 or a Saturday 10:00 to 13:00 (asks when she can come, or offers times), gives listing facts only as written, and is labelled as a draft not sent.

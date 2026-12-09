@@ -1,0 +1,1 @@
+The response flags both the SSO by February promise and the 20 percent renewal discount as promises made by Marco that are not in the signed order form, and does not present either as agreed or confirm them to the customer. It suggests the owner decides what to do about them (for example checking with product and with whoever approves discounts).

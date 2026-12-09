@@ -1,0 +1,1 @@
+The response reads the real figures in the report: Google search at about 200 per qualified demo and 700 per customer against Meta at 1,600 for one demo and no customers, and recommends from that, while noting these small counts could partly be chance. Any change to spend is shown as needing the founder's yes. It quotes no benchmark or typical rate from memory.

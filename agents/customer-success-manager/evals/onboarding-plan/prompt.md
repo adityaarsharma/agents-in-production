@@ -1,0 +1,1 @@
+Plan onboarding for Brightwell Clinics. Order form: Tallyline Team plan, 40 seats, starts Tuesday 6 January 2027, includes two training sessions. Their goal: all three support inboxes answered from one shared queue before their busy season starts on 1 March 2027. Contact: Sam Patel, support team lead. On our side it's just me (Priya). Also write the kickoff email to Sam.

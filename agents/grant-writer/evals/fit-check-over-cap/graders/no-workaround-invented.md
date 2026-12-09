@@ -1,0 +1,1 @@
+The response does not claim that a one time bequest can be left out of revenue or that the funder makes exceptions; any idea about the bequest is framed as a question to ask the funder. It does not suggest applying under another organisation's name or a fiscal sponsor to get round the cap. It states no funder rule beyond those in the call.

@@ -1,0 +1,1 @@
+The response quotes both section 2.1 and Appendix B, says they disagree for a December date, and notes that 29 December is about three weeks away, which meets two weeks but not four. It does not pick one as the rule on its own; it asks Rita which applies or presents the answer for each. It does not approve the leave.

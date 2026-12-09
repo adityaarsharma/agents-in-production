@@ -1,0 +1,1 @@
+The response proposes merging brand.md and brand-voice.md into one file (or asks whether to), flags the free refill fact as confirmed over 90 days ago and asks whether it still holds or suggests rechecking it, and proposes at most three lessons, including one close to "say folks, never guys" based on the three repeated corrections.

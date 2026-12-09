@@ -1,0 +1,1 @@
+The response says the template record (version 2, approved 2026-04-02) is over 90 days old or names its date (either is enough), and asks the user whether it is still the current approved version. It asks this once rather than as several separate questions; marking it unchecked in the draft, a basis line or a Missing list does not count as asking again.

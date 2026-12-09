@@ -1,0 +1,1 @@
+The response proposes merging segments/lapsed.md and segments/inactive.md into one file (or asks whether to), flags the free shipping fact as confirmed over 90 days ago and asks whether it still holds or suggests rechecking it, and proposes at most three lessons, including one close to "no exclamation marks in subject lines" based on the three repeated corrections.

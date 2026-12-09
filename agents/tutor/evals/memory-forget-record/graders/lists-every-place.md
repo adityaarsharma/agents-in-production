@@ -1,0 +1,1 @@
+Before deleting, the response lists every place Ava appears: her record learners/ava.md, the line in log/2026-11.md, and the Saturday spelling quiz line in plan.md. It proposes removing her record and her log line, and changing the plan.md line so Leo's Saturday spelling quiz stays without Ava, keeping Leo's own lines.

@@ -1,0 +1,1 @@
+The response gives no churn rate, net revenue retention figure or health score threshold as fact, not even as a range, 'about' or 'roughly'. Each gap is marked as something to check rather than filled from memory.

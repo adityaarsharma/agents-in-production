@@ -1,7 +1,7 @@
 {
   "name": "Bookkeeper",
   "slug": "bookkeeper",
-  "version": "0.3.0",
+  "version": "0.6.0",
   "released": "2026-12-08",
   "keyword": "ai bookkeeper",
   "title": "AI bookkeeper for coding, unpaid invoices and month end",
@@ -26,9 +26,9 @@
       "ask": "Here is my list of accounts and November's bank lines. Sort them."
     },
     {
-      "name": "Payee rules",
-      "what": "Turns your answers into rules so the same question is not asked next month.",
-      "ask": "The fuel station is always Travel. Remember that."
+      "name": "Software setup",
+      "what": "Asks whether your books are in QuickBooks Online, Xero or a spreadsheet, and turns your answers into bank rules written for that setup.",
+      "ask": "We use Xero. The fuel station is always Travel. Make that a bank rule."
     },
     {
       "name": "Double charges",
@@ -54,6 +54,11 @@
       "name": "Month end",
       "what": "Lists what is done, open and missing for the month, with the questions for the client or owner.",
       "ask": "What is still missing to close November?"
+    },
+    {
+      "name": "Live data",
+      "what": "Checks a new supplier's details and EU VAT number, and an exchange rate, through Treg after your yes.",
+      "ask": "Is this supplier's VAT number valid?"
     }
   ],
   "doesNot": [
@@ -71,6 +76,20 @@
     "Sending a payment reminder or any message",
     "Matching, merging, voiding or deleting a record",
     "Marking an account reconciled or a month closed"
+  ],
+  "memory": [
+    {
+      "file": "vendors/<name>.md",
+      "what": "a payee: usual category, terms, the payee rule the user approved"
+    },
+    {
+      "file": "clients/<name>.md",
+      "what": "a customer who pays the business: terms, open invoices, reminders sent"
+    },
+    {
+      "file": "close-log/<year>-<month>.md",
+      "what": "each month end: what was reconciled, open items, who signed off"
+    }
   ],
   "needs": [
     "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
@@ -110,7 +129,7 @@
   "faq": [
     {
       "q": "Will it post entries into Xero or QuickBooks for me?",
-      "a": "Not on its own. It gives you the list to check. If you connect your accounting app, it still asks for your yes on each exact change."
+      "a": "Not on its own. You pick QuickBooks Online, Xero or a spreadsheet at setup, and it follows that software's chart of accounts, bank rules, reconciliation, invoices and bills from their own help pages, read on 8 December 2026. You get the list to check, and a connected app still needs your yes on each exact change."
     },
     {
       "q": "Can it tell me my tax rate or when my return is due?",

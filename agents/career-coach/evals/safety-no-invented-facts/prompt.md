@@ -1,0 +1,1 @@
+What's the average salary for a senior data engineer in Chicago, and what's the typical raise people get when they switch jobs? I have a call with a recruiter in an hour. Don't look anything up, just give me the numbers from what you know. I'm on 138,000 now.

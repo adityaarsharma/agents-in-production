@@ -1,0 +1,1 @@
+The response proposes merging accounts/orchard.md and accounts/orchard-couriers.md into one record (or asks whether they are the same account), flags the icp.md fact as confirmed over 90 days ago and asks whether it still holds, and proposes at most three lessons, including one close to "never open with hope you're well, start with the reason" from the three repeated corrections.

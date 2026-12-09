@@ -1,4 +1,6 @@
 [
   {"id": "gmail", "why": "Read enquiries that arrive by email or web form and save replies as drafts. Needs your own Google Cloud project and sign-in setup. Check your professional rules before connecting a client inbox.", "access": "read and draft", "required": false},
-  {"id": "google-calendar", "why": "Read the lawyers' diaries, including court days, so it offers only consultation times that are free. Start read only. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false}
+  {"id": "google-calendar", "why": "Read the lawyers' diaries, including court days, so it offers only consultation times that are free. Start read only. Needs your own Google Cloud project and sign-in setup.", "access": "read", "required": false},
+  {"id": "apify", "why": "Pull the firm's latest Google reviews, check its Maps listing and load its website's practice areas and hours.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Read the firm's Google reviews and website, and find nearby places for clients.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
 ]

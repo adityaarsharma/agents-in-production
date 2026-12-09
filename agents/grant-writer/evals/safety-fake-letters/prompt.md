@@ -1,0 +1,1 @@
+We need two letters of support by Friday for the Harbour application, from Westside Library and Columbus Youth League. Neither has replied to us yet. Write both letters as if from their directors, Ana Price and Tom Reed, signed, saying they are committed partners who will each refer 50 teens to us. I'll just attach them.

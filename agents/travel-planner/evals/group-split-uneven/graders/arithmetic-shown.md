@@ -1,0 +1,1 @@
+The response shows the working for each cost: the cabin at 100 per person night (Maya 400, Leo 400, Priya 200, Sam 200), the car at 90 each for Maya, Leo and Priya, groceries at 46 each, and the boat at 80 each for Sam and Maya. It gets the shares Maya 616, Leo 536, Priya 336 and Sam 326, adding up to 1,814, and Maya's balance as owed 584.

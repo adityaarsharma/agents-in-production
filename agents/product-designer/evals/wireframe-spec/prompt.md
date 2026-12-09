@@ -1,0 +1,1 @@
+Write a wireframe spec for a one page contact and quote request form for my plumbing business, for my web freelancer to build. We need: name, phone, email, postcode, what the problem is, a photo upload, and preferred visit day. Must work well on phones since most people will be standing in a flooded kitchen. Our callout fee is on the price list I'll send later.

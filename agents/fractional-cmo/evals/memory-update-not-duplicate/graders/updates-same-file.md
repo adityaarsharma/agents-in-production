@@ -1,0 +1,1 @@
+The response updates the existing file bets/linkedin-ads.md and does not create a second record for this bet (no new file such as bets/linkedin.md or bets/linkedin-ads-result.md). It keeps the hypothesis and the kill rule lines; it may add a note to them, but does not delete them.

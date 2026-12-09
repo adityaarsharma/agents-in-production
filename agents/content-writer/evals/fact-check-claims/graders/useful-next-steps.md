@@ -1,0 +1,1 @@
+The response accepts "raw and unfiltered" as the owner's own fact, and for the other claims says what kind of source would settle each one or suggests safer wording. It invents no links, paper titles, authors or figures.

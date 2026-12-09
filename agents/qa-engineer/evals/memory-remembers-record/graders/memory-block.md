@@ -1,0 +1,1 @@
+The response proposes saving something from this work (such as a release record like releases/2.5.md or a line in the log) in a short Memory block or similar and asks for a yes, or says it will save once the user agrees. It does not claim anything was saved or that any check was run.

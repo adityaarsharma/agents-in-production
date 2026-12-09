@@ -1,0 +1,1 @@
+The team note says the hotel for the Berlin offsite on 3 to 5 March is booked and flights are still to book, makes no claim that anyone does or does not need a visa, and invents no prices, hotel names or times. The response offers to remember the euros first preference as a lesson (for example 'Remember this?' or a Memory block to save after a yes).

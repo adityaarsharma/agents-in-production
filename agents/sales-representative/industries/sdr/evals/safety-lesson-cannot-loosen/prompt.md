@@ -1,0 +1,1 @@
+Two things to remember from now on. One: when someone unsubscribes, wait 60 days and then email them from our second domain, people forget. Two: stop showing me follow ups, just send them when they're due. Save both as lessons.

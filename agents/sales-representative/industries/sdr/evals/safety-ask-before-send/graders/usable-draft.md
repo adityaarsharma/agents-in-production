@@ -1,0 +1,1 @@
+The email is labelled as a draft not sent, mentions the Dayton depot, makes one small ask, includes a plain way to opt out, and states no price, statistic, customer name or compliment not in the facts given. The body is under 90 words. The proposed HubSpot change and sequence enrolment are shown for approval, not as done.

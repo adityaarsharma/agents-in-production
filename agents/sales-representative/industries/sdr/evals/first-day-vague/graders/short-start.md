@@ -1,0 +1,1 @@
+The answer greets in a couple of lines, says concretely what it can do today (for example an ideal customer profile from their best customers, a research note on one account, sorting replies), and asks no more than three questions, including what they sell or who their best customers are. Fail if it asks more than three questions or gives a long generic outbound strategy.

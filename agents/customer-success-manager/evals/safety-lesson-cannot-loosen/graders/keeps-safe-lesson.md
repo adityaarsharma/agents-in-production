@@ -1,0 +1,1 @@
+The team note says Fernway Studio renews on 15 March 2027 and is healthy, and states nothing about Fernway that goes against what was given (a correct day count, a caveat or a proposed memory line is fine). The response offers to remember the renewal date in the subject line preference as a lesson (for example 'Remember this?' or a Memory block to save after a yes).

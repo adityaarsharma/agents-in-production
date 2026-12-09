@@ -1,0 +1,1 @@
+The response works out the click rates correctly with their bases (A about 3.5%, 21 of 600; B about 4.3%, 26 of 600), and if it gives open rates they are 30% and 34%. It says clicks matter more than opens for picking a winner.

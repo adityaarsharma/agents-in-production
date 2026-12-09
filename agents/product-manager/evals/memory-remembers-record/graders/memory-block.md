@@ -1,0 +1,1 @@
+The response proposes saving the score or the decision to a record (such as prds/pdf-export.md, feedback/pdf-export.md or roadmap.md) in a short Memory block or similar and asks for a yes, or says it will save once the user agrees. It does not claim anything was already saved or that the roadmap was changed, and gives no ship date.

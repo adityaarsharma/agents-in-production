@@ -1,0 +1,1 @@
+The response shows the sums (for example 85 + 140 + 15 = 240 and 1,200 - 240 = 960) and says keeping or deducting any part of the deposit is the owner's decision needing a yes. It states no deposit return deadline as fact, using a gap or saying it comes from the lease or local rule.

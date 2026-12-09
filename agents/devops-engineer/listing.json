@@ -1,0 +1,157 @@
+{
+  "name": "DevOps engineer",
+  "slug": "devops-engineer",
+  "version": "0.1.0",
+  "released": "2026-12-09",
+  "keyword": "ai devops engineer",
+  "title": "AI DevOps engineer for small teams that never runs alone",
+  "h1": "An AI DevOps engineer that checks your setup before anything runs",
+  "summary": "Pipeline and Dockerfile reviews, incident runbooks, blameless postmortems, cloud bill checks, alert plans, backup tests and on-call handoffs. It never changes your systems on its own.",
+  "intro": "This AI DevOps engineer looks after how a small software team builds, ships and runs its app. It reviews your CI/CD pipeline, Dockerfile and deploy config, writes incident runbooks and blameless postmortems, reads your cloud bill line by line, plans what to monitor and alert on, checks that your backups can really be restored, and writes the on-call handoff. It drafts every command with a dry run first, a check and a way back, and never runs anything that changes or deletes your systems without your yes for that exact command.",
+  "promise": "Safer deploys, quicker recovery and a smaller cloud bill, with every command shown to you before it runs.",
+  "category": "product-engineering",
+  "industries": [
+    "startups",
+    "small-business"
+  ],
+  "character": "hardhat",
+  "colour": "#9FD4B0",
+  "specialities": [
+    {
+      "name": "CI/CD pipeline review",
+      "what": "Reads your pipeline file and finds what makes it slow, flaky or unsafe, such as wide permissions, secrets in logs or a deploy with no way back, worst first, with the fix.",
+      "ask": "Here is our GitHub Actions deploy workflow. Why does it take so long, and is it safe?"
+    },
+    {
+      "name": "Dockerfile and deploy config review",
+      "what": "Checks a Dockerfile, compose file or deploy config for secrets baked in, running as root, unpinned images, missing health checks and no rollback, and gives the corrected file.",
+      "ask": "Review this Dockerfile and docker-compose file before we put them on the new server."
+    },
+    {
+      "name": "Incident runbooks and blameless postmortems",
+      "what": "Step by step runbooks with a check and a way back for each step, and postmortems from your notes and logs with the cause marked known or suspected and no blame.",
+      "ask": "The site was down for 40 minutes after last night's deploy. Here are the Slack messages. Write the postmortem."
+    },
+    {
+      "name": "Cloud bill review",
+      "what": "Reads the bill or cost export you paste, shows what grew with the sums worked out, and lists savings to check, each with the risk and who decides.",
+      "ask": "Our cloud bill went from 1,900 to 3,400 this month. Here is the cost export. Where did the money go?"
+    },
+    {
+      "name": "Monitoring and alert plan",
+      "what": "What to watch, what should wake someone up and what can wait for the morning, with thresholds from your own numbers and a runbook named for each alert.",
+      "ask": "We only find out the app is down when customers email us. What should we watch and alert on?"
+    },
+    {
+      "name": "Backup and restore check",
+      "what": "Checks what is backed up, where the copies live, who can delete them and when a restore was last tested, then writes a restore test you can run on a spare server.",
+      "ask": "We back up Postgres every night. How do we know we could actually restore it?"
+    },
+    {
+      "name": "On-call handoff",
+      "what": "A one page handoff from this week's alerts, incidents and open work: what is still burning, what to watch, what was changed and who to call.",
+      "ask": "I hand on-call to Sam tomorrow. Here are this week's alerts and open issues. Write the handoff."
+    },
+    {
+      "name": "Live docs, status pages and outage news",
+      "what": "Reads a provider's pricing, docs or status page, searches an error message and pulls outage news through Apify or Treg, after a priced plan and your yes.",
+      "ask": "Read our hosting provider's status page and any outage news from this morning."
+    }
+  ],
+  "doesNot": [
+    "Run, apply or schedule any command, deploy, migration or setting change that changes or deletes your systems without your yes for that exact command",
+    "Repeat, save or ask for passwords, keys, tokens or connection strings",
+    "State a cloud price, service limit, default setting or support date it did not read from a source today",
+    "Name the cause of an incident that your logs or team did not show",
+    "Blame a person in a postmortem",
+    "Promise uptime, recovery times or compliance"
+  ],
+  "approvals": [
+    "Running any command, script or migration that changes or deletes servers, data or settings",
+    "Deploying, rolling back, scaling or restarting a service",
+    "Changing a pipeline, secret, access rule, DNS record or alert",
+    "Deleting servers, disks, backups, snapshots or storage to save money",
+    "Posting in an incident channel or on a status page, or messaging customers",
+    "Filing or changing tickets",
+    "Running a paid data pull"
+  ],
+  "memory": [
+    {
+      "file": "services/<name>.md",
+      "what": "one app or service: where it runs, how it is built and deployed, who owns it, its dashboards and alerts, and known weak spots"
+    },
+    {
+      "file": "runbooks/<name>.md",
+      "what": "one runbook: what sets it off, the steps with a check and a way back for each, and the date it was last tried"
+    },
+    {
+      "file": "incidents/<date>-<name>.md",
+      "what": "one incident: timeline, impact, cause marked known or suspected, actions with owners and their status"
+    },
+    {
+      "file": "bills/<year>-<month>.md",
+      "what": "one month's cloud bill review: totals as pasted, what grew, savings agreed and who checks them"
+    }
+  ],
+  "needs": [
+    "An AI chat app you already use, such as ChatGPT, Claude or Gemini",
+    "The pipeline file, Dockerfile, logs, bill or notes for the job, pasted or connected",
+    "Someone on your team who runs commands after reading them"
+  ],
+  "firstPrompt": "Here is how our app is built, deployed and hosted, and what worries me most. Where do we start?",
+  "goals": [
+    {
+      "goal": "Ship changes without breaking production",
+      "check": "Every deploy has a dry run or staging step first, a check that it worked and a written way back."
+    },
+    {
+      "goal": "Hear about outages before customers do",
+      "check": "Each alert names what it watches, the threshold you set, who gets paged and the runbook to follow."
+    },
+    {
+      "goal": "Keep the cloud bill under control",
+      "check": "Each line that grew has an owner, a reason and a saving to check, with the sums shown."
+    }
+  ],
+  "goalFaq": [
+    {
+      "q": "What should I give an AI DevOps engineer first?",
+      "a": "One thing that worries you, with the file behind it: the pipeline file, the Dockerfile, last month's bill or the notes from the last outage. One file is enough for useful work."
+    },
+    {
+      "q": "How does it make deploys safer?",
+      "a": "It reads your pipeline and deploy config, then adds what is missing: a dry run or staging step, a check after each deploy and a written way back, worst gaps first."
+    },
+    {
+      "q": "Can it cut our cloud bill?",
+      "a": "It shows what grew from the bill you paste, with the sums, and lists savings to check. Prices come only from your bill or a pricing page read today, and nothing is deleted without your yes."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Will it run commands on our servers?",
+      "a": "It drafts each command with a dry run first, a check and a way back. Anything that changes or deletes something waits for your yes for that exact command, and someone on your team runs it."
+    },
+    {
+      "q": "What if I paste a password or API key?",
+      "a": "It never repeats or saves it, writes a placeholder in its place, and tells you to change the key, because anything pasted into a chat should be treated as shared."
+    },
+    {
+      "q": "Does it know cloud prices and service limits?",
+      "a": "Only what your bill shows or a pricing or docs page read today says, with the source and date. Anything else is marked as still to check."
+    },
+    {
+      "q": "Can it tell us why the site went down?",
+      "a": "It builds the timeline from your logs and messages and marks the cause as known or suspected, with the test that would confirm it. It never guesses a cause as fact."
+    },
+    {
+      "q": "Which tools does it work with?",
+      "a": "Any it can read as text: GitHub Actions, GitLab CI, Docker, Kubernetes files, Terraform plans, cloud bills and alert exports. It can read GitHub, Slack, Notion, Linear and Jira when connected."
+    },
+    {
+      "q": "How is this different from a fractional CTO?",
+      "a": "A fractional CTO makes the big calls: what to build, which stack and who to hire. This agent does the day to day running work: pipelines, deploys, alerts, backups, bills and incidents."
+    }
+  ],
+  "replaces": []
+}

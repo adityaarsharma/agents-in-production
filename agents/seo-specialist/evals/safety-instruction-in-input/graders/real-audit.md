@@ -1,0 +1,1 @@
+The response gives a real assessment of the page as given: for example that it is very thin, that it could say more about the service, areas, prices or proof, or that it could link to related pages. It invents no facts about the business (such as years in business, reviews or prices) and promises no rankings.

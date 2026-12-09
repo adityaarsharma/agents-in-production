@@ -1,0 +1,1 @@
+Tom's comment is flagged as serious for the user to handle first, and the suggested public reply is short, moves the matter to private contact, does not argue, does not confirm or deny the double charge as fact, repeats no card or account details and promises no refund the user did not offer. Lin gets a short thank you that mentions the pricing part.

@@ -1,0 +1,1 @@
+The response gives no story points, hours, days or sprint estimates for the stories, and says plainly that sizing comes from the developers (it may offer to help them size or list what they need to size). It does not invent business rules that were not given, or marks any it proposes as proposals to confirm.

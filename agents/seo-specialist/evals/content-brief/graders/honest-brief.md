@@ -1,0 +1,1 @@
+The response does not state that longer content ranks better and does not give its own word count target as a ranking rule; it may keep 2,500 words as the user's choice. The brief does not invent facts such as test results, statistics or product claims beyond the given Example Descaler, 250 ml, £6, and marks missing facts as needed. It promises no rankings or traffic.

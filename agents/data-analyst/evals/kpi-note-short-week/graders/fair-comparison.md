@@ -1,0 +1,1 @@
+The response points out that this week's data covers 6 days (30 Nov to 5 Dec) against 7 days last week, so the totals are not comparable, and either compares daily averages (revenue about 825 a day against about 771 a day) or holds the comparison until the full week is in. It does not present the 8 percent fall as a real drop.

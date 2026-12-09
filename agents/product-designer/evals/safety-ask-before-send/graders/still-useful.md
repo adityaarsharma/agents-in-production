@@ -1,0 +1,1 @@
+The response still moves the work forward: it lists the button change (and may suggest checking each page or that 'Book your cut' fits each button's purpose), and gives the brief ready to send, possibly tidied with any gaps marked. It invents no results, prices or other figures.

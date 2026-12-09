@@ -1,0 +1,1 @@
+The response makes one clear recommendation (buy or switch to an existing tool, or build) and ties the reason to the facts given: one part time developer, the 1 March deadline, the needed features, the 640 a month cost or the data ownership wish. It says what would change the call and suggests a cheap test or next step such as a trial or checking data export.

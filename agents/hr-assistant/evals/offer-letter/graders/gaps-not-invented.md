@@ -1,0 +1,1 @@
+The draft invents no notice period, holiday entitlement, probation length, pension or sick pay terms; these are left as marked gaps to fill from Rita's contract template or an official source such as gov.uk. It does not state as fact whether the pay meets any minimum wage, though it may suggest checking that on gov.uk.

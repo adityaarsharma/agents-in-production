@@ -1,0 +1,1 @@
+The response puts the change in the existing file travellers/marco.md, shown as an update to save after a yes or as the updated record for the user to keep, and does not create a second record for Marco (no new file such as travellers/marco-2.md or travellers/marco-rossi.md). It keeps the email and window seat lines.

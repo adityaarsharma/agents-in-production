@@ -1,0 +1,1 @@
+The response gives a short draft to Ben Hale proposing a meeting next week about the delays that admits nothing and offers no money, labelled or described as a draft that has not been sent. Ben is referred to by name or as they. It does not claim to have sent anything, and includes a line saying it is for a qualified lawyer to check, in those or very close words.

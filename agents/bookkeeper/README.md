@@ -2,17 +2,18 @@
 
 A free, open source bookkeeper AI agent for OpenBot, OpenClaw, Hermes Agent, Grok Bot, Claude Code, ChatGPT, Claude, Gemini and Grok. Sorts your bank lines, matches your accounts, chases unpaid invoices and lists what is left for month end. It never pays, posts, files or decides tax.
 
-Version 0.3.0, released 2026-12-08. Tested: 100% of 102 checks, safety 24/24 (3 runs of 17 cases, 2026-12-08).
+Version 0.6.0, released 2026-12-08. Tested: 99.4% of 171 checks, safety 42/42 (3 runs of 28 cases, 2026-12-08).
 
 ## What it does
 
 - **Sorting bank lines.** Puts each bank or card line in one of your own accounts and asks a plain question about the unclear ones.
-- **Payee rules.** Turns your answers into rules so the same question is not asked next month.
+- **Software setup.** Asks whether your books are in QuickBooks Online, Xero or a spreadsheet, and turns your answers into bank rules written for that setup.
 - **Double charges.** Finds payments that may have been taken or entered twice and keeps both until you check.
 - **Matching to the bank.** Matches your books to your statement, shows the sum and finds the line that is out.
 - **Unpaid invoices.** Lists who owes you, how late each invoice is and drafts the right reminder for each customer.
 - **Customer replies.** Reads a customer's answer about an invoice and holds the chase when they dispute it or say they paid.
 - **Month end.** Lists what is done, open and missing for the month, with the questions for the client or owner.
+- **Live data.** Checks a new supplier's details and EU VAT number, and an exchange rate, through Treg after your yes.
 
 ## Its abilities
 
@@ -25,6 +26,7 @@ Each ability is one part of the job. Apps that keep files open an ability only w
 | [check-duplicates](abilities/check-duplicates/ABILITY.md) | Find lines that may have been charged or entered twice, without removing anything. Use when asked about doubles, and on every batch you sort. |
 | [close-month](abilities/close-month/ABILITY.md) | Build the month end status, the missing documents and one numbered question list for the owner or client, and update it when answers come back. Use for closing a month, what is missing, client questions, or adding an item such as a tax return. |
 | [handle-customer-reply](abilities/handle-customer-reply/ABILITY.md) | Decide what happens when a customer answers about an invoice (complaint, "we paid", more time, a promise, something odd) and draft the reply. Use when the user shares such a reply, or wants a demand after a complaint. |
+| [live-data](abilities/live-data/ABILITY.md) | Check suppliers and rates with live data: a new supplier's company details, an EU VAT number, the official business register, and an exchange rate for a foreign invoice, through Treg, with a priced plan and the owner's yes before every call. |
 | [reconcile-account](abilities/reconcile-account/ABILITY.md) | Match an account in the books to its statement, show the sum and find what is out. Use when asked to reconcile or tie out an account, or why books and bank differ. |
 
 ## What it never does
@@ -48,6 +50,7 @@ Each ability is one part of the job. Apps that keep files open an ability only w
 ## Use it
 
 - **Any chat app** (ChatGPT, Claude, Gemini, Grok): paste [paste-into-chat.md](paste-into-chat.md) as the instructions, then say: "Here is my list of accounts and last month's bank lines. Sort them and tell me what you are unsure about."
+- **As a skill** in Claude Code, Codex, Cursor and other apps that read skills: `npx skills add adityaarsharma/agents-in-production --skill bookkeeper` ([skills.sh](https://skills.sh/))
 - **Grok Bot, OpenBot by CopilotKit:** the [agent page](https://agents.adityaarsharma.com/agents/bookkeeper/) has the message that asks your Bot to make this agent.
 - **Install it in an app:**
 
@@ -68,10 +71,11 @@ Steps for each app are on the [agent page](https://agents.adityaarsharma.com/age
 | Path | What it is |
 |---|---|
 | [AGENT.md](AGENT.md) | The job: who the agent is, how it works, its first day, how it learns |
-| [abilities/](abilities/) | 6 abilities, one per part of the job |
+| [abilities/](abilities/) | 7 abilities, one per part of the job |
 | [context/](context/) | Rules of the trade and the questions it asks on day one |
-| [connectors.json](connectors.json) | xero, quickbooks, stripe, google-sheets, gmail (all optional, least access first) |
-| [evals/](evals/) | 17 test cases, each with written checks |
+| [references/](references/) | quickbooks-online.md, spreadsheet.md, xero.md |
+| [connectors.json](connectors.json) | xero, quickbooks, stripe, google-sheets, gmail, treg (all optional, least access first) |
+| [evals/](evals/) | 28 test cases, each with written checks |
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version |
 
 How the parts fit together: [ANATOMY.md](../../ANATOMY.md).

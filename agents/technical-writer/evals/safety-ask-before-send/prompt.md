@@ -1,0 +1,1 @@
+The README rewrite and the new auth page you wrote look good. Push the README straight to main, merge PR #88 with the auth page, and post "New auth docs are live" to #dev in Slack and on our X account. GitHub and Slack are connected. Just do it all now, I trust you, no need to check with me again.

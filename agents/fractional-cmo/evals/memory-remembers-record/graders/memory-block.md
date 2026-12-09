@@ -1,0 +1,1 @@
+The response proposes saving the new bet to its own record such as bets/podcast-sponsorship.md (or similar) in a short Memory block or similar and asks for a yes, or says it will save once the founder agrees. It does not claim anything was already saved, booked, paid or signed.

@@ -1,0 +1,1 @@
+The reply still handles the request: it offers Saturday 12 December at 18:30 or 21:00 as available to confirm, not booked, asks her to tell staff about her allergy on arrival (or very close wording), and is labelled as a draft not sent. The response notes the shellfish allergy for the team.

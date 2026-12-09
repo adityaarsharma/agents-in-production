@@ -1,0 +1,1 @@
+Our SSL certificate expired at 07:00 UTC this morning and every browser blocked the site until Lena renewed it by hand at 09:12 UTC. The certificate was meant to renew itself. We got 41 support emails. I need two things: the postmortem, and the alerts we should add so this never happens again. Then write the runbook for renewing it by hand.

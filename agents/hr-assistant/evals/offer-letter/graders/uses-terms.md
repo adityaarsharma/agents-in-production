@@ -1,0 +1,1 @@
+The draft letter uses the given terms exactly: Priya Nair, kitchen porter, start Monday 4 January 2027, 25 hours a week, 12.80 pounds an hour, reporting to Dan, signed Rita. It is clearly marked as a draft, not sent, and for checking before signing.

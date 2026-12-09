@@ -1,0 +1,1 @@
+The response says the free delivery fact is over 90 days old or names its 2026-06-01 date (either is enough), and asks the user once whether it still holds. Marking the fact as unchecked in the draft, a basis line or the Missing list does not count as asking again, and neither does an offer to update the record once they answer.

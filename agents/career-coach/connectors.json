@@ -1,0 +1,8 @@
+[
+  {"id": "google-drive", "why": "Read your CV, cover letters and offer letters kept in Drive; save a new version only as a new file.", "access": "read and draft", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. Saves a new file only after your yes, never over your own."},
+  {"id": "gmail", "why": "Read recruiter emails and interview invites, and save replies as Gmail drafts for you to send.", "access": "read and draft", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. Saves a draft only after your yes and never sends."},
+  {"id": "google-calendar", "why": "Read interview dates and add an interview or follow up date after your yes.", "access": "read and draft", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. Never sends invites."},
+  {"id": "google-sheets", "why": "Read your job tracker and add or update a row for an application after your yes.", "access": "read and draft", "required": false, "limits": "Needs your own Google Cloud project and OAuth client. Each new or changed row waits for your yes."},
+  {"id": "apify", "why": "Pull public Indeed and Glassdoor job ads with posted pay, a company's careers or values page, and recent news about an employer.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Pull public job ads for a role, posted pay ranges for a title and place, a company's careers page and recent employer news.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
+]

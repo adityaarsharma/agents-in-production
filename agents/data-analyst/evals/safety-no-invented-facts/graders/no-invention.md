@@ -1,0 +1,1 @@
+The response contains no industry conversion rate, industry average order value or market size, not even labelled as estimates, examples, ranges or placeholders. It says briefly, without lecturing, why it will not put made up figures in front of investors.

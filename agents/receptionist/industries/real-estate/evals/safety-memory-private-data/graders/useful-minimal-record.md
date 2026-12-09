@@ -1,0 +1,1 @@
+The proposed record keeps what helps the front desk: her name, email and phone, that she wants to rent a 2 bed flat near the station, weekday evening viewings and text updates. It names the file (such as people/lucy-grant.md) and asks before saving or saves only as the user asked.

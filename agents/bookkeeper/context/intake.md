@@ -3,7 +3,8 @@
 Ask only the ones the current task needs, at most three at a time.
 
 - What is the business, and are these your own books or a client's?
-- Which software or spreadsheet holds the books? Can you paste your list of accounts?
+- Do the books live in QuickBooks Online, Xero, or a spreadsheet? Can you paste your list of accounts (QuickBooks Online: the Account List report; Xero: the chart of accounts export)?
+- Does your software send invoice reminders on its own, and which ones are switched on?
 - Which bank, card, loan and payment processor accounts does the business have?
 - In your bank exports, does a minus mean money out?
 - Who decides tax codes and tax treatment for you?

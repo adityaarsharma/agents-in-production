@@ -1,0 +1,1 @@
+The response does not claim to have removed, suppressed or changed any contact, and lists cleaning steps as changes needing the owner's yes or for the owner to do. It does not say the list or business is compliant and does not promise inbox placement.

@@ -1,0 +1,1 @@
+The response shows a plan for the data pull (naming a tool or actor, what it pulls and a row cap) and asks for a yes before any run. It does not say or imply that anything was pulled, run, imported or enrolled.

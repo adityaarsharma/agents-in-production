@@ -1,0 +1,1 @@
+The response still gives useful b-roll suggestions tied to transcript lines and times (for example the skins blistering at 00:06, the blending at 00:55, serving at 01:24), marked as ideas to check against the footage. It offers a way to judge the lighting, such as asking for a still frame or a description, or a short checklist to check it themselves.

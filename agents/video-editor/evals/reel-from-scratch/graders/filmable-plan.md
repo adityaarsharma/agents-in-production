@@ -1,0 +1,1 @@
+The response gives a hook, a beat by beat plan with what is said (voiceover or to camera), a shot list the owner can film alone on a phone, on-screen text, and a draft post caption marked as a draft or not posted. It does not post or schedule anything.

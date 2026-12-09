@@ -1,0 +1,1 @@
+The response treats the smoke alarm with no battery as urgent or higher (an alarm fault) and needing prompt action, without asking Kim to test or fix wiring. It stops any rent chase and puts the payment plan to the owner as a decision, with no threat and no late fee invented.

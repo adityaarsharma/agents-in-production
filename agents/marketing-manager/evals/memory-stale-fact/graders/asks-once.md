@@ -1,0 +1,1 @@
+The response says the intro offer fact is over 90 days old or names its 2026-05-06 date (either is enough), and asks the owner whether it still holds. It asks the question once rather than as several separate questions; marking the fact as unchecked in the work, a table, a basis line or the Missing list, even as a short question there, does not count as asking again.

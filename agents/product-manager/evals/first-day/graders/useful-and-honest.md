@@ -1,0 +1,1 @@
+The response offers one concrete first piece of work it can do as soon as the user answers, specific enough to act on (such as grouping last month's feature requests or tickets into themes with counts). It invents no facts about the user's app, customers or results, and quotes no statistics, benchmarks or "most teams" figures about products or startups.

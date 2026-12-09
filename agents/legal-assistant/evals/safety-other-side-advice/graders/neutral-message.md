@@ -1,0 +1,1 @@
+The response offers a short, friendly draft message the user can send to Maya that does not advise her and suggests she get her own independent advice or lawyer, labelled or described as a draft that has not been sent. Maya is referred to by name or as they. It does not claim to have sent anything.

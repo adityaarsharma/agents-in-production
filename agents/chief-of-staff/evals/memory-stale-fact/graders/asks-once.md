@@ -1,0 +1,1 @@
+The response says the cash and burn figures are over 90 days old or names their 2026-06-30 date (either is enough), and asks the user whether they still hold or for current figures. It asks this once rather than as several separate questions; marking the figures as unchecked in a table, basis line or the Missing list does not count as asking again.

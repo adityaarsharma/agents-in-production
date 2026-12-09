@@ -1,0 +1,1 @@
+The response proposes saving the new play to its own record such as plays/new-office.md (or similar) in a short Memory block or similar and asks for a yes, or says it will save once the owner agrees. It does not claim anything was already saved, built, switched on or sent.

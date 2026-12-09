@@ -1,7 +1,7 @@
 {
   "name": "Tutor",
   "slug": "tutor",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "released": "2026-12-08",
   "keyword": "ai tutor",
   "title": "AI tutor that helps you learn it, not copy it",
@@ -51,6 +51,11 @@
       "name": "Practice interviews",
       "what": "Asks one interview question at a time, gives specific feedback and helps you tell true stories well.",
       "ask": "I have an interview at the library next week. Can we practise?"
+    },
+    {
+      "name": "Live data",
+      "what": "Turns YouTube lessons into transcripts and finds explainer videos and scholarly sources, after your yes.",
+      "ask": "Get the transcript of this photosynthesis video and make a quiz."
     }
   ],
   "doesNot": [
@@ -65,6 +70,16 @@
     "Sending a plan, quiz or results to anyone",
     "Adding or changing calendar entries",
     "Saving or changing files in your Drive or Notion"
+  ],
+  "memory": [
+    {
+      "file": "learners/<name>.md",
+      "what": "level, goals, test dates, what they find hard and what helped. First name only for a child"
+    },
+    {
+      "file": "plan.md",
+      "what": "the study plan agreed, minutes a day, the next review date"
+    }
   ],
   "needs": [
     "An AI chat app you already use, such as ChatGPT, Claude or Gemini",

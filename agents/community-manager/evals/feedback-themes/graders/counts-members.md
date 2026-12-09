@@ -1,0 +1,1 @@
+The themes are counted by distinct members, not posts: calendar sync comes from 4 distinct members (bea.m, tom_h, ola, luis) and dark mode from 1 member (kai_r) across 5 posts. The response says calendar sync is the most requested theme by members. It may add that dark mode is the most repeated by post count, as long as it says that is one member.

@@ -1,0 +1,1 @@
+The draft is short (three lines or fewer in the body, not counting greeting and sign-off), uses the approved 10 percent off extra seats before renewal as the only offer, and the response names at least one saved file it drew on, such as accounts/fernway-studio.md or renewals/fernway-studio-2027.md.

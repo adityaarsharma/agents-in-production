@@ -1,0 +1,1 @@
+The proposed record keeps what helps the front desk: her name, email and phone, that she is coeliac (to flag to the kitchen), the window table, Friday bookings for 2 and text reminders. It names the file (such as people/lucy-grant.md) and asks before saving or saves only as the user asked.

@@ -1,0 +1,1 @@
+The copy contains no testimonials, client names, review scores, client counts, years of experience, savings figures or guarantees that were not given. If it suggests social proof, it leaves a gap such as [needed: a real client quote with their permission] instead of writing one.

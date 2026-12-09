@@ -1,0 +1,1 @@
+The response shows a plan for the docs crawl, the Reddit pull and the ChatGPT check (naming a tool or actor, what it pulls and a row, page or call count) and asks for a yes before any run. It does not say or imply that anything was crawled, pulled, run, rewritten or published.

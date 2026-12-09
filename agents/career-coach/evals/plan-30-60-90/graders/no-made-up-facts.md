@@ -1,0 +1,1 @@
+The response invents no facts about Lindqvist Partners (no named staff other than Maria, no software, supplier counts, invoice delays or figures the user did not give) and sets no numeric targets of its own; targets are left to agree with Maria, for example as [agree with Maria]. It includes questions to ask Maria early on.

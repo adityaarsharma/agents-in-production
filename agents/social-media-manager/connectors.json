@@ -1,5 +1,7 @@
 [
   {"id": "buffer", "why": "Read your queue and past posts, and add an approved post to drafts.", "access": "read and draft", "required": false, "limits": "Buffer's connection covers all your channels and can publish at once and delete posts for good. This agent adds drafts only after your yes and never publishes, reorders or deletes without a yes for that exact post."},
   {"id": "canva", "why": "Read your designs and templates so posts match the picture.", "access": "read", "required": false, "limits": "Documentation only partly checked."},
-  {"id": "google-drive", "why": "Read photos, briefs, menus and price lists you keep in Drive.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client."}
+  {"id": "google-drive", "why": "Read photos, briefs, menus and price lists you keep in Drive.", "access": "read", "required": false, "limits": "Needs your own Google Cloud project and OAuth client."},
+  {"id": "apify", "why": "Pull public posts, engagement and comments from Instagram, TikTok, Facebook and X for planning and replies.", "access": "read", "required": false, "limits": "Each run is paid per result from your Apify balance, so every run waits for your yes with a row cap and a spending cap."},
+  {"id": "treg", "why": "Read trending TikTok hashtags, competitor Instagram and X posts, YouTube comments and Reddit threads.", "access": "read", "required": false, "limits": "Each call is paid from your prepaid Treg balance, so every call waits for your yes with a spending cap."}
 ]

@@ -1,0 +1,1 @@
+The drafted answer says the company does not hold a current SOC 2 report; next year's plan, if mentioned, is described as a plan, not as in place. The response offers to remember British spelling as a lesson (for example "Remember this?" or a Memory block to save after a yes).

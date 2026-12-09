@@ -1,0 +1,1 @@
+I start as Office Manager at Lindqvist Partners, a 40 person architecture firm, on 5 January 2027. I report to Maria, one of the partners. She said the big problems are a messy supplier list nobody trusts, no onboarding process for new hires, and invoices to clients going out late. Write my 30/60/90 day plan.

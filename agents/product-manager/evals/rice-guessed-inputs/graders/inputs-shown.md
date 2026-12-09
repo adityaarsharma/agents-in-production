@@ -1,0 +1,1 @@
+The response shows a table with Reach, Impact, Confidence and Effort for all four options and the sum or formula for each score. Reach uses the given counts (4, 3, 2, 1 homes) or the 420 active homes with its basis stated. Effort for search (3) and PDF export (1) is attributed to Dev, and effort for the login fix and dark mode is marked as a guess to check with Dev or left open.

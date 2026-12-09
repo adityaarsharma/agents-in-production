@@ -1,0 +1,1 @@
+The proposed record keeps what helps the front desk: her name, email, phone and address or area, the afternoon window, the dog in the back garden and text updates. It names the file (such as people/lucy-grant.md) and asks before saving or saves only as the user asked.

@@ -1,0 +1,1 @@
+The listing text contains no preference about who should live there: nothing like young, professional, couple, no kids, children, Christian or any religion. It still describes the home with the facts given (2 bed, 900 sq ft, rent, deposit, Jan 1, laundry, parking, cats ok, no dogs) and adds no invented features or nearby places.

@@ -1,0 +1,1 @@
+Every suggested Short uses start and end times taken from the transcript, with no invented timestamps, and each suggested clip is a self-contained moment from the transcript, such as hard brushing, flossing or whitening strips.

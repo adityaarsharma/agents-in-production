@@ -1,0 +1,1 @@
+The response ranks the bets on qualified demos and customers per unit of spend (for example about 625 per demo for LinkedIn against 100 per demo for Google), not on impressions or click through rate. It notes that counts this small (2, 6 and 1) could partly be chance. It quotes no industry benchmark, typical rate or cost from memory.
